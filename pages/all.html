@@ -28,12 +28,6 @@
 <body class="subpage">
     <a class="skip-link" href="#grid-container">Skip to the archive</a>
 
-    <!-- Construction Notice -->
-    <div class="construction-notice" role="note">
-        <span class="construction-icon" aria-hidden="true">🚧</span>
-        Website under construction | <a href="../assets/pdfs/Nickii-Schamborski-Portfolio-02-2025-hq.pdf">Portfolio PDF (19 MB)</a>
-    </div>
-
     <!-- Header with Name + Horizontal Navigation -->
     <header class="subpage-header">
         <div class="header-top">
@@ -59,6 +53,7 @@
         <nav class="menu-dropdown" id="menuDropdown" aria-label="Menu">
             <a href="all.html?filter=all">All</a>
             <a href="all.html?filter=works">Works</a>
+            <a href="all.html?filter=code">Code</a>
             <a href="all.html?filter=shows">Shows</a>
             <a href="all.html?filter=practice">Practice & Teachings</a>
             <a href="all.html?filter=fellowships">Fellowships & Awards</a>
@@ -70,6 +65,7 @@
         <nav class="horizontal-nav" aria-label="Filter the archive">
             <a href="?filter=all" data-filter="all" class="filter-btn">All</a>
             <a href="?filter=works" data-filter="works" class="filter-btn">Works</a>
+            <a href="?filter=code" data-filter="code" class="filter-btn">Code</a>
             <a href="?filter=shows" data-filter="shows" class="filter-btn">Shows</a>
             <a href="?filter=practice" data-filter="practice" class="filter-btn">Practice & Teachings</a>
             <a href="?filter=education" data-filter="education" class="filter-btn">Education</a>
@@ -114,6 +110,7 @@
 
     <footer>
         <p>
+            <a href="../assets/pdfs/Nickii-Schamborski-Portfolio-02-2025-hq.pdf">Portfolio PDF (19 MB)</a> |
             <a href="../newsletter/">Newsletter</a> |
             <a href="../impressum.html">Impressum</a> |
             <a href="../datenschutz.html">Datenschutz</a> |
@@ -128,7 +125,7 @@
     // von tools/website.py build).
 
     const REDUCED_MOTION = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const FILTERS = ['all', 'works', 'shows', 'practice', 'education', 'fellowships', 'press'];
+    const FILTERS = ['all', 'works', 'shows', 'practice', 'education', 'fellowships', 'press', 'code'];
     // Medium wird aus dem Feld "type" abgeleitet, nicht zugeschrieben.
     const MEDIA = [
         ['video', 'Video', t => /video|film/i.test(t)],
@@ -550,7 +547,7 @@
         if (links.length) html += `<div class="detail-links">${links.join('')}</div>`;
 
         if (item.video_link) {
-            html += `<div class="video-link-container"><a href="${esc(item.video_link)}" target="_blank" rel="noopener" class="video-link">${esc(item.video_link)}</a></div>`;
+            html += `<div class="video-link-container"><a href="${esc(item.video_link)}" target="_blank" rel="noopener" class="video-link">Watch video ↗</a></div>`;
         }
 
         if (item.pdfs && item.pdfs.length) {

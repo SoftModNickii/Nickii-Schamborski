@@ -61,7 +61,7 @@ MAX_WIDTH = 2400
 # bekommt haeufig nur eine Vorschau von 360 bis 1024 Pixel statt des Originals.
 # Solche Dateien sehen auf der Seite matschig aus und werden abgewiesen.
 MIN_LONG_EDGE = 1400
-KNOWN_CATEGORIES = {"works", "shows", "practice", "education", "fellowships", "press"}
+KNOWN_CATEGORIES = {"works", "shows", "practice", "education", "fellowships", "press", "code"}
 
 # Felder, die jedes Item laut bestehendem Schema hat.
 REQUIRED_FIELDS = [

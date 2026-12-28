@@ -442,7 +442,7 @@ def render_work(item, by_id, site, prev_next):
         shows_html = f'        <section class="work-shows">\n            <h2>Shown at</h2>\n            <ul>\n{lis}\n            </ul>\n        </section>\n'
     links = []
     if item.get("video_link"):
-        links.append(f'<a href="{esc(item["video_link"])}" rel="noopener">Watch / project site ↗</a>')
+        links.append(f'<a href="{esc(item["video_link"])}" rel="noopener">Watch video ↗</a>')
     if item.get("link") and item.get("link") != item.get("video_link") and item["link"].startswith("http"):
         links.append(f'<a href="{esc(item["link"])}" rel="noopener">Link ↗</a>')
     links_html = ("        <p class=\"work-links\">" + " · ".join(links) + "</p>\n") if links else ""
@@ -485,10 +485,6 @@ def render_work(item, by_id, site, prev_next):
 </head>
 <body class="work-page">
     <a class="skip-link" href="#main">Skip to content</a>
-    <div class="construction-notice" role="note">
-        <span class="construction-icon" aria-hidden="true">🚧</span>
-        Website under construction | <a href="../assets/pdfs/Nickii-Schamborski-Portfolio-02-2025-hq.pdf">Portfolio PDF (19 MB)</a>
-    </div>
     <header class="work-header">
         <p class="site-name"><a href="../index.html">Nickii Schamborski</a></p>
         <nav class="work-nav" aria-label="Main">
@@ -512,6 +508,7 @@ def render_work(item, by_id, site, prev_next):
         </section>
 {shows_html}{links_html}{pager}    </main>
     <footer>
+        <a href="../assets/pdfs/Nickii-Schamborski-Portfolio-02-2025-hq.pdf">Portfolio PDF (19 MB)</a> |
         <a href="../newsletter/">Newsletter</a> |
         <a href="../impressum.html">Impressum</a> |
         <a href="../datenschutz.html">Datenschutz</a> |

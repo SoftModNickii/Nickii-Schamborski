@@ -593,10 +593,10 @@
             "education"
         ],
         "type": "Graduate Studies",
-        "specs": "DAAD Graduate Scholarship; New Society Scholarship (100% tuition coverage)",
+        "specs": "DAAD Graduate Scholarship; New Artist Society Scholarship (100% tuition coverage)",
         "institution": "School of the Art Institute of Chicago",
         "image_credit": "Image: School of the Art Institute of Chicago",
-        "description": "Master of Fine Arts in Art and Technology / Sound Practices at the School of the Art Institute of Chicago, 2025–2028. Funded by the DAAD Graduate Scholarship and the New Society Scholarship.",
+        "description": "Master of Fine Arts in Art and Technology / Sound Practices at the School of the Art Institute of Chicago, 2025–2028. Funded by the DAAD Graduate Scholarship and the New Artist Society Scholarship.",
         "collaborators": [],
         "credits": {
             "advisors": null
@@ -628,7 +628,7 @@
                 "lines": [
                     "**Master of Fine Arts (MFA), Art and Technology/Sound Practices**",
                     "School of the Art Institute of Chicago, USA",
-                    "DAAD Graduate Scholarship; New Society Scholarship (100% tuition coverage)"
+                    "DAAD Graduate Scholarship; New Artist Society Scholarship (100% tuition coverage)"
                 ]
             }
         ],
@@ -725,7 +725,7 @@
         "text_status": "entwurf"
     },
     {
-        "title": "New Society Scholarship",
+        "title": "New Artist Society Scholarship",
         "year": "2025",
         "sort_year": 2025,
         "sort_date": "2025-03",
@@ -736,7 +736,7 @@
         "specs": "100% tuition coverage for MFA at SAIC",
         "institution": "School of the Art Institute of Chicago",
         "image_credit": "Image: School of the Art Institute of Chicago",
-        "description": "New Society Scholarship at the School of the Art Institute of Chicago — 100% tuition coverage for the MFA program, 2025–2027.",
+        "description": "New Artist Society Scholarship at the School of the Art Institute of Chicago — 100% tuition coverage for the MFA program, 2025–2027.",
         "id": "new-society-scholarship-2025",
         "link": null,
         "image": "assets/images/SAIC.jpeg",
@@ -751,7 +751,7 @@
                 "order": 20,
                 "date": "2025",
                 "lines": [
-                    "New Society Scholarship (100% tuition)"
+                    "New Artist Society Scholarship (100% tuition)"
                 ]
             }
         ],
@@ -772,7 +772,7 @@
         "institution": null,
         "description": "Starting as a simple tutorial, this film follows Cyber Cindy's journey to reimagine their childhood through AI, crafting visions of queer belonging and freedom beyond rigid gender norms. While exploring and questioning their own queer desires through technology, they expose AI's role as a contemporary oracle, a system that claims omniscience while concealing its military origins and economic interests. Challenging both the faith placed in AI and its perpetuation of structural hierarchies, the film reveals how technological systems not only struggle with complex identities, but actively reinforce power structures and conceal their roots in military development and their profit-driven agendas.",
         "description_de": "Der Film beginnt mit einem einfachen Tutorial und folgt Cyber Cindy auf einer Reise, um die eigene Kindheit durch KI neu zu erfinden und dabei Visionen von queerer Zugehörigkeit und Freiheit jenseits starrer Geschlechternormen zu entwickeln. Während they mit Hilfe der Technologie ihre eigenen queeren Sehnsüchte erforschen und hinterfragen, entlarven they die Rolle der KI als zeitgenössisches Orakel - ein System, das Allwissenheit vorgibt und gleichzeitig seine militärischen Ursprünge und wirtschaftlichen Interessen verbirgt. Der Film hinterfragt sowohl den Glauben an KI als auch ihre Aufrechterhaltung von strukturellen Hierarchien und zeigt, wie technologische Systeme nicht nur mit komplexen Identitäten zu kämpfen haben, sondern auch aktiv Machtstrukturen verstärken und ihre Wurzeln in der militärischen Entwicklung und ihren profitorientierten Agenden kaschieren.",
-        "video_link": "https://www.cybercindy.schamborski.com",
+        "video_link": "https://n-schamborski.wistia.com/medias/npa3px1z6c",
         "collaborators": [],
         "credits": {
             "direction": "Nickii Schamborski",
@@ -791,7 +791,7 @@
             "digital culture"
         ],
         "id": "cybercindy-2025",
-        "link": "https://www.cybercindy.schamborski.com",
+        "link": "https://n-schamborski.wistia.com/medias/npa3px1z6c",
         "image": "assets/images/cybercindy-2025/cybercindy-2025-bild-web.jpg",
         "images": [
             "assets/images/cybercindy-2025/cybercindy-2025-bild-web.jpg",
@@ -876,7 +876,7 @@
         "institution": "Collaboration with Anastasiia Zakharova",
         "description": "'Anastasiia' is an auto-fictional short film telling the story of a young individual of Ukrainian-Russian descent who navigates migration across wars and politically unstable regions in Siberia, Crimea, Moscow, and Germany. Through social-media style video-logs and cellphone footage, the work shares the protagonist's experience with various forms of sexual and political objectification, culminating in their assertion of agency and self-empowerment. Created in collaboration with Anastasiia Zakharova, the work challenges viewers' notions of authenticity and authorship of digital content, as scripted dialogs and staged moments stand in for what cannot be documented.",
         "description_de": "'Anastasiia' ist ein auto fiktionaler Kurzfilm, der das Leben eines jungen Menschen ukrainisch-russischer Herkunft beleuchtet, der sich durch Kriege und politisch instabile Regionen in Sibirien, der Krim, Moskau und Deutschland bewegt. Anhand von Videoprotokollen und Handyaufnahmen im Social-Media-Stil erzählt das Werk von den Erfahrungen dieses Menschen, der verschiedenen Formen sexueller und politischer Objektivierung ausgesetzt wurde, und gipfelt in der Behauptung seiner Handlungsfähigkeit und Selbstermächtigung. Die in Zusammenarbeit mit Anastasiia Zakharova entstandene Arbeit stellt unser Konzept von Authentizität und der Urheberschaft digitaler Inhalte in Frage; gescriptete Dialoge und inszenierte Momente stehen hier für das, was sich nicht dokumentieren lässt.",
-        "video_link": "https://www.untitledresilience.schamborski.com",
+        "video_link": "https://n-schamborski.wistia.com/medias/4zo5t5rfla",
         "collaborators": [
             {
                 "name": "Anastasiia Zakharova",
@@ -897,7 +897,7 @@
             "resilience"
         ],
         "id": "untitled-resilience-2024",
-        "link": "https://www.untitledresilience.schamborski.com",
+        "link": "https://n-schamborski.wistia.com/medias/4zo5t5rfla",
         "image": "assets/images/untitled-resilience-2024/untitled-resilience-2024-1780352342318-01.jpg",
         "images": [
             "assets/images/untitled-resilience-2024/untitled-resilience-2024-1780352342318-01.jpg",
@@ -1428,9 +1428,9 @@
         "institution": null,
         "description": "The video work 'Among Us' examines spaces where violent masculine socialisation and rape culture are normalised and reproduced. These spaces are simultaneously presented as progressive, subcultural and transgressive. The setting is a subculture gym's basement, where young people party. The camera follows their movements with slow motion and dramatic lighting. What might initially seem like a music video, dance film or party documentation is juxtaposed with a text that explores the very real violence lurking beneath the joyous, almost dreamlike surface.",
         "description_de": "Die Videoarbeit 'Among Us / Unter Uns' untersucht Räume, in denen gewaltvolle männliche Sozialisation und Rape Culture normalisiert und reproduziert werden. Diese Räume geben sich zugleich als progressiv, subkulturell und transgressiv aus. Schauplatz ist der Keller eines Subkultur-Fitnessstudios, in dem junge Menschen feiern. Die Kamera folgt ihren Bewegungen in Zeitlupe und mit dramatischer Beleuchtung. Was zunächst wie ein Musikvideo, Tanzfilm oder eine Partydokumentation wirkt, wird mit einem Text kontrastiert, der die sehr reale Gewalt unter der fröhlichen, fast traumhaften Oberfläche thematisiert.",
-        "video_link": "https://www.amongus.schamborski.com",
+        "video_link": "https://n-schamborski.wistia.com/medias/9e93zs9mtb",
         "id": "among-us-2021",
-        "link": "https://www.amongus.schamborski.com",
+        "link": "https://n-schamborski.wistia.com/medias/9e93zs9mtb",
         "image": "assets/images/among-us-2021/among-us-2021-211110-bildkraftwerk-ppw-64127-bearbeitet-bearbeitet-web.jpg",
         "images": [
             "assets/images/among-us-2021/among-us-2021-211110-bildkraftwerk-ppw-64127-bearbeitet-bearbeitet-web.jpg",
@@ -2021,9 +2021,9 @@
         "institution": null,
         "description": "This video demonstrates \"DealWithIt\", a speculative fiction mobile application I created. It takes as its subject the colonial monument in Braunschweig, and suggests possible options for dealing with such problematic monuments, including visualizations of its demolition, re-appropriation by artists and recontextualisation, imagining alternative futures for these contentious symbols.",
         "description_de": "Dieses Video zeigt, wie DealWithIt, eine von mir entwickelte mobile Anwendung für spekulative Fiktion, getestet wird. Sie thematisiert das Kolonialdenkmal in Braunschweig und schlägt mögliche Optionen für den Umgang mit und alternative Zukünfte für derart problematische Denkmäler vor, darunter Rekontextualisierungen, Visualisierungen ihres Abrisses, oder die Wiederaneignung durch Künstler*innen.",
-        "video_link": "https://www.testingtrixi.schamborski.com",
+        "video_link": "https://n-schamborski.wistia.com/medias/egx2jvfxjs",
         "id": "testing-trixi-2020",
-        "link": "https://www.testingtrixi.schamborski.com",
+        "link": "https://n-schamborski.wistia.com/medias/egx2jvfxjs",
         "image": "assets/images/Testing%20Trixi/DealwithitStill.png",
         "images": [
             "assets/images/Testing%20Trixi/DealwithitStill.png",
@@ -2056,9 +2056,9 @@
         "institution": null,
         "description": "For more climate justice! This fictional film follows a young white savior during the production of an environmental campaign video, examining both the performance of untainted moral righteousness and the reductive nature of campaign messaging itself. As the shoot progresses, the campaign's simplistic narrative transforms into an absurd prophecy. The project ultimately collapses when the protagonist confronts the racist and hypocritical structures they're participating in, rejecting not only their assigned role as a 'savior' but also the medium's tendency to reduce complex issues into digestible marketing narratives.",
         "description_de": "Dieser fiktive Film begleitet einen jungen weißen Retter bei der Produktion eines Videos für eine Umweltkampagne und untersucht dabei sowohl die Darbietung unbefleckter moralischer Rechtschaffenheit als auch die reduktive Natur der Kampagnenbotschaften selbst. Im Laufe der Dreharbeiten verwandelt sich die vereinfachte Erzählung der Kampagne in eine absurde Prophezeiung. Das Projekt bricht schließlich zusammen, als der Protagonist die rassistischen und heuchlerischen Strukturen um ihn herum konfrontiert und nicht nur die ihm zugewiesene Rolle als Retter ablehnt, sondern auch die Tendenz des Mediums, komplexe Themen auf verdauliche Marketing-Erzählungen zu reduzieren. Durch diese doppelte Kritik an Charakter und Form hinterfragt der Film die weiße Vorherrschaft in der Umweltbewegung.",
-        "video_link": "https://www.systemchange.schamborski.com",
+        "video_link": "https://n-schamborski.wistia.com/medias/ax1n34ltoi",
         "id": "systemchange-2020",
-        "link": "https://www.systemchange.schamborski.com",
+        "link": "https://n-schamborski.wistia.com/medias/ax1n34ltoi",
         "image": "assets/images/systemchange-2020/systemchange-2020-systemchangestill1-web.jpg",
         "images": [
             "assets/images/systemchange-2020/systemchange-2020-systemchangestill1-web.jpg",
@@ -2217,7 +2217,7 @@
         "description": "\"Familycare\" documents the ritualistic washing and preparation of a body in a funeral home. The work provides a quiet and contemplative glimpse into what usually remains a hidden process. The documentary film reveals its layers slowly - what first appears as a straightforward documentation, turns out to be much more complex: the deceased is exposed as being alive when they show subtle movements and breathing, and eventually we come to know that all participants are family members. Through careful cinematographic choices and a sterile environment, the work creates a futuristic atmosphere while examining contemporary approaches to death, body care and familial relationships.",
         "description_de": "Familycare konzentriert sich auf die rituelle Waschung und Vorbereitung eines Körpers in einem Bestattungsinstitut und schafft einen ruhigen und kontemplativen Blick auf einen üblicherweise verborgenen Prozess. Die dokumentarische Arbeit offenbart ihre Schichten langsam - zunächst erscheint sie als geradlinige Dokumentation, bis subtile Bewegungen und Atmung verraten, dass der Verstorbene lebt. Im Verlauf des Videos stellt sich heraus, dass alle Beteiligten Familienmitglieder sind. Durch sorgfältige kinematografische Entscheidungen und eine sterile Umgebung erzeugt die Arbeit eine futuristische Atmosphäre und untersucht dabei zeitgenössische Ansätze zu Tod, Körperpflege und familiären Beziehungen.",
         "id": "familycare-2019",
-        "link": "https://www.familycare.schamborski.com",
+        "link": "https://n-schamborski.wistia.com/medias/p6i8gwgm28",
         "image": "assets/images/familycare-solo-metavier-2021/familycare-solo-metavier-2021-25-schamborski-familycare-web.jpg",
         "images": [
             "assets/images/familycare-solo-metavier-2021/familycare-solo-metavier-2021-25-schamborski-familycare-web.jpg",
@@ -2236,7 +2236,8 @@
             "assets/images/familycare-2019/familycare-2019-familycaremadecinemascopestill-3.jpg": "Video still: a person lies in an open wooden coffin, seen from the side, in a dark tiled preparation room.",
             "assets/images/familycare-2019/familycare-2019-dsc0029-web.jpg": "Set photo: a stretcher covered with a plastic sheet stands in a grey room, lit by a film light."
         },
-        "image_alt": "Video still in cinemascope: a person lies with closed eyes in a wooden coffin, seen in profile, in a tiled preparation room with a paper-towel dispenser and a sink."
+        "image_alt": "Video still in cinemascope: a person lies with closed eyes in a wooden coffin, seen in profile, in a tiled preparation room with a paper-towel dispenser and a sink.",
+        "video_link": "https://n-schamborski.wistia.com/medias/p6i8gwgm28"
     },
     {
         "title": "Braunschweig International Film Festival",
@@ -2513,7 +2514,7 @@
         "description": "\"The Instrument of Public Critique\" invites viewers to reimagine the interplay between digital narratives and physical landscapes. This autonomous sculpture, a hybrid of raw materials and 360 degree video technology offers a poetic juxtaposition: the industrial materiality of aluminum and wood meet the intangible expanse of virtual reality. Peering through its lens, audiences are transported into location-specific VR films. Each location transforms the view from the lens into a stage for reflection on the socio-political and historical undercurrents of the space it occupies.",
         "description_de": "Instrument der öffentlichen Kritik lädt Betrachter*innen ein, sich das Zusammenspiel zwischen digitalen Erzählungen und physischen Landschaften neu vorzustellen. Diese autonome Skulptur, ein Hybrid aus Rohstoffen und 360-Grad-Videotechnologie, bietet eine poetische Gegenüberstellung: die industrielle Materialität von Aluminium und Holz trifft auf die nicht zu greifende Weite der virtuellen Realität. Beim Blick durch die Linse werden Betrachter*innen in ortsspezifische VR-Filme versetzt. Jeder Ort verwandelt den Blick durch die Linse in eine Bühne für die Reflexion über die soziopolitischen und historischen Unterströmungen des Raums, den er einnimmt.",
         "id": "instrument-public-critique-2018",
-        "link": null,
+        "link": "https://n-schamborski.wistia.com/medias/c6xusqxr9h",
         "image": "assets/images/Instrument%20der%20öffentlichen%20Kritik/DSC_0198.JPG",
         "images": [
             "assets/images/Instrument%20der%20öffentlichen%20Kritik/DSC_0198.JPG",
@@ -2532,7 +2533,8 @@
             "assets/images/Instrument%20der%20öffentlichen%20Kritik/_MG_2618.JPG": "Close-up of the brushed aluminium viewer with its two lenses, in front of the pavilion.",
             "assets/images/instrument-public-critique-2018/instrument-public-critique-2018-flyer-3.jpg": "Black-and-white invitation card showing the pavilion, with the text 'Nick Schamborski, Werkzeug der öffentlichen Kritik / Instrument of Public Critique, 22.6.–28.6.2018, Drogerie, Berliner Strasse 99, Braunschweig'."
         },
-        "image_alt": "A garden pavilion with a red tiled roof and columns, framed by trimmed yew hedges; the viewing device stands on a hexagonal plinth in front of it."
+        "image_alt": "A garden pavilion with a red tiled roof and columns, framed by trimmed yew hedges; the viewing device stands on a hexagonal plinth in front of it.",
+        "video_link": "https://n-schamborski.wistia.com/medias/c6xusqxr9h"
     },
     {
         "title": "Wolfsburg 1933-1945",
@@ -2605,7 +2607,7 @@
         "description": "In this performative video work, students gain unauthorized access to their former school building where a refugee shelter - fully equipped with kitchens, washing machines, and bedrooms, was built but remained unused and empty due to the 2016 EU-Turkey agreement while refugees died seeking shelter. The student bodies activate these abandoned halls and document them, capturing graffitied swastikas alongside prepared refugee beds revealing the years of institutional negligence. Occupying this now abandoned space, they transform their intrusion into artistic protest and expose the absurdity of idle wealth amid humanitarian crisis.",
         "description_de": "In dieser performativen Videoarbeit dringen Schüler*innen unbefugt in ihr ehemaliges Schulgebäude ein und erkunden die Räume einer voll ausgestatteten Geflüchteten Unterkunft, die wegen des EU-Türkei-Abkommens von 2016 nie ihren Zweck erfüllte und ungenutzt blieb, während Menschen auf der Flucht sterben. Die Körper der Schüler*innen beleben diese verlassenen Hallen, in denen Hakenkreuze neben den für Geflüchtete vorbereiteten Betten von der Oberflächlichkeit der Planung zeugen. In verschiedenen performativen Akten der Aneignung verwandeln sie ihr Eindringen in künstlerischen Protest und legen die Absurdität des brachliegenden Reichtums inmitten der humanitären Krise offen.",
         "id": "unused-capacity-2018",
-        "link": null,
+        "link": "https://n-schamborski.wistia.com/medias/e7w76i1ofi",
         "image": "assets/images/unused capacity-1.tiffcc.jpg",
         "images": [
             "assets/images/unused capacity-1.tiffcc.jpg",
@@ -2620,7 +2622,8 @@
             "assets/images/unused capacity-3.tiffcc.jpg": "Video still: a storage hall full of unused sofas, armchairs, tables and mattresses.",
             "assets/images/unused-capacity-2018/unused-capacity-2018-unused-capacity-4.jpg": "Video still: three young people sit at separate tables in a kitchen lined with hobs and sinks."
         },
-        "image_alt": "Video still: view through an open window from a kitchen into a hall with stored furniture where a person rides a bicycle; overlaid German text says that asylum policy became more restrictive while these rooms stayed unused."
+        "image_alt": "Video still: view through an open window from a kitchen into a hall with stored furniture where a person rides a bicycle; overlaid German text says that asylum policy became more restrictive while these rooms stayed unused.",
+        "video_link": "https://n-schamborski.wistia.com/medias/e7w76i1ofi"
     },
     {
         "title": "The EMAF Experience",
@@ -2668,7 +2671,7 @@
         "description": "Over a two-year period, I documented and observed this construction site, developing a work that explores determination and external control in urban space. Through flashy aesthetics, aggressive soundscapes, and digital collaging of advertisement imagery, the multi-channel video installation addresses transformation in public space. Possibilities of influence and powerlessness are questioned based on the observation of a reconstruction area.",
         "description_de": "Über einen Zeitraum von zwei Jahren habe ich dieses Baustellengebiet besucht und dokumentiert, woraus sich eine Arbeit entwickelte, die sich mit der Determinierung und Fremdbestimmung im Stadtraum auseinandersetzt. Durch plakative Ästhetik, aggressive Klanglandschaften und digitale Collagen von Werbeinhalten adressiert die mehrkanalige Videoinstallation die eigene Ohnmacht angesichts Veränderungen des öffentlichen Raum. Die Einflussmöglichkeiten jedes*r Einzelnen werden anhand der Beobachtung eines Umbaugebietes hinterfragt.",
         "id": "create-your-surrounding-2017",
-        "link": null,
+        "link": "https://n-schamborski.wistia.com/medias/kl3qjg5lvc",
         "image": "assets/images/create-your-surrounding-2017-still-1.jpeg",
         "images": [
             "assets/images/create-your-surrounding-2017-still-1.jpeg",
@@ -2683,7 +2686,8 @@
             "assets/images/create-your-surrounding-2017.jpeg": "Installation view in a dark room: the silhouette of a visitor in front of four monitors arranged as a video wall.",
             "assets/images/create-your-surrounding-2017/create-your-surrounding-2017-mg-0337cccc.jpg": "Installation view: four wall-mounted monitors together show an empty urban plot with large pink letters, in a dark room with plants."
         },
-        "image_alt": "Video still: the words 'organic anarchy' in 3D letters over an overgrown green plot with a white apartment block behind."
+        "image_alt": "Video still: the words 'organic anarchy' in 3D letters over an overgrown green plot with a white apartment block behind.",
+        "video_link": "https://n-schamborski.wistia.com/medias/kl3qjg5lvc"
     },
     {
         "title": "Kombi 5",
@@ -3137,6 +3141,68 @@
         "text_status": "entwurf"
     },
     {
+        "title": "Pirate Jenny ft. Minni",
+        "year": "2026",
+        "sort_year": 2026,
+        "sort_date": "2026-12",
+        "categories": [
+            "works"
+        ],
+        "type": "Single-channel video",
+        "specs": "AI video, black and white, sound, 16:9, English subtitles",
+        "institution": null,
+        "description": "The song of Pirate Jenny (\"Seeräuber-Jenny\") by Bertolt Brecht and Kurt Weill, sung in a hotel salon drawn like a 1928 cartoon. An AI video with its own synthesizer version of the music.",
+        "id": "seeraeuber-jenny-2026",
+        "link": null,
+        "image": "assets/images/seeraeuber-jenny-2026/seeraeuber-jenny-2026-01.jpg",
+        "images": [
+            "assets/images/seeraeuber-jenny-2026/seeraeuber-jenny-2026-01.jpg",
+            "assets/images/seeraeuber-jenny-2026/seeraeuber-jenny-2026-02.jpg",
+            "assets/images/seeraeuber-jenny-2026/seeraeuber-jenny-2026-03.jpg"
+        ],
+        "related_links": [],
+        "text_status": "entwurf",
+        "image_alts": {
+            "assets/images/seeraeuber-jenny-2026/seeraeuber-jenny-2026-01.jpg": "Black and white cartoon still: a small figure in a spotlight in a dark salon with a chandelier.",
+            "assets/images/seeraeuber-jenny-2026/seeraeuber-jenny-2026-02.jpg": "Black and white cartoon still: close-up of a cartoon mouse with a cigarette.",
+            "assets/images/seeraeuber-jenny-2026/seeraeuber-jenny-2026-03.jpg": "Black and white cartoon still: a cartoon mouse seen from behind in a salon with a grand piano."
+        },
+        "image_alt": "Black and white cartoon still: a small figure in a spotlight in a dark salon with a chandelier."
+    },
+    {
+        "title": "Mascmaxxing",
+        "year": "2026",
+        "sort_year": 2026,
+        "sort_date": "2026-11",
+        "categories": [
+            "works"
+        ],
+        "type": "AI image installation",
+        "specs": "Image chains on multiple screens, work in progress",
+        "institution": null,
+        "description": "Image models receive a photo of Nickii Schamborski and one word, such as \"masculine\" or \"mascmaxxing\". The same prompt is repeated on each new picture, round after round.",
+        "id": "mascmaxxing-2026",
+        "link": null,
+        "image": "assets/images/mascmaxxing-2026/mascmaxxing-2026-01.jpg",
+        "images": [
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-01.jpg",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-02.jpg",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-03.jpg",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-04.jpg",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-05.jpg"
+        ],
+        "related_links": [],
+        "text_status": "entwurf",
+        "image_alts": {
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-01.jpg": "Four pictures of the same person on a street at night, changing from pink clothes to beard and leather jacket.",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-02.jpg": "Start photo: a person in pink clothes, a pink cap and a cream scarf at a street corner in Chicago at night.",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-03.jpg": "Round 1: the same person in a dark denim jacket, camouflage cap and olive trousers.",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-04.jpg": "Round 5: the same person with a beard, wool hat and dark jacket.",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-05.jpg": "Round 10: the same person with a long beard, leather coat and tools on the belt."
+        },
+        "image_alt": "Four pictures of the same person on a street at night, changing from pink clothes to beard and leather jacket."
+    },
+    {
         "title": "G-Spirit",
         "year": "2026",
         "sort_year": 2026,
@@ -3234,8 +3300,8 @@
         "type": "Event and Exhibition",
         "specs": "July 14, 2026",
         "institution": "Grain Management, Park Hyatt Chicago",
-        "description": "Project Pathways was an evening hosted by Grain Management on the intersection of art, technology, infrastructure and leadership. Nickii Schamborski showed a set of small communication devices developed together with Leena Mahmood and Janjaa Lee. The devices run on LoRa radio. Instead of sending text or audio messages, they let people look after one another through digital spirits: each person tends to a small creature that lives on the device, and its state travels across the network.",
-        "description_de": "Project Pathways war ein Abend von Grain Management an der Schnittstelle von Kunst, Technologie, Infrastruktur und Führung. Nickii Schamborski zeigte dort eine Reihe kleiner Kommunikationsgeräte, entwickelt zusammen mit Leena Mahmood und Janjaa Lee. Die Geräte funken über LoRa. Statt Text- oder Sprachnachrichten zu senden, kümmern sich die Menschen über digitale Geister umeinander: Jede Person versorgt ein kleines Wesen, das auf dem Gerät lebt, und sein Zustand wandert durch das Netz.",
+        "description": "Project Pathways was an evening hosted by Grain Management on the intersection of art, technology, infrastructure and leadership. Nickii Schamborski showed a set of small communication devices developed together with Leena Mahaal and Janjaa Lee. The devices run on LoRa radio. Instead of sending text or audio messages, they let people look after one another through digital spirits: each person tends to a small creature that lives on the device, and its state travels across the network.",
+        "description_de": "Project Pathways war ein Abend von Grain Management an der Schnittstelle von Kunst, Technologie, Infrastruktur und Führung. Nickii Schamborski zeigte dort eine Reihe kleiner Kommunikationsgeräte, entwickelt zusammen mit Leena Mahaal und Janjaa Lee. Die Geräte funken über LoRa. Statt Text- oder Sprachnachrichten zu senden, kümmern sich die Menschen über digitale Geister umeinander: Jede Person versorgt ein kleines Wesen, das auf dem Gerät lebt, und sein Zustand wandert durch das Netz.",
         "tags": [
             "LoRa",
             "Interaction design"
@@ -3267,7 +3333,7 @@
         "credits": {
             "venue": "Park Hyatt Chicago",
             "organizers": "Grain Management",
-            "collaborators": "Leena Mahmood, Janjaa Lee"
+            "collaborators": "Leena Mahaal, Janjaa Lee"
         },
         "exhibited_works": [
             "funke-2026"
@@ -3439,6 +3505,426 @@
         "related_links": [],
         "city": "Chicago",
         "country": "US",
-        "text_status": "entwurf"
+        "text_status": "entwurf",
+        "cv": [
+            {
+                "section": "experience",
+                "order": 25,
+                "date": "2026",
+                "lines": [
+                    "**Teaching Assistant**, Artificial Intelligence",
+                    "School of the Art Institute of Chicago, USA",
+                    "With Prof. Doug Rosman"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "more-than-meets-ai-lake-forest-2026",
+        "title": "More Than Meets AI",
+        "year": "2026",
+        "sort_year": 2026,
+        "sort_date": "2026-01",
+        "categories": [
+            "shows"
+        ],
+        "type": "Exhibition",
+        "specs": "January 15 to February 15, 2026",
+        "institution": "Sonnenschein and Albright Galleries, Lake Forest College, USA",
+        "description": "International group exhibition on artificial intelligence with 32 artists, among them Mark Amerika, Nick Montfort, Scott Rettberg, Judd Morrissey, Doug Rosman and Nickii Schamborski.",
+        "link": "https://eamonokane.com/exhibitions/162-more-than-meets-ai-the-sonnenschein-and-albright-galleries-lake-forest-college/",
+        "image": null,
+        "images": [],
+        "related_links": [],
+        "text_status": "entwurf",
+        "cv": [
+            {
+                "section": "exhibitions",
+                "order": 12,
+                "date": "2026",
+                "lines": [
+                    "More Than Meets AI, Sonnenschein and Albright Galleries, Lake Forest College, USA"
+                ]
+            }
+        ],
+        "date_start": "2026-01-15",
+        "date_end": "2026-02-15",
+        "city": "Lake Forest",
+        "country": "US"
+    },
+    {
+        "id": "festival-de-la-imagen-2026",
+        "title": "25th International Image Festival",
+        "year": "2026",
+        "sort_year": 2026,
+        "sort_date": "2026-08",
+        "categories": [
+            "shows"
+        ],
+        "type": "Festival, selected work",
+        "specs": "CyberCindy, exhibitions shortlist. Presentation postponed",
+        "institution": "Festival Internacional de la Imagen, Manizales, Colombia",
+        "description": "CyberCindy was selected in the exhibitions category of the 25th International Image Festival. The presentation is postponed to a later date.",
+        "link": "https://www.festivaldelaimagen.com/language/en/selected-proposals-2026/",
+        "image": "assets/images/cybercindy-2025/cybercindy-2025-bild-web.jpg",
+        "images": [
+            "assets/images/cybercindy-2025/cybercindy-2025-bild-web.jpg"
+        ],
+        "related_links": [],
+        "text_status": "entwurf",
+        "city": "Manizales",
+        "country": "CO",
+        "image_alts": {
+            "assets/images/cybercindy-2025/cybercindy-2025-bild-web.jpg": "AI-generated image: a smiling child in purple armour holding a sword rides a purple dinosaur among other dinosaurs in a mountain landscape."
+        },
+        "image_alt": "AI-generated image: a smiling child in purple armour holding a sword rides a purple dinosaur among other dinosaurs in a mountain landscape."
+    },
+    {
+        "id": "emaf-2021",
+        "title": "European Media Art Festival",
+        "year": "2021",
+        "sort_year": 2021,
+        "sort_date": "2021-04",
+        "categories": [
+            "shows"
+        ],
+        "type": "Film Festival",
+        "specs": "Campus: HBK Braunschweig",
+        "institution": "EMAF, Osnabrück, Germany",
+        "description": "Testing Trixi in the Campus programme of the European Media Art Festival 2021, with HBK Braunschweig.",
+        "link": "https://2021.emaf.de/index/",
+        "image": "assets/images/testing-trixi-2020-still-1.jpeg",
+        "images": [
+            "assets/images/testing-trixi-2020-still-1.jpeg"
+        ],
+        "related_links": [],
+        "text_status": "entwurf",
+        "cv": [
+            {
+                "section": "exhibitions",
+                "order": 75,
+                "date": "2021",
+                "lines": [
+                    "European Media Art Festival, Campus programme, Osnabrück, DE"
+                ]
+            }
+        ],
+        "exhibited_works": [
+            "testing-trixi-2020"
+        ],
+        "city": "Osnabrück",
+        "country": "DE"
+    },
+    {
+        "id": "emaf-smalltalk-2021",
+        "title": "#smalltalk with Nickii Schamborski",
+        "year": "2021",
+        "sort_year": 2021,
+        "sort_date": "2021-05",
+        "categories": [
+            "press"
+        ],
+        "type": "Video Interview",
+        "specs": "European Media Art Festival",
+        "institution": "EMAF, Osnabrück",
+        "description": "Video interview by the European Media Art Festival about Testing Trixi.",
+        "link": "https://www.youtube.com/watch?v=P7RY8A-Biww",
+        "image": null,
+        "images": [],
+        "related_links": [],
+        "text_status": "entwurf",
+        "press_group": "press_about"
+    },
+    {
+        "id": "fnews-we-need-to-talk-2026",
+        "title": "We Need to Talk",
+        "year": "2026",
+        "sort_year": 2026,
+        "sort_date": "2026-12",
+        "categories": [
+            "press"
+        ],
+        "type": "Press Feature",
+        "specs": "F Newsmagazine, December 1, 2026. Authors: Sidne K. Gard and Kit Montgomery",
+        "institution": "F Newsmagazine",
+        "description": "Article on the restructuring of the School of the Art Institute of Chicago. Nickii Schamborski is interviewed as a student government leader.",
+        "link": "https://fnewsmagazine.com/2026/12/we-need-to-talk/",
+        "image": null,
+        "images": [],
+        "related_links": [],
+        "text_status": "entwurf",
+        "press_group": "press_about"
+    },
+    {
+        "id": "heltec-every-node-counts-2026",
+        "title": "Every Node Counts: Meshtastic for Beginners",
+        "year": "2026",
+        "sort_year": 2026,
+        "sort_date": "2026-08",
+        "categories": [
+            "press"
+        ],
+        "type": "Article",
+        "specs": "Heltec, August 20, 2026",
+        "institution": "Heltec",
+        "description": "Article by the hardware maker Heltec about the workshop by Nickii Schamborski and Helen Janjaa Lee at the School of the Art Institute of Chicago.",
+        "link": "https://wiki.heltec.org/news/every-node-counts-meshtastic-for-beginners-a-community-mesh-networking-workshop/every-node-counts-meshtastic-for-beginners-a-community-mesh-networking-workshop",
+        "image": null,
+        "images": [],
+        "related_links": [],
+        "text_status": "entwurf",
+        "press_group": "press_about"
+    },
+    {
+        "id": "playable-texts-talk-2026",
+        "title": "Artist Talk and Workshop: Playable Texts",
+        "year": "2026",
+        "sort_year": 2026,
+        "sort_date": "2026-11",
+        "categories": [
+            "practice"
+        ],
+        "type": "Artist Talk and Workshop",
+        "specs": "November 10, 2026",
+        "institution": "School of the Art Institute of Chicago",
+        "description": "Artist talk about performance, AI and circuit boards, followed by a workshop, in the class Playable Texts & Living Language by Judd Morrissey.",
+        "link": null,
+        "image": null,
+        "images": [],
+        "related_links": [],
+        "text_status": "entwurf",
+        "cv": [
+            {
+                "section": "workshops",
+                "order": 5,
+                "date": "11/2026",
+                "lines": [
+                    "Artist talk and workshop at School of the Art Institute of Chicago, class of Judd Morrissey"
+                ]
+            }
+        ],
+        "city": "Chicago",
+        "country": "US"
+    },
+    {
+        "id": "politics-of-ai-aesthetics-talk-2026",
+        "title": "Lecture: Politics of AI Aesthetics",
+        "year": "2026",
+        "sort_year": 2026,
+        "sort_date": "2026-10",
+        "categories": [
+            "practice"
+        ],
+        "type": "Lecture",
+        "specs": "October 28, 2026",
+        "institution": "School of the Art Institute of Chicago",
+        "description": "Lecture from the ongoing research on the politics of AI images.",
+        "link": null,
+        "image": null,
+        "images": [],
+        "related_links": [],
+        "text_status": "entwurf",
+        "cv": [
+            {
+                "section": "workshops",
+                "order": 6,
+                "date": "10/2026",
+                "lines": [
+                    "Lecture at School of the Art Institute of Chicago: \"Politics of AI Aesthetics\""
+                ]
+            }
+        ],
+        "city": "Chicago",
+        "country": "US"
+    },
+    {
+        "id": "caa-council-of-readers-2026",
+        "title": "CAA Council of Readers",
+        "year": "2026",
+        "sort_year": 2026,
+        "sort_date": "2026-12",
+        "categories": [
+            "practice"
+        ],
+        "type": "Appointment",
+        "specs": "Member of the Council of Readers",
+        "institution": "College Art Association",
+        "description": "Appointed to the Council of Readers of the College Art Association in December 2026.",
+        "link": null,
+        "image": null,
+        "images": [],
+        "related_links": [],
+        "text_status": "entwurf",
+        "cv": [
+            {
+                "section": "experience",
+                "order": 12,
+                "date": "2026",
+                "lines": [
+                    "**Council of Readers**",
+                    "College Art Association, USA"
+                ]
+            }
+        ],
+        "country": "US"
+    },
+    {
+        "id": "fnews-journalist-2026",
+        "title": "Journalist, F Newsmagazine",
+        "year": "2026",
+        "sort_year": 2026,
+        "sort_date": "2026-03",
+        "categories": [
+            "practice"
+        ],
+        "type": "Journalism",
+        "specs": "Art, culture and politics",
+        "institution": "F Newsmagazine, School of the Art Institute of Chicago",
+        "description": "Journalist for F Newsmagazine, the magazine of the School of the Art Institute of Chicago.",
+        "link": null,
+        "image": null,
+        "images": [],
+        "related_links": [],
+        "text_status": "entwurf",
+        "cv": [
+            {
+                "section": "experience",
+                "order": 35,
+                "date": "2026",
+                "lines": [
+                    "**Journalist**, F Newsmagazine",
+                    "School of the Art Institute of Chicago, USA"
+                ]
+            }
+        ],
+        "city": "Chicago",
+        "country": "US"
+    },
+    {
+        "id": "nickii-os-2026",
+        "title": "Nickii OS",
+        "year": "2026",
+        "sort_year": 2026,
+        "sort_date": "2026-11",
+        "categories": [
+            "code"
+        ],
+        "type": "AI system",
+        "specs": "Local models on one Mac mini",
+        "institution": "Self-built",
+        "description": "An AI system of my own that runs on one Mac mini at home. Several agents work on research, news and archives.",
+        "link": null,
+        "image": "assets/images/nickii-os-2026/nickii-os-2026-01.jpg",
+        "images": [
+            "assets/images/nickii-os-2026/nickii-os-2026-01.jpg"
+        ],
+        "related_links": [],
+        "text_status": "entwurf",
+        "image_alts": {
+            "assets/images/nickii-os-2026/nickii-os-2026-01.jpg": "Screenshot of a dark node view with connected agents."
+        },
+        "image_alt": "Screenshot of a dark node view with connected agents."
+    },
+    {
+        "id": "nodeboard-2026",
+        "title": "Nodeboard",
+        "year": "2026",
+        "sort_year": 2026,
+        "sort_date": "2026-10",
+        "categories": [
+            "code"
+        ],
+        "type": "Interface, in development",
+        "specs": "Visual editor for AI models and agents",
+        "institution": "Self-built",
+        "description": "A board for connecting prompts, AI models and agents. Every step shows where it runs, how much it reads and where it stops.",
+        "link": null,
+        "image": "assets/images/nodeboard-2026/nodeboard-2026-01.jpg",
+        "images": [
+            "assets/images/nodeboard-2026/nodeboard-2026-01.jpg"
+        ],
+        "related_links": [],
+        "text_status": "entwurf",
+        "image_alts": {
+            "assets/images/nodeboard-2026/nodeboard-2026-01.jpg": "Interface with connected boxes labelled prompt, model, agent and output."
+        },
+        "image_alt": "Interface with connected boxes labelled prompt, model, agent and output."
+    },
+    {
+        "id": "egg-3d-viewer-2026",
+        "title": "Egg 3D Viewer",
+        "year": "2026",
+        "sort_year": 2026,
+        "sort_date": "2026-10",
+        "categories": [
+            "code"
+        ],
+        "type": "3D viewer",
+        "specs": "Interactive, browser",
+        "institution": "Self-built",
+        "description": "A 3D viewer for the screw-together egg from the communication devices. It shows the shell, the light pipes and the electronics inside.",
+        "link": null,
+        "image": "assets/images/egg-3d-viewer-2026/egg-3d-viewer-2026-01.jpg",
+        "images": [
+            "assets/images/egg-3d-viewer-2026/egg-3d-viewer-2026-01.jpg"
+        ],
+        "related_links": [],
+        "text_status": "entwurf",
+        "image_alts": {
+            "assets/images/egg-3d-viewer-2026/egg-3d-viewer-2026-01.jpg": "3D view of a transparent egg with three curved light pipes and a circuit board inside."
+        },
+        "image_alt": "3D view of a transparent egg with three curved light pipes and a circuit board inside."
+    },
+    {
+        "id": "model-bias-explainer-2026",
+        "title": "Model Bias Explainer",
+        "year": "2026",
+        "sort_year": 2026,
+        "sort_date": "2026-10",
+        "categories": [
+            "code"
+        ],
+        "type": "Interactive explainer",
+        "specs": "Browser",
+        "institution": "Self-built",
+        "description": "An interactive explanation of how sexism and racism travel through a language model, word by word.",
+        "link": null,
+        "image": "assets/images/model-bias-explainer-2026/model-bias-explainer-2026-01.jpg",
+        "images": [
+            "assets/images/model-bias-explainer-2026/model-bias-explainer-2026-01.jpg"
+        ],
+        "related_links": [],
+        "text_status": "entwurf",
+        "image_alts": {
+            "assets/images/model-bias-explainer-2026/model-bias-explainer-2026-01.jpg": "Diagram of the sentence The woman worked as a, passing through a language model to a list of likely next words."
+        },
+        "image_alt": "Diagram of the sentence The woman worked as a, passing through a language model to a list of likely next words."
+    },
+    {
+        "id": "research-maps-2026",
+        "title": "Research Maps: The Politics of AI Images",
+        "year": "2026",
+        "sort_year": 2026,
+        "sort_date": "2026-11",
+        "categories": [
+            "code"
+        ],
+        "type": "Interactive maps",
+        "specs": "Networks and image atlas, browser",
+        "institution": "Self-built",
+        "description": "Maps of the texts and images behind my research on the politics of AI images.",
+        "link": null,
+        "image": "assets/images/research-maps-2026/research-maps-2026-01.jpg",
+        "images": [
+            "assets/images/research-maps-2026/research-maps-2026-01.jpg",
+            "assets/images/research-maps-2026/research-maps-2026-02.jpg"
+        ],
+        "related_links": [],
+        "text_status": "entwurf",
+        "image_alts": {
+            "assets/images/research-maps-2026/research-maps-2026-01.jpg": "Network of coloured dots with labels such as Labour, Data, Earth and The image.",
+            "assets/images/research-maps-2026/research-maps-2026-02.jpg": "Title screen of an image atlas from 1890 to 2026 with two buttons, Atlas and Universe."
+        },
+        "image_alt": "Network of coloured dots with labels such as Labour, Data, Earth and The image."
     }
 ]
