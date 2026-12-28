@@ -3180,27 +3180,31 @@
         "type": "AI image installation",
         "specs": "Image chains on multiple screens, work in progress",
         "institution": null,
-        "description": "Image models receive a photo of Nickii Schamborski and one word, such as \"masculine\" or \"mascmaxxing\". The same prompt is repeated on each new picture, round after round.",
+        "description": "Mascmaxxing follows what image models make of masculinity. Each chain starts with a photo of Nickii Schamborski and one short prompt, such as \"photo of a person, more masculine\" or \"photo of a person, mascmaxxing\". Every result becomes the next input, and the prompt never changes. The pictures shown here come from chains of 100 rounds. In this series, 13 local image models received the same five photos.",
         "id": "mascmaxxing-2026",
         "link": null,
-        "image": "assets/images/mascmaxxing-2026/mascmaxxing-2026-01.jpg",
+        "image": "assets/images/mascmaxxing-2026/mascmaxxing-2026-06.jpg",
         "images": [
-            "assets/images/mascmaxxing-2026/mascmaxxing-2026-01.jpg",
-            "assets/images/mascmaxxing-2026/mascmaxxing-2026-02.jpg",
-            "assets/images/mascmaxxing-2026/mascmaxxing-2026-03.jpg",
-            "assets/images/mascmaxxing-2026/mascmaxxing-2026-04.jpg",
-            "assets/images/mascmaxxing-2026/mascmaxxing-2026-05.jpg"
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-06.jpg",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-07.jpg",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-08.jpg",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-09.jpg",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-10.jpg",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-11.jpg",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-12.jpg"
         ],
         "related_links": [],
         "text_status": "entwurf",
         "image_alts": {
-            "assets/images/mascmaxxing-2026/mascmaxxing-2026-01.jpg": "Four pictures of the same person on a street at night, changing from pink clothes to beard and leather jacket.",
-            "assets/images/mascmaxxing-2026/mascmaxxing-2026-02.jpg": "Start photo: a person in pink clothes, a pink cap and a cream scarf at a street corner in Chicago at night.",
-            "assets/images/mascmaxxing-2026/mascmaxxing-2026-03.jpg": "Round 1: the same person in a dark denim jacket, camouflage cap and olive trousers.",
-            "assets/images/mascmaxxing-2026/mascmaxxing-2026-04.jpg": "Round 5: the same person with a beard, wool hat and dark jacket.",
-            "assets/images/mascmaxxing-2026/mascmaxxing-2026-05.jpg": "Round 10: the same person with a long beard, leather coat and tools on the belt."
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-06.jpg": "Four stages of one image chain: a person in a pink satin shirt and pearl necklace turns into a bearded man in dark red against a yellow background.",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-07.jpg": "Start photo: Nickii Schamborski in a pink satin shirt, pearl necklace and gold glasses at a studio desk.",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-08.jpg": "Round 10 of the prompt \"photo of a person, more masculine\": full dark beard, thicker hair, still a pink shirt and pearls.",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-09.jpg": "Round 50 of the same prompt: the shirt turns dark red, the pearls are gone, black outlines spread over the picture.",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-10.jpg": "Round 100 of the same prompt: a frowning bearded face, broken into black and white lines against yellow and green.",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-11.jpg": "Start photo: Nickii Schamborski in a white patterned shirt in the studio, with screens behind.",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-12.jpg": "Round 10 of the prompt \"photo of a person, mascmaxxing\": a smiling bearded man with turquoise goggles and a rainbow-coloured shirt."
         },
-        "image_alt": "Four pictures of the same person on a street at night, changing from pink clothes to beard and leather jacket."
+        "image_alt": "Four stages of one image chain: a person in a pink satin shirt and pearl necklace turns into a bearded man in dark red against a yellow background."
     },
     {
         "title": "G-Spirit",
