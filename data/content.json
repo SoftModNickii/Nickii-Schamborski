@@ -2515,22 +2515,22 @@
         "description_de": "Instrument der öffentlichen Kritik lädt Betrachter*innen ein, sich das Zusammenspiel zwischen digitalen Erzählungen und physischen Landschaften neu vorzustellen. Diese autonome Skulptur, ein Hybrid aus Rohstoffen und 360-Grad-Videotechnologie, bietet eine poetische Gegenüberstellung: die industrielle Materialität von Aluminium und Holz trifft auf die nicht zu greifende Weite der virtuellen Realität. Beim Blick durch die Linse werden Betrachter*innen in ortsspezifische VR-Filme versetzt. Jeder Ort verwandelt den Blick durch die Linse in eine Bühne für die Reflexion über die soziopolitischen und historischen Unterströmungen des Raums, den er einnimmt.",
         "id": "instrument-public-critique-2018",
         "link": "https://n-schamborski.wistia.com/medias/c6xusqxr9h",
-        "image": "assets/images/Instrument%20der%20öffentlichen%20Kritik/DSC_0198.JPG",
+        "image": "assets/images/instrument-public-critique-2018/instrument-public-critique-2018-04.jpg",
         "images": [
-            "assets/images/Instrument%20der%20öffentlichen%20Kritik/DSC_0198.JPG",
-            "assets/images/Instrument%20der%20öffentlichen%20Kritik/DSC_0203.JPG",
-            "assets/images/Instrument%20der%20öffentlichen%20Kritik/DSC_0223.JPG",
-            "assets/images/Instrument%20der%20öffentlichen%20Kritik/_MG_2604.JPG",
-            "assets/images/Instrument%20der%20öffentlichen%20Kritik/_MG_2618.JPG",
+            "assets/images/instrument-public-critique-2018/instrument-public-critique-2018-04.jpg",
+            "assets/images/instrument-public-critique-2018/instrument-public-critique-2018-05.jpg",
+            "assets/images/instrument-public-critique-2018/instrument-public-critique-2018-06.jpg",
+            "assets/images/instrument-public-critique-2018/instrument-public-critique-2018-07.jpg",
+            "assets/images/instrument-public-critique-2018/instrument-public-critique-2018-08.jpg",
             "assets/images/instrument-public-critique-2018/instrument-public-critique-2018-flyer-3.jpg"
         ],
         "related_links": [],
         "image_alts": {
-            "assets/images/Instrument%20der%20öffentlichen%20Kritik/DSC_0198.JPG": "A garden pavilion with a red tiled roof and columns, framed by trimmed yew hedges; the viewing device stands on a hexagonal plinth in front of it.",
-            "assets/images/Instrument%20der%20öffentlichen%20Kritik/DSC_0203.JPG": "Closer view of the pavilion: the binocular viewing device on its grey and magenta plinth between trimmed hedges.",
-            "assets/images/Instrument%20der%20öffentlichen%20Kritik/DSC_0223.JPG": "The sculpture: a metal binocular viewer on a pole, mounted on a stepped hexagonal plinth with magenta edges, in a formal garden with a white castle behind.",
-            "assets/images/Instrument%20der%20öffentlichen%20Kritik/_MG_2604.JPG": "Close-up of the aluminium binocular housing with two eyepieces, the formal garden and castle in the background.",
-            "assets/images/Instrument%20der%20öffentlichen%20Kritik/_MG_2618.JPG": "Close-up of the brushed aluminium viewer with its two lenses, in front of the pavilion.",
+            "assets/images/instrument-public-critique-2018/instrument-public-critique-2018-04.jpg": "A garden pavilion with a red tiled roof and columns, framed by trimmed yew hedges; the viewing device stands on a hexagonal plinth in front of it.",
+            "assets/images/instrument-public-critique-2018/instrument-public-critique-2018-05.jpg": "Closer view of the pavilion: the binocular viewing device on its grey and magenta plinth between trimmed hedges.",
+            "assets/images/instrument-public-critique-2018/instrument-public-critique-2018-06.jpg": "The sculpture: a metal binocular viewer on a pole, mounted on a stepped hexagonal plinth with magenta edges, in a formal garden with a white castle behind.",
+            "assets/images/instrument-public-critique-2018/instrument-public-critique-2018-07.jpg": "Close-up of the aluminium binocular housing with two eyepieces, the formal garden and castle in the background.",
+            "assets/images/instrument-public-critique-2018/instrument-public-critique-2018-08.jpg": "Close-up of the brushed aluminium viewer with its two lenses, in front of the pavilion.",
             "assets/images/instrument-public-critique-2018/instrument-public-critique-2018-flyer-3.jpg": "Black-and-white invitation card showing the pavilion, with the text 'Nick Schamborski, Werkzeug der öffentlichen Kritik / Instrument of Public Critique, 22.6.–28.6.2018, Drogerie, Berliner Strasse 99, Braunschweig'."
         },
         "image_alt": "A garden pavilion with a red tiled roof and columns, framed by trimmed yew hedges; the viewing device stands on a hexagonal plinth in front of it.",
@@ -3361,7 +3361,7 @@
             "Representation"
         ],
         "id": "saic-student-government-2026-2027",
-        "link": "https://www.saic.edu/campus-life/student-government",
+        "link": "https://www.saic.edu/campus-life",
         "image": "assets/images/saic-student-government-2026-2027/saic-student-government-2026-2027-02.jpg",
         "images": [
             "assets/images/saic-student-government-2026-2027/saic-student-government-2026-2027-02.jpg",
@@ -3424,7 +3424,7 @@
             }
         ],
         "id": "saic-lowres-mfa-ta-2026",
-        "link": "https://www.saic.edu/academics/departments/low-residency-mfa",
+        "link": "https://www.saic.edu/low-residency-mfa",
         "image": null,
         "images": [],
         "related_links": [],
