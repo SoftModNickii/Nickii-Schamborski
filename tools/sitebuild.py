@@ -402,6 +402,31 @@ def work_jsonld(item, by_id, site):
     return json.dumps(data, indent=2, ensure_ascii=False)
 
 
+def render_loops(item):
+    """Kurze stumme Videos, die wie GIFs von selbst laufen (auch auf dem Handy)."""
+    figs = "\n".join(
+        f'            <figure class="work-loop">\n'
+        f'                <video src="../{url_path(l["src"])}" poster="../{url_path(l["poster"])}" '
+        f'width="480" height="480" autoplay muted loop playsinline preload="metadata" aria-label="{esc(l["alt"])}"></video>\n'
+        f'                <figcaption>{esc(l["caption"])}</figcaption>\n'
+        f'            </figure>' for l in item["loops"])
+    note = f'        <p class="work-loops-note">{esc(item["loops_note"])}</p>\n' if item.get("loops_note") else ""
+    return (f'        <section class="work-loops" aria-label="Loops">\n        <div class="work-loops-grid">\n{figs}\n        </div>\n{note}'
+            '        <button type="button" class="work-loops-toggle" aria-pressed="false">Pause loops</button>\n'
+            '        </section>\n        <script src="../js/work-loops.js?v=20261228" defer></script>\n')
+
+
+def render_overview(item):
+    o = item.get("overview")
+    if not o:
+        return ""
+    alt = (item.get("image_alts") or {}).get(o["image"], item["title"])
+    return (f'        <figure class="work-overview">\n'
+            f'            <a href="../{url_path(o["large"])}"><img src="../{url_path(o["image"])}" alt="{esc(alt)} Opens the large version." loading="lazy" decoding="async"></a>\n'
+            f'            <figcaption><strong>{esc(o["count"])}</strong> {esc(o["caption"])} <a href="../{url_path(o["large"])}">Open large</a></figcaption>\n'
+            f'        </figure>\n')
+
+
 def render_work(item, by_id, site, prev_next):
     base = site["base_url"]
     iid = item["id"]
@@ -416,7 +441,11 @@ def render_work(item, by_id, site, prev_next):
         alt = f"{title} ({item['year']}), {lower_first(item.get('type') or 'work')} by Nickii Schamborski, image {i} of {n}"
         if (item.get("image_alts") or {}).get(p):
             alt = f"{item['image_alts'][p]} {title} ({item['year']}) by Nickii Schamborski."
-        cap = f"Image {i} of {n}" + (f" · {credit}" if credit else "")
+        overview = item.get("overview") or {}
+        if p == overview.get("image"):
+            continue  # steht als grosses Raster am Ende
+        cap = (item.get("image_captions") or {}).get(p) or f"Image {i} of {n}"
+        cap += f" · {credit}" if credit else ""
         loading = 'fetchpriority="high"' if i == 1 else 'loading="lazy"'
         figures.append(
             f'            <figure class="work-figure{" is-lead" if i == 1 else ""}">\n'
@@ -451,6 +480,13 @@ def render_work(item, by_id, site, prev_next):
         desc += f'        <section class="work-text" lang="en">\n            <h2>About the work</h2>\n{paragraphs(item["description"])}\n        </section>\n'
     if item.get("description_de"):
         desc += f'        <section class="work-text" lang="de">\n            <h2>Zur Arbeit</h2>\n{paragraphs(item["description_de"])}\n        </section>\n'
+    # Reihenfolge: normal erst alle Bilder, dann der Text. Mit Loops: Hauptbild, Text, Loops, Bilder, Raster.
+    gallery = '        <div class="work-gallery">\n' + "\n".join(figures) + "\n        </div>\n"
+    body = gallery + desc
+    if item.get("loops"):
+        body = ('        <div class="work-gallery">\n' + figures[0] + "\n        </div>\n" + desc + render_loops(item)
+                + '        <div class="work-gallery is-dense">\n' + "\n".join(figures[1:]) + "\n        </div>\n"
+                + render_overview(item))
     prev, nxt = prev_next
     pager = '        <nav class="work-pager" aria-label="More works">\n'
     if prev:
@@ -478,7 +514,7 @@ def render_work(item, by_id, site, prev_next):
     {FONTS}
     {icons('../')}
     <link rel="stylesheet" href="../css/style.css?v=20261008">
-    <link rel="stylesheet" href="../css/work.css?v=20261008">
+    <link rel="stylesheet" href="../css/work.css?v=20261228">
     <script type="application/ld+json">
 {work_jsonld(item, by_id, site)}
     </script>
@@ -497,10 +533,7 @@ def render_work(item, by_id, site, prev_next):
         <h1>{esc(title)}</h1>
         <p class="work-kicker">{esc(item['year'].replace('/', '–'))} · {esc(item.get('type') or '')}</p>
         <p class="work-summary">{esc(summ)}</p>
-        <div class="work-gallery">
-{chr(10).join(figures)}
-        </div>
-{desc}        <section class="work-facts">
+{body}        <section class="work-facts">
             <h2>Details</h2>
             <dl>
 {fact_html}

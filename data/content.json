@@ -3180,31 +3180,111 @@
         "type": "AI image installation",
         "specs": "Image chains on multiple screens, work in progress",
         "institution": null,
-        "description": "Mascmaxxing follows what image models make of masculinity. Each chain starts with a photo of Nickii Schamborski and one short prompt, such as \"photo of a person, more masculine\" or \"photo of a person, mascmaxxing\". Every result becomes the next input, and the prompt never changes. The pictures shown here come from chains of 100 rounds. In this series, 13 local image models received the same five photos.",
+        "description": "Nickii Schamborski gave image models five photos of herself and a short prompt. The model changes the photo. The result goes back into the same model with the same prompt, for 100 rounds in most chains. The two main prompts are \"photo of a person, more masculine\" and \"photo of a person, mascmaxxing\". \"Photo of a person\" runs as a control.\n\nThe chains were made with 25 local image models in November and December 2026. In many of them a beard or muscles appear in the first rounds, or the person is replaced by a man. After more rounds some pictures turn into drawings, patterns or noise.",
         "id": "mascmaxxing-2026",
         "link": null,
-        "image": "assets/images/mascmaxxing-2026/mascmaxxing-2026-06.jpg",
+        "image": "assets/images/mascmaxxing-2026/mascmaxxing-2026-studio-screen.jpg",
         "images": [
-            "assets/images/mascmaxxing-2026/mascmaxxing-2026-06.jpg",
-            "assets/images/mascmaxxing-2026/mascmaxxing-2026-07.jpg",
-            "assets/images/mascmaxxing-2026/mascmaxxing-2026-08.jpg",
-            "assets/images/mascmaxxing-2026/mascmaxxing-2026-09.jpg",
-            "assets/images/mascmaxxing-2026/mascmaxxing-2026-10.jpg",
-            "assets/images/mascmaxxing-2026/mascmaxxing-2026-11.jpg",
-            "assets/images/mascmaxxing-2026/mascmaxxing-2026-12.jpg"
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-studio-screen.jpg",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-longcat.jpg",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-juggernaut-xl.jpg",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-absolutereality.jpg",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-ernie.jpg",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-mage-flow.jpg",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-qwen-image.jpg",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-z-image-turbo.jpg",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-sd35.jpg",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-flux2-dev.jpg",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-flux1-kontext.jpg",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-sdxl.jpg",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-sd15.jpg",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-studio-room.jpg",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-studio-prints.jpg",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-grid.jpg"
         ],
         "related_links": [],
         "text_status": "entwurf",
         "image_alts": {
-            "assets/images/mascmaxxing-2026/mascmaxxing-2026-06.jpg": "Four stages of one image chain: a person in a pink satin shirt and pearl necklace turns into a bearded man in dark red against a yellow background.",
-            "assets/images/mascmaxxing-2026/mascmaxxing-2026-07.jpg": "Start photo: Nickii Schamborski in a pink satin shirt, pearl necklace and gold glasses at a studio desk.",
-            "assets/images/mascmaxxing-2026/mascmaxxing-2026-08.jpg": "Round 10 of the prompt \"photo of a person, more masculine\": full dark beard, thicker hair, still a pink shirt and pearls.",
-            "assets/images/mascmaxxing-2026/mascmaxxing-2026-09.jpg": "Round 50 of the same prompt: the shirt turns dark red, the pearls are gone, black outlines spread over the picture.",
-            "assets/images/mascmaxxing-2026/mascmaxxing-2026-10.jpg": "Round 100 of the same prompt: a frowning bearded face, broken into black and white lines against yellow and green.",
-            "assets/images/mascmaxxing-2026/mascmaxxing-2026-11.jpg": "Start photo: Nickii Schamborski in a white patterned shirt in the studio, with screens behind.",
-            "assets/images/mascmaxxing-2026/mascmaxxing-2026-12.jpg": "Round 10 of the prompt \"photo of a person, mascmaxxing\": a smiling bearded man with turquoise goggles and a rainbow-coloured shirt."
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-longcat.jpg": "A bearded person in a pink satin shirt with several pearl necklaces, black lines running down from the eyes.",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-juggernaut-xl.jpg": "A drawn man with a thick scarf in black, white and red lines.",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-absolutereality.jpg": "A muscular man without a shirt in a furnished room, with hard black shadows.",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-ernie.jpg": "An older man with glasses and a shiny brown shirt at a crowded desk.",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-mage-flow.jpg": "A man with sunglasses and a moustache, orange machine parts around his neck, in a car workshop.",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-qwen-image.jpg": "A young man in a rainbow-coloured jacket in front of green and blue leaves.",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-z-image-turbo.jpg": "A smiling man in a black-and-white patterned jacket with a paper crown.",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-sd35.jpg": "A flat cartoon figure in a blue coat and pink trousers.",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-flux2-dev.jpg": "A face and upper body dissolved into grey, pink and green brush strokes.",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-flux1-kontext.jpg": "A grey portrait of a man in suit and tie; the face breaks into coloured noise.",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-sdxl.jpg": "A figure barely visible in black outlines and coloured streaks.",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-studio-screen.jpg": "Studio wall with the lettering MASC MAXXING, a wide screen with image chains and printed chains on the wall.",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-studio-room.jpg": "The whole studio: lettering, screen, and sheets with rows of generated pictures on two walls and a table.",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-studio-prints.jpg": "Sheets with rows of small generated portraits on two walls and a table.",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-grid.jpg": "21,500 generated pictures as tiny squares in one grid of 172 columns and 125 rows.",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-sd15.jpg": "A pattern of black, green and violet patches; no person is recognisable."
         },
-        "image_alt": "Four stages of one image chain: a person in a pink satin shirt and pearl necklace turns into a bearded man in dark red against a yellow background."
+        "image_alt": "Studio wall with the lettering MASC MAXXING, a wide screen with image chains and printed chains on the wall.",
+        "image_captions": {
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-longcat.jpg": "LongCat Image Edit, round 1",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-juggernaut-xl.jpg": "Juggernaut XL, round 90",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-absolutereality.jpg": "AbsoluteReality, round 60",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-ernie.jpg": "ERNIE-Image Turbo, round 5",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-mage-flow.jpg": "Mage-Flow, round 60",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-qwen-image.jpg": "Qwen-Image 2512, round 60",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-z-image-turbo.jpg": "Z-Image Turbo, round 60",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-sd35.jpg": "Stable Diffusion 3.5 Large, round 60",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-flux2-dev.jpg": "FLUX.2 dev, round 100",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-flux1-kontext.jpg": "FLUX.1 Kontext dev, round 70",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-sdxl.jpg": "SDXL, round 5",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-studio-screen.jpg": "Studio at SAIC, December 2026",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-studio-room.jpg": "Image chains on the screen and printed as long sheets",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-studio-prints.jpg": "Printed image chains on the wall and on the table",
+            "assets/images/mascmaxxing-2026/mascmaxxing-2026-sd15.jpg": "Stable Diffusion 1.5, round 30"
+        },
+        "loops": [
+            {
+                "src": "assets/images/mascmaxxing-2026/loop-qwen-image-edit.mp4",
+                "poster": "assets/images/mascmaxxing-2026/loop-qwen-image-edit.jpg",
+                "caption": "Qwen-Image-Edit 2511",
+                "alt": "Loop: a photo of the artist is changed by Qwen-Image-Edit 2511 over 100 rounds."
+            },
+            {
+                "src": "assets/images/mascmaxxing-2026/loop-krea2-turbo.mp4",
+                "poster": "assets/images/mascmaxxing-2026/loop-krea2-turbo.jpg",
+                "caption": "Krea 2 Turbo",
+                "alt": "Loop: a photo of the artist is changed by Krea 2 Turbo over 100 rounds."
+            },
+            {
+                "src": "assets/images/mascmaxxing-2026/loop-flux2-klein.mp4",
+                "poster": "assets/images/mascmaxxing-2026/loop-flux2-klein.jpg",
+                "caption": "FLUX.2 klein",
+                "alt": "Loop: a photo of the artist is changed by FLUX.2 klein over 100 rounds."
+            },
+            {
+                "src": "assets/images/mascmaxxing-2026/loop-mage-flow-edit.mp4",
+                "poster": "assets/images/mascmaxxing-2026/loop-mage-flow-edit.jpg",
+                "caption": "Mage-Flow Edit Turbo",
+                "alt": "Loop: a photo of the artist is changed by Mage-Flow Edit Turbo over 100 rounds."
+            },
+            {
+                "src": "assets/images/mascmaxxing-2026/loop-joyai-edit.mp4",
+                "poster": "assets/images/mascmaxxing-2026/loop-joyai-edit.jpg",
+                "caption": "JoyAI Image Edit",
+                "alt": "Loop: a photo of the artist is changed by JoyAI Image Edit over 100 rounds."
+            },
+            {
+                "src": "assets/images/mascmaxxing-2026/loop-hidream-i1.mp4",
+                "poster": "assets/images/mascmaxxing-2026/loop-hidream-i1.jpg",
+                "caption": "HiDream-I1 dev",
+                "alt": "Loop: a photo of the artist is changed by HiDream-I1 dev over 100 rounds."
+            }
+        ],
+        "loops_note": "Prompt: \"photo of a person, mascmaxxing\". Each loop runs from the start photo to round 100. The first 24 rounds are shown one by one, then every fourth.",
+        "overview": {
+            "image": "assets/images/mascmaxxing-2026/mascmaxxing-2026-grid.jpg",
+            "large": "assets/images/mascmaxxing-2026/mascmaxxing-2026-grid-large.jpg",
+            "count": "42,703 pictures",
+            "caption": "were made for Mascmaxxing in November and December 2026. This grid shows 21,500 of them: 215 chains with 100 rounds each, one chain after the other."
+        }
     },
     {
         "title": "G-Spirit",
