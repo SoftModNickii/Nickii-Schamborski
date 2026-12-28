@@ -99,11 +99,6 @@
   "w": 667,
   "h": 1000
  },
- "egg-3d-viewer-2026": {
-  "src": "assets/images/egg-3d-viewer-2026/egg-3d-viewer-2026-01.jpg",
-  "w": 480,
-  "h": 410
- },
  "emaf-2021": {
   "src": "assets/images/testing-trixi-2020-still-1.jpeg",
   "w": 819,
@@ -244,11 +239,6 @@
   "w": 1000,
   "h": 667
  },
- "model-bias-explainer-2026": {
-  "src": "assets/images/model-bias-explainer-2026/model-bias-explainer-2026-01.jpg",
-  "w": 700,
-  "h": 293
- },
  "monuments-patch-of-grass-wolfsburg-2018": {
   "src": "assets/images/monuments-patch-of-grass-wolfsburg-2018/monuments-patch-of-grass-wolfsburg-2018-1778952800802-01.jpg",
   "w": 706,
@@ -269,16 +259,6 @@
   "w": 1000,
   "h": 554
  },
- "nickii-os-2026": {
-  "src": "assets/images/nickii-os-2026/nickii-os-2026-01.jpg",
-  "w": 720,
-  "h": 405
- },
- "nodeboard-2026": {
-  "src": "assets/images/nodeboard-2026/nodeboard-2026-01.jpg",
-  "w": 720,
-  "h": 455
- },
  "on-desire-2020": {
   "src": "assets/images/on-desire-2020/on-desire-2020-poster.jpg",
   "w": 500,
@@ -298,11 +278,6 @@
   "src": "assets/images/represent-2022/represent-2022-image13-web.jpg",
   "w": 1000,
   "h": 563
- },
- "research-maps-2026": {
-  "src": "assets/images/research-maps-2026/research-maps-2026-01.jpg",
-  "w": 502,
-  "h": 460
  },
  "saic-lecture-2025": {
   "src": "assets/images/saic-ai-aesthetics-2025.png",
