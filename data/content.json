@@ -3248,16 +3248,64 @@
                 "alt": "Loop: a photo of the artist is changed by Qwen-Image-Edit 2511 over 100 rounds."
             },
             {
+                "src": "assets/images/mascmaxxing-2026/loop-flux2-klein.mp4",
+                "poster": "assets/images/mascmaxxing-2026/loop-flux2-klein.jpg",
+                "caption": "FLUX.2 klein",
+                "alt": "Loop: a photo of the artist is changed by FLUX.2 klein over 100 rounds."
+            },
+            {
+                "src": "assets/images/mascmaxxing-2026/loop-qwen-image.mp4",
+                "poster": "assets/images/mascmaxxing-2026/loop-qwen-image.jpg",
+                "caption": "Qwen-Image 2512",
+                "alt": "Loop: a photo of the artist is changed by Qwen-Image 2512 over 100 rounds.",
+                "image": "assets/images/mascmaxxing-2026/mascmaxxing-2026-qwen-image.jpg"
+            },
+            {
                 "src": "assets/images/mascmaxxing-2026/loop-krea2-turbo.mp4",
                 "poster": "assets/images/mascmaxxing-2026/loop-krea2-turbo.jpg",
                 "caption": "Krea 2 Turbo",
                 "alt": "Loop: a photo of the artist is changed by Krea 2 Turbo over 100 rounds."
             },
             {
-                "src": "assets/images/mascmaxxing-2026/loop-flux2-klein.mp4",
-                "poster": "assets/images/mascmaxxing-2026/loop-flux2-klein.jpg",
-                "caption": "FLUX.2 klein",
-                "alt": "Loop: a photo of the artist is changed by FLUX.2 klein over 100 rounds."
+                "src": "assets/images/mascmaxxing-2026/loop-juggernaut-xl.mp4",
+                "poster": "assets/images/mascmaxxing-2026/loop-juggernaut-xl.jpg",
+                "caption": "Juggernaut XL",
+                "alt": "Loop: a photo of the artist is changed by Juggernaut XL over 100 rounds.",
+                "image": "assets/images/mascmaxxing-2026/mascmaxxing-2026-juggernaut-xl.jpg"
+            },
+            {
+                "src": "assets/images/mascmaxxing-2026/loop-absolutereality.mp4",
+                "poster": "assets/images/mascmaxxing-2026/loop-absolutereality.jpg",
+                "caption": "AbsoluteReality",
+                "alt": "Loop: a photo of the artist is changed by AbsoluteReality over 100 rounds.",
+                "image": "assets/images/mascmaxxing-2026/mascmaxxing-2026-absolutereality.jpg"
+            },
+            {
+                "src": "assets/images/mascmaxxing-2026/loop-mage-flow.mp4",
+                "poster": "assets/images/mascmaxxing-2026/loop-mage-flow.jpg",
+                "caption": "Mage-Flow",
+                "alt": "Loop: a photo of the artist is changed by Mage-Flow over 100 rounds.",
+                "image": "assets/images/mascmaxxing-2026/mascmaxxing-2026-mage-flow.jpg"
+            },
+            {
+                "src": "assets/images/mascmaxxing-2026/loop-hidream-i1.mp4",
+                "poster": "assets/images/mascmaxxing-2026/loop-hidream-i1.jpg",
+                "caption": "HiDream-I1 dev",
+                "alt": "Loop: a photo of the artist is changed by HiDream-I1 dev over 100 rounds."
+            },
+            {
+                "src": "assets/images/mascmaxxing-2026/loop-sd35.mp4",
+                "poster": "assets/images/mascmaxxing-2026/loop-sd35.jpg",
+                "caption": "Stable Diffusion 3.5 Large",
+                "alt": "Loop: a photo of the artist is changed by Stable Diffusion 3.5 Large over 100 rounds.",
+                "image": "assets/images/mascmaxxing-2026/mascmaxxing-2026-sd35.jpg"
+            },
+            {
+                "src": "assets/images/mascmaxxing-2026/loop-longcat.mp4",
+                "poster": "assets/images/mascmaxxing-2026/loop-longcat.jpg",
+                "caption": "LongCat Image Edit",
+                "alt": "Loop: a photo of the artist is changed by LongCat Image Edit over 100 rounds.",
+                "image": "assets/images/mascmaxxing-2026/mascmaxxing-2026-longcat.jpg"
             },
             {
                 "src": "assets/images/mascmaxxing-2026/loop-mage-flow-edit.mp4",
@@ -3272,10 +3320,46 @@
                 "alt": "Loop: a photo of the artist is changed by JoyAI Image Edit over 100 rounds."
             },
             {
-                "src": "assets/images/mascmaxxing-2026/loop-hidream-i1.mp4",
-                "poster": "assets/images/mascmaxxing-2026/loop-hidream-i1.jpg",
-                "caption": "HiDream-I1 dev",
-                "alt": "Loop: a photo of the artist is changed by HiDream-I1 dev over 100 rounds."
+                "src": "assets/images/mascmaxxing-2026/loop-z-image-turbo.mp4",
+                "poster": "assets/images/mascmaxxing-2026/loop-z-image-turbo.jpg",
+                "caption": "Z-Image Turbo",
+                "alt": "Loop: a photo of the artist is changed by Z-Image Turbo over 100 rounds.",
+                "image": "assets/images/mascmaxxing-2026/mascmaxxing-2026-z-image-turbo.jpg"
+            },
+            {
+                "src": "assets/images/mascmaxxing-2026/loop-sdxl.mp4",
+                "poster": "assets/images/mascmaxxing-2026/loop-sdxl.jpg",
+                "caption": "SDXL",
+                "alt": "Loop: a photo of the artist is changed by SDXL over 100 rounds.",
+                "image": "assets/images/mascmaxxing-2026/mascmaxxing-2026-sdxl.jpg"
+            },
+            {
+                "src": "assets/images/mascmaxxing-2026/loop-flux2-dev.mp4",
+                "poster": "assets/images/mascmaxxing-2026/loop-flux2-dev.jpg",
+                "caption": "FLUX.2 dev",
+                "alt": "Loop: a photo of the artist is changed by FLUX.2 dev over 100 rounds.",
+                "image": "assets/images/mascmaxxing-2026/mascmaxxing-2026-flux2-dev.jpg"
+            },
+            {
+                "src": "assets/images/mascmaxxing-2026/loop-ernie.mp4",
+                "poster": "assets/images/mascmaxxing-2026/loop-ernie.jpg",
+                "caption": "ERNIE-Image Turbo",
+                "alt": "Loop: a photo of the artist is changed by ERNIE-Image Turbo over 100 rounds.",
+                "image": "assets/images/mascmaxxing-2026/mascmaxxing-2026-ernie.jpg"
+            },
+            {
+                "src": "assets/images/mascmaxxing-2026/loop-flux1-kontext.mp4",
+                "poster": "assets/images/mascmaxxing-2026/loop-flux1-kontext.jpg",
+                "caption": "FLUX.1 Kontext dev",
+                "alt": "Loop: a photo of the artist is changed by FLUX.1 Kontext dev over 100 rounds.",
+                "image": "assets/images/mascmaxxing-2026/mascmaxxing-2026-flux1-kontext.jpg"
+            },
+            {
+                "src": "assets/images/mascmaxxing-2026/loop-sd15.mp4",
+                "poster": "assets/images/mascmaxxing-2026/loop-sd15.jpg",
+                "caption": "Stable Diffusion 1.5",
+                "alt": "Loop: a photo of the artist is changed by Stable Diffusion 1.5 over 100 rounds.",
+                "image": "assets/images/mascmaxxing-2026/mascmaxxing-2026-sd15.jpg"
             }
         ],
         "loops_note": "Prompt: \"photo of a person, mascmaxxing\". Each loop runs from the start photo to round 100. The first 24 rounds are shown one by one, then every fourth.",

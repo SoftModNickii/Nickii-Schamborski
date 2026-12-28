@@ -407,13 +407,13 @@ def render_loops(item):
     figs = "\n".join(
         f'            <figure class="work-loop">\n'
         f'                <video src="../{url_path(l["src"])}" poster="../{url_path(l["poster"])}" '
-        f'width="480" height="480" autoplay muted loop playsinline preload="metadata" aria-label="{esc(l["alt"])}"></video>\n'
-        f'                <figcaption>{esc(l["caption"])}</figcaption>\n'
+        f'width="480" height="480" muted loop playsinline preload="none" aria-label="{esc(l["alt"])}"></video>\n'
+        f'                <figcaption>{esc(l["caption"])}<span class="work-loop-round" aria-hidden="true"></span></figcaption>\n'
         f'            </figure>' for l in item["loops"])
     note = f'        <p class="work-loops-note">{esc(item["loops_note"])}</p>\n' if item.get("loops_note") else ""
     return (f'        <section class="work-loops" aria-label="Loops">\n        <div class="work-loops-grid">\n{figs}\n        </div>\n{note}'
             '        <button type="button" class="work-loops-toggle" aria-pressed="false">Pause loops</button>\n'
-            '        </section>\n        <script src="../js/work-loops.js?v=20261228" defer></script>\n')
+            '        </section>\n        <script src="../js/work-loops.js?v=20261228b" defer></script>\n')
 
 
 def render_overview(item):
@@ -442,8 +442,8 @@ def render_work(item, by_id, site, prev_next):
         if (item.get("image_alts") or {}).get(p):
             alt = f"{item['image_alts'][p]} {title} ({item['year']}) by Nickii Schamborski."
         overview = item.get("overview") or {}
-        if p == overview.get("image"):
-            continue  # steht als grosses Raster am Ende
+        if p == overview.get("image") or p in [l.get("image") for l in item.get("loops") or []]:
+            continue  # steht als grosses Raster am Ende oder laeuft schon als Loop
         cap = (item.get("image_captions") or {}).get(p) or f"Image {i} of {n}"
         cap += f" · {credit}" if credit else ""
         loading = 'fetchpriority="high"' if i == 1 else 'loading="lazy"'
@@ -514,7 +514,7 @@ def render_work(item, by_id, site, prev_next):
     {FONTS}
     {icons('../')}
     <link rel="stylesheet" href="../css/style.css?v=20261008">
-    <link rel="stylesheet" href="../css/work.css?v=20261228">
+    <link rel="stylesheet" href="../css/work.css?v=20261228b">
     <script type="application/ld+json">
 {work_jsonld(item, by_id, site)}
     </script>

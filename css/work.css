@@ -328,3 +328,40 @@
         gap: 1rem 0.6rem;
     }
 }
+
+/* Loops: je einer gross, zwei klein daneben; auf dem Handy gross ueber zwei kleinen */
+.work-loops-grid {
+    grid-auto-flow: dense;
+}
+
+.work-loop:nth-child(3n+1) {
+    grid-column: span 2;
+    grid-row: span 2;
+}
+
+.work-loop:nth-child(6n+4) {
+    grid-column: 2 / span 2;
+}
+
+.work-loop figcaption {
+    display: flex;
+    justify-content: space-between;
+    gap: 0.75rem;
+}
+
+.work-loop-round {
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 700px) {
+    .work-loop:nth-child(3n+1) {
+        grid-column: 1 / -1;
+        grid-row: auto;
+    }
+
+    .work-loop figcaption {
+        flex-wrap: wrap;
+        gap: 0 0.75rem;
+    }
+}
