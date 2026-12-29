@@ -44,7 +44,13 @@
     "related_links": [],
     "city": "Wolfsburg",
     "country": "DE",
-    "text_status": "entwurf"
+    "text_status": "entwurf",
+    "more_links": [
+      {
+        "label": "ArtRabbit: exhibition page",
+        "url": "https://www.artrabbit.com/events/monuments-for-a-patch-of-grass-in-wolfsburg"
+      }
+    ]
   },
   {
     "title": "Funplastic",
@@ -162,7 +168,13 @@
       }
     ],
     "city": "Chicago",
-    "country": "US"
+    "country": "US",
+    "more_links": [
+      {
+        "label": "Lake Forest College: event page",
+        "url": "https://www.lakeforest.edu/news-and-events/more-than-meets-ai-exhibition-opening-reception"
+      }
+    ]
   },
   {
     "title": "AT/SP x Ars Electronica Campus Exhibition",
@@ -208,7 +220,13 @@
       "assets/images/at-sp-ars-electronica-campus-exhibition-2026/at-sp-ars-electronica-campus-exhibition-2026-03.jpg": "A tablet mounted on a glass wall shows a face with a pink cap and glasses on a pink background, above the words \"Speak to Nickii AI\".",
       "assets/images/at-sp-ars-electronica-campus-exhibition-2026/at-sp-ars-electronica-campus-exhibition-2026-04.jpg": "Wide view of the room: a large screen with colourful cubes on a tripod stand, two smaller screens on stands along a concrete wall, and a glass wall with more works behind it."
     },
-    "image_alt": "A tablet mounted on a glass wall shows a face with a pink cap and glasses on a pink background, above the words \"Speak to Nickii AI\"."
+    "image_alt": "A tablet mounted on a glass wall shows a face with a pink cap and glasses on a pink background, above the words \"Speak to Nickii AI\".",
+    "more_links": [
+      {
+        "label": "AT/SP at Ars Electronica",
+        "url": "https://ars.ats.community/2026/"
+      }
+    ]
   },
   {
     "title": "Every Node Counts - Meshtastic Mesh Networking Workshop",
@@ -248,7 +266,13 @@
     "description_source": "Hi everyone :) Dropping a late recap of our workshop!\n'Every Node Counts' was held on May 12th in the electronics lab, with wonderful people building Meshtastic nodes and connecting through LoRa networks together.\n\nThank you so much for joining!\nBringing this topic felt especially important to us in these precarious times.. it was not just about building a device, but about connecting with others, creating local community, and thinking about what it means to spend time outside of the big data networks we are placed in.\n\nThe rich conversations and the beautiful collaborative process were so inspiring and It was truly a beautiful afternoon :)\n\nThank you for the support to the Student Government Impact Grant and the ATSP faculty for their support and the facility. And a big thank you to Heltec and Seeed Studio for the material support :)",
     "date_start": "2026-05-12",
     "date_end": "2026-05-12",
-    "text_status": "entwurf"
+    "text_status": "entwurf",
+    "more_links": [
+      {
+        "label": "Heltec: article about the workshop",
+        "url": "https://wiki.heltec.org/news/every-node-counts-meshtastic-for-beginners-a-community-mesh-networking-workshop/every-node-counts-meshtastic-for-beginners-a-community-mesh-networking-workshop"
+      }
+    ]
   },
   {
     "title": "Whitney Biennial 2026",
@@ -482,7 +506,13 @@
     ],
     "city": "Bogotá",
     "country": "CO",
-    "text_status": "entwurf"
+    "text_status": "entwurf",
+    "more_links": [
+      {
+        "label": "Voltaje",
+        "url": "https://voltaje.co/"
+      }
+    ]
   },
   {
     "title": "Open Studios",
@@ -587,7 +617,13 @@
     "city": "Chicago",
     "country": "US",
     "text_status": "entwurf",
-    "sort_date": "2026-02"
+    "sort_date": "2026-02",
+    "more_links": [
+      {
+        "label": "College Art Association",
+        "url": "https://www.collegeart.org/"
+      }
+    ]
   },
   {
     "title": "Master of Fine Arts (MFA), Art and Technology / Sound Practices",
@@ -954,7 +990,8 @@
     "collaborators": [
       {
         "name": "Venuri Perera",
-        "role": "Artist/Project Lead"
+        "role": "Artist/Project Lead",
+        "url": "https://dutchculture.nl/en/organisation/venuri-perera"
       }
     ],
     "exhibited_works": [
@@ -978,6 +1015,12 @@
         "lines": [
           "Matara Festival for the Arts, University of Ruhuna, Matara, LKA"
         ]
+      }
+    ],
+    "more_links": [
+      {
+        "label": "Matara Festival for the Arts",
+        "url": "https://mataraforarts.com/"
       }
     ]
   },
@@ -1012,7 +1055,13 @@
       }
     ],
     "text_status": "entwurf",
-    "image_credit": "Photo: Hasini Amanda"
+    "image_credit": "Photo: Hasini Amanda",
+    "more_links": [
+      {
+        "label": "Colomboscope",
+        "url": "https://www.colomboscope.lk/"
+      }
+    ]
   },
   {
     "title": "Coming Home: The End of Colonial Phantasms",
@@ -1126,7 +1175,13 @@
     ],
     "city": "Wolfsburg",
     "country": "DE",
-    "text_status": "entwurf"
+    "text_status": "entwurf",
+    "more_links": [
+      {
+        "label": "Kunstverein Wolfsburg: World Café",
+        "url": "https://kunstverein-wolfsburg.de/event/worldcafe-kolonialismus-als-katalysator-von-rassismus/"
+      }
+    ]
   },
   {
     "title": "Lecture: How to Exhibit in a Federal Art Hall",
@@ -1226,7 +1281,13 @@
     ],
     "city": "Berlin",
     "country": "DE",
-    "text_status": "entwurf"
+    "text_status": "entwurf",
+    "more_links": [
+      {
+        "label": "Peer-to-peer programme, Hochschulforum Digitalisierung",
+        "url": "https://hochschulforumdigitalisierung.de/peer-to-peer-strategieberatung/"
+      }
+    ]
   },
   {
     "title": "Kunstdienst",
@@ -1537,6 +1598,10 @@
       {
         "label": "Artist page",
         "url": "https://www.thethingsitellyou.com/artists/nick-schamborski"
+      },
+      {
+        "label": "metavier: exhibition page",
+        "url": "https://metavier.de/scope/"
       }
     ],
     "press_group": "press_about"
@@ -1779,7 +1844,13 @@
     "country": "DE",
     "text_status": "entwurf",
     "sort_date": "2021-07",
-    "press_group": null
+    "press_group": null,
+    "more_links": [
+      {
+        "label": "Scope Hannover",
+        "url": "https://www.scope-hannover.com/"
+      }
+    ]
   },
   {
     "title": "25th Federal Prize for Art Students: Award",
@@ -1931,7 +2002,8 @@
       },
       {
         "name": "Anne Meerpohl",
-        "role": "Contributor"
+        "role": "Contributor",
+        "url": "https://annemeerpohl.com/"
       },
       {
         "name": "Aaron Ziegler",
@@ -1967,7 +2039,8 @@
       },
       {
         "name": "Ulrike Bergermann",
-        "role": "Contributor"
+        "role": "Contributor",
+        "url": "https://www.ulrikebergermann.de/"
       },
       {
         "name": "Elisa d'Augello",
@@ -2078,7 +2151,13 @@
       "assets/images/Testing%20Trixi/DealwithitStill-4.png": "Title card: 'Testing Trixi' in glitchy red letters on a dark blue background.",
       "assets/images/Testing%20Trixi/DealwithitStill-5.png": "A smartphone lies on a paint-stained wooden surface; its screen shows a colourful drawn figure in a blue skirt behind the app icons."
     },
-    "image_alt": "Vertical app screen in magenta with the words 'Deal with it …' and a loading icon; below, 'Beta Version 1.1'."
+    "image_alt": "Vertical app screen in magenta with the words 'Deal with it …' and a loading icon; below, 'Beta Version 1.1'.",
+    "more_links": [
+      {
+        "label": "Braunschweig International Film Festival: film page",
+        "url": "https://www.filmfest-braunschweig.de/programm/filmsuche/details/testing-trixi-10207"
+      }
+    ]
   },
   {
     "title": "Systemchange",
@@ -2358,7 +2437,13 @@
     "city": "Busan",
     "country": "KR",
     "text_status": "entwurf",
-    "sort_date": "2019-10"
+    "sort_date": "2019-10",
+    "more_links": [
+      {
+        "label": "Busan International Film Festival",
+        "url": "https://www.biff.kr/eng/"
+      }
+    ]
   },
   {
     "title": "Continous",
@@ -2432,7 +2517,13 @@
         ]
       }
     ],
-    "text_status": "entwurf"
+    "text_status": "entwurf",
+    "more_links": [
+      {
+        "label": "Deutschlandstipendium",
+        "url": "https://www.deutschlandstipendium.de/"
+      }
+    ]
   },
   {
     "title": "Lecture: Fascist Aesthetics",
@@ -2742,7 +2833,13 @@
     "small_images": [
       "assets/images/emaf-experience-2018/emaf-experience-2018-02.jpg"
     ],
-    "sort_date": "2018-04"
+    "sort_date": "2018-04",
+    "more_links": [
+      {
+        "label": "EMAF 2018: Media Campus",
+        "url": "https://2018.emaf.de/de/Newsletter%207:%20Media%20Campus%20INIT.html"
+      }
+    ]
   },
   {
     "title": "Create Your Surrounding!",
@@ -2843,7 +2940,13 @@
     "city": "Braunschweig",
     "country": "DE",
     "text_status": "entwurf",
-    "sort_date": "2017-10"
+    "sort_date": "2017-10",
+    "more_links": [
+      {
+        "label": "Braunschweig International Film Festival",
+        "url": "https://www.filmfest-braunschweig.de/"
+      }
+    ]
   },
   {
     "title": "Kunstkoffer Art Education Project",
@@ -2995,7 +3098,13 @@
     ],
     "related_links": [],
     "text_status": "entwurf",
-    "sort_date": "2022-01"
+    "sort_date": "2022-01",
+    "more_links": [
+      {
+        "label": "Bundeskunsthalle",
+        "url": "https://www.bundeskunsthalle.de/"
+      }
+    ]
   },
   {
     "title": "Catalog: 37th Kassel Documentary Film Festival",
@@ -3063,7 +3172,8 @@
     "collaborators": [
       {
         "name": "Prof. Candice Breitz",
-        "role": "Mentor"
+        "role": "Mentor",
+        "url": "https://www.candicebreitz.net/"
       },
       {
         "name": "Prof. Federica Bueti",
@@ -3181,7 +3291,8 @@
     "collaborators": [
       {
         "name": "Prof. Candice Breitz",
-        "role": "Primary Professor"
+        "role": "Primary Professor",
+        "url": "https://www.candicebreitz.net/"
       },
       {
         "name": "Prof. Julieta Aranda",
@@ -3608,6 +3719,12 @@
     },
     "exhibited_works": [
       "funke-2026"
+    ],
+    "more_links": [
+      {
+        "label": "Grain Management",
+        "url": "https://www.grainmgmt.com/"
+      }
     ]
   },
   {
@@ -3674,7 +3791,8 @@
     "collaborators": [
       {
         "name": "Aliza Shvarts",
-        "role": "Director, Low-Residency MFA"
+        "role": "Director, Low-Residency MFA",
+        "url": "https://www.alizashvarts.com/"
       },
       {
         "name": "Kelly Kaczynski",
@@ -4024,7 +4142,13 @@
         ]
       }
     ],
-    "country": "US"
+    "country": "US",
+    "more_links": [
+      {
+        "label": "College Art Association",
+        "url": "https://www.collegeart.org/"
+      }
+    ]
   },
   {
     "link": null,

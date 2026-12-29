@@ -476,7 +476,8 @@ def work_jsonld(item, by_id, site):
         "image": imgs or None,
     }
     if item.get("collaborators"):
-        data["contributor"] = [{"@type": "Person", "name": c["name"]} for c in item["collaborators"]]
+        data["contributor"] = [{"@type": "Person", "name": c["name"], **({"url": c["url"]} if c.get("url") else {})}
+                               for c in item["collaborators"]]
     if item.get("video_link"):
         data["sameAs"] = [item["video_link"]]
     if item.get("more_links"):
@@ -830,6 +831,12 @@ def render_archive(items):
                f'                <p>{facts}</p>']
         if i.get("description"):
             row.append(f'                <p>{esc(re.sub(chr(92) + "s+", " ", i["description"]).strip())}</p>')
+        if i.get("collaborators"):
+            row.append("                <p>With " + ", ".join(
+                f'<a href="{esc(c["url"])}" rel="noopener">{esc(c["name"])}</a>' if c.get("url") else esc(c["name"])
+                for c in i["collaborators"]) + "</p>")
+        for m in i.get("more_links") or []:
+            row.append(f'                <p><a href="{esc(m["url"])}" rel="noopener">{esc(m["label"])} ↗</a></p>')
         if (i.get("link") or "").startswith("http"):
             row.append(f'                <p><a href="{esc(i["link"])}" rel="noopener">{esc(i.get("institution") or "Link")} ↗</a></p>')
         out.append("\n".join(row + ["            </article>"]))
