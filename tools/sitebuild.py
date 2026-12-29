@@ -700,6 +700,7 @@ def render_about(items, site):
         <div class="about-top">
             <figure class="work-figure">
                 <img {img_attrs(a["image"], "(max-width: 768px) 88vw, 360px", web)} alt="{esc(a['image_alt'])}" fetchpriority="high" decoding="async">
+                <figcaption>{esc(a['image_credit'])}</figcaption>
             </figure>
             <div class="work-text">
 {paras}

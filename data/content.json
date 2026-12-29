@@ -103,7 +103,13 @@
     "image_alts": {
       "assets/images/Nickii_AI/nickii_ai_photo.png": "A person in a pink satin shirt and pink cap sits at a desk between studio lights and a camera, in front of a lilac fluffy backdrop.",
       "assets/images/nickii-ai/nickii-ai-1778948253396.jpg": "Browser window with a dark green control interface titled NICKII AI: a live video feed of a face in glasses and a cap with a pink loading ring, next to a list of incoming visitor questions.",
-      "assets/images/at-sp-ars-electronica-campus-exhibition-2026/at-sp-ars-electronica-campus-exhibition-2026-03.jpg": "A tablet mounted on a glass wall shows a face with a pink cap and glasses on a pink background, above the words \"Speak to Nickii AI\"."
+      "assets/images/at-sp-ars-electronica-campus-exhibition-2026/at-sp-ars-electronica-campus-exhibition-2026-03.jpg": "A tablet mounted on a glass wall shows a face with a pink cap and glasses on a pink background, above the words \"Speak to Nickii AI\".",
+      "assets/images/nickii-ai-2026/nickii-ai-2026-02.jpg": "A person in a pink satin shirt and pink cap sits smiling in front of a lilac fluffy backdrop, with a film camera and the back of a visitor's head in the foreground.",
+      "assets/images/nickii-ai-2026/nickii-ai-2026-03.jpg": "An open case holds a folded pink satin shirt, a pearl necklace and a pink cap, lit by a small lamp.",
+      "assets/images/nickii-ai-2026/nickii-ai-2026-04.jpg": "Visitors gather around a laptop on a table and type to Nickii AI, with a film camera and another visitor in front.",
+      "assets/images/nickii-ai-2026/nickii-ai-2026-05.jpg": "A laptop shows the pink and white Nickii AI interface with a smiling face in a pink cap, in front of a screen with the green control interface.",
+      "assets/images/nickii-ai-2026/nickii-ai-2026-06.jpg": "Dark room with a laptop showing the Nickii AI interface in front of a larger green screen, next to doorways lit in purple and orange.",
+      "assets/images/nickii-ai-2026/nickii-ai-2026-07.jpg": "A person in a pink cap and glasses leans the chin on one hand in front of a lilac fluffy backdrop."
     },
     "image_alt": "A person in a pink satin shirt and pink cap sits at a desk between studio lights and a camera, in front of a lilac fluffy backdrop.",
     "city": "Chicago",
@@ -1005,7 +1011,8 @@
         ]
       }
     ],
-    "text_status": "entwurf"
+    "text_status": "entwurf",
+    "image_credit": "Photo: Hasini Amanda"
   },
   {
     "title": "Coming Home: The End of Colonial Phantasms",
