@@ -186,8 +186,10 @@
     // sort_date (JJJJ-MM). Ohne sort_date zaehlt ein Eintrag als Anfang
     // des Jahres und rutscht hinter alle mit bekanntem Monat.
     function sortKey(item) {
-        const year = parseInt(String(item.year).split(/[\/-]/)[0], 10) || 0;
-        const date = item.sort_date || (year + '-00');
+        // Zeitspannen (2014/2021) ohne sort_date zaehlen ab dem Ende.
+        const years = (String(item.year).match(/\d{4}/g) || ['0']).map(Number);
+        const date = item.sort_date || (Math.max(...years) + '-00');
+        const year = parseInt(date, 10) || 0;
         return { year, date };
     }
     function newestFirst(a, b) {
@@ -542,6 +544,9 @@
         if (item.link && /^https?:/.test(item.link) && item.link !== item.video_link) {
             links.push(`<a href="${esc(item.link)}" target="_blank" rel="noopener" class="detail-link">Visit link ↗</a>`);
         }
+        (item.more_links || []).forEach(l => {
+            links.push(`<a href="${esc(l.url)}" target="_blank" rel="noopener" class="detail-link">${esc(l.label)} ↗</a>`);
+        });
         if (links.length) html += `<div class="detail-links">${links.join('')}</div>`;
 
         if (item.video_link) {

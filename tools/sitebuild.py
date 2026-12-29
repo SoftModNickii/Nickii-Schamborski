@@ -553,8 +553,9 @@ def render_work(item, by_id, site, prev_next):
 
 
 def sort_key(item):
-    y = year_range(item)[0] or 0
-    return (y, item.get("sort_date") or f"{y}-00")
+    y = year_range(item)[1] or 0
+    date = item.get("sort_date") or f"{y}-00"
+    return (int(date[:4]), date)
 
 
 def works_in_order(items):

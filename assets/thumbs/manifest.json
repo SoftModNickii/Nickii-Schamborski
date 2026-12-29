@@ -30,14 +30,9 @@
   "h": 300
  },
  "bundeskunsthalle-2022": {
-  "src": "assets/images/kunspreisVerleihung-24.jpg",
+  "src": "assets/images/bundeskunsthalle-2022/bundeskunsthalle-2022-1778951089869-01.jpg",
   "w": 1000,
   "h": 667
- },
- "bundeskunsthalle-video-facebook-2021": {
-  "src": "assets/images/bundeskunsthalle-video-facebook-2021/bundeskunsthalle-video-facebook-2021-02.jpg",
-  "w": 1000,
-  "h": 563
  },
  "bundeskunsthalle-video-youtube-2021": {
   "src": "assets/images/bundeskunsthalle-video-youtube-2021/bundeskunsthalle-video-youtube-2021-03.jpg",
@@ -80,9 +75,9 @@
   "h": 1000
  },
  "coming-home-hbk-press-2023": {
-  "src": "assets/images/KVWOB_CH_Plakat.jpeg",
-  "w": 708,
-  "h": 1000
+  "src": "assets/images/testing-trixi-2020/testing-trixi-2020-01.jpg",
+  "w": 1000,
+  "h": 750
  },
  "continous-2019": {
   "src": "assets/images/IMG_5071gerade.jpg",
@@ -105,7 +100,7 @@
   "h": 750
  },
  "daad-promos-2020": {
-  "src": "assets/images/daad-graduate-2025/daad-graduate-2025-daad-sholarship-web.jpg",
+  "src": "assets/images/daad-promos-2020/daad-promos-2020-02.jpg",
   "w": 1000,
   "h": 750
  },
@@ -170,9 +165,9 @@
   "h": 667
  },
  "festival-de-la-imagen-2026": {
-  "src": "assets/images/cybercindy-2025/cybercindy-2025-bild-web.jpg",
+  "src": "assets/images/cybercindy-2025/cybercindy-2025-1-web.jpg",
   "w": 1000,
-  "h": 686
+  "h": 563
  },
  "freelance-artistic-producer-2015-2020": {
   "src": "assets/images/zkm-artist-profile-2021/zkm-artist-profile-2021-02.jpg",
@@ -210,9 +205,9 @@
   "h": 663
  },
  "hbk-bundespreis-news-2021": {
-  "src": "assets/images/kunspreisVerleihung-26.jpg",
-  "w": 667,
-  "h": 1000
+  "src": "assets/images/bundeskunsthalle-2022/bundeskunsthalle-2022-14.jpg",
+  "w": 1000,
+  "h": 667
  },
  "hbk-diploma-2014-2021": {
   "src": "assets/images/hbk-diploma-2014-2021/hbk-diploma-2014-2021-hbk-bs-2021-schamborski-002-web.jpg",
@@ -225,19 +220,19 @@
   "h": 686
  },
  "hbk-lecture-fascism-2019": {
-  "src": "assets/images/nick_schamborski_450.jpg",
-  "w": 450,
-  "h": 675
+  "src": "assets/images/candice-breitz-tutor-2018-2020/candice-breitz-tutor-2018-2020-05.jpg",
+  "w": 1000,
+  "h": 668
  },
  "hbk-meisterschueler-2021-2022": {
-  "src": "assets/images/hbk-meisterschueler-2021-2022/hbk-meisterschueler-2021-2022-01.jpg",
+  "src": "assets/images/hbk-meisterschueler-2021-2022/hbk-meisterschueler-2021-2022-04.jpg",
   "w": 1000,
   "h": 1000
  },
  "hbk-workshop-discrimination-2023": {
-  "src": "assets/images/Hbk_braunschweig_bibliothek.jpg",
-  "w": 1000,
-  "h": 686
+  "src": "assets/images/hbk-meisterschueler-2021-2022/hbk-meisterschueler-2021-2022-02.jpg",
+  "w": 858,
+  "h": 858
  },
  "heltec-every-node-counts-2026": {
   "src": "assets/images/every-node-counts-workshop-2026/every-node-counts-workshop-2026-1780351602962-01.jpg",
@@ -270,7 +265,7 @@
   "h": 530
  },
  "kunstforum-bundespreis-news-2021": {
-  "src": "assets/images/bundeskunsthalle-2022/bundeskunsthalle-2022-memarchen-bundeskunsthalle-web.jpg",
+  "src": "assets/images/bundeskunsthalle-2022/bundeskunsthalle-2022-15.jpg",
   "w": 1000,
   "h": 667
  },
@@ -300,9 +295,9 @@
   "h": 563
  },
  "media-studio-tutor-2015-2020": {
-  "src": "assets/images/nick_schamborski_450.jpg",
-  "w": 450,
-  "h": 675
+  "src": "assets/images/media-studio-tutor-2015-2020/media-studio-tutor-2015-2020-01.jpg",
+  "w": 1000,
+  "h": 1000
  },
  "memaerchen-2021": {
   "src": "assets/images/bundeskunsthalle-2022/bundeskunsthalle-2022-memarchen-bundeskunsthalle-web.jpg",
@@ -415,9 +410,9 @@
   "h": 750
  },
  "soft-power-2020": {
-  "src": "assets/images/testing-trixi-2020-still-1.jpeg",
-  "w": 819,
-  "h": 461
+  "src": "assets/images/Festivals/Biennials/soft power pic.jpg",
+  "w": 300,
+  "h": 225
  },
  "systemchange-2020": {
   "src": "assets/images/systemchange-2020/systemchange-2020-systemchangestill1-web.jpg",
@@ -431,11 +426,6 @@
  },
  "the-things-i-tell-you-artist-page-2021": {
   "src": "assets/images/familycare-solo-metavier-2021/familycare-solo-metavier-2021-i3b1218.jpg",
-  "w": 1000,
-  "h": 667
- },
- "the-things-i-tell-you-text-2021": {
-  "src": "assets/images/familycare-solo-metavier-2021/familycare-solo-metavier-2021-i3b1306-1.jpg",
   "w": 1000,
   "h": 667
  },
