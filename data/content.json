@@ -1482,7 +1482,8 @@
     "sort_year": 2021,
     "sort_date": "2021-08",
     "categories": [
-      "shows"
+      "shows",
+      "press"
     ],
     "type": "Solo Exhibition",
     "specs": "Satellite of S.C.O.P.E. Biennale, August 8-29, 2021",
@@ -1515,7 +1516,14 @@
     "date_end": "2021-08-29",
     "city": "Hannover",
     "country": "DE",
-    "text_status": "entwurf"
+    "text_status": "entwurf",
+    "more_links": [
+      {
+        "label": "Artist page",
+        "url": "https://www.thethingsitellyou.com/artists/nick-schamborski"
+      }
+    ],
+    "press_group": "press_about"
   },
   {
     "title": "Bundeskunsthalle: Video Portrait of Nickii Schamborski",
@@ -1650,37 +1658,6 @@
     "text_status": "entwurf"
   },
   {
-    "title": "metavier Hannover: Solo Exhibition familycare",
-    "year": "2021",
-    "sort_year": 2021,
-    "sort_date": "2021-08",
-    "categories": [
-      "press"
-    ],
-    "press_group": "institutional_profile",
-    "verification": "verified",
-    "type": "Artist Profile",
-    "specs": "Artist page, The Things I Tell You Will Not Be Wrong",
-    "institution": "metavier, Hannover",
-    "description": "Artist page on the website The Things I Tell You Will Not Be Wrong. It presents the solo exhibition familycare at metavier in Hannover, August 2021, a satellite of the S.C.O.P.E. Biennale. The exhibition text is published there as well.",
-    "id": "the-things-i-tell-you-artist-page-2021",
-    "link": "https://www.thethingsitellyou.com/artists/nick-schamborski",
-    "image": "assets/images/familycare-solo-metavier-2021/familycare-solo-metavier-2021-i3b1218.jpg",
-    "images": [
-      "assets/images/familycare-solo-metavier-2021/familycare-solo-metavier-2021-i3b1218.jpg"
-    ],
-    "related_links": [
-      "https://www.thethingsitellyou.com/read-nick-schamborski"
-    ],
-    "text_status": "entwurf",
-    "more_links": [
-      {
-        "label": "Exhibition text",
-        "url": "https://www.thethingsitellyou.com/read-nick-schamborski"
-      }
-    ]
-  },
-  {
     "title": "ZKM Karlsruhe: Media Artist and Art Educator",
     "year": "2021",
     "sort_year": 2021,
@@ -1753,7 +1730,8 @@
     "year": "2021",
     "sort_year": 2021,
     "categories": [
-      "shows"
+      "shows",
+      "press"
     ],
     "type": "Biennale",
     "specs": "Photography and Media Art",
@@ -1763,14 +1741,14 @@
     "image": "assets/images/scope-biennale-2021/scope-biennale-2021-01.jpg",
     "images": [
       "assets/images/scope-biennale-2021/scope-biennale-2021-01.jpg",
-      "assets/images/familycare-solo-metavier-2021/familycare-solo-metavier-2021-i3b1306-1.jpg",
       "assets/images/scope-biennale-2021/scope-biennale-2021-05.jpg",
       "assets/images/scope-biennale-2021/scope-biennale-2021-06.jpg",
       "assets/images/scope-biennale-2021/scope-biennale-2021-04.jpg",
-      "assets/images/Festivals/Biennials/Screen+Shot+2021-07-13+at+1.54.18+PM.webp"
+      "assets/images/Festivals/Biennials/Screen+Shot+2021-07-13+at+1.54.18+PM.webp",
+      "assets/images/Festivals/Biennials/images.jpg"
     ],
     "related_links": [],
-    "description": "S.C.O.P.E., Biennale for Photography and Media Art, Hannover, 2021.",
+    "description": "S.C.O.P.E., Biennale for Photography and Media Art, Hannover, 2021. With exhibition catalog.",
     "cv": [
       {
         "section": "exhibitions",
@@ -1784,7 +1762,8 @@
     "city": "Hannover",
     "country": "DE",
     "text_status": "entwurf",
-    "sort_date": "2021-07"
+    "sort_date": "2021-07",
+    "press_group": null
   },
   {
     "title": "25th Federal Prize for Art Students: Award",
@@ -3005,27 +2984,6 @@
     "related_links": [],
     "text_status": "entwurf",
     "sort_date": "2022-01"
-  },
-  {
-    "title": "Catalog: S.C.O.P.E. Biennale",
-    "year": "2021",
-    "sort_year": 2021,
-    "categories": [
-      "press"
-    ],
-    "type": "Catalog",
-    "specs": "Photography and Media Art Biennale",
-    "institution": "Hannover, Germany",
-    "description": "Exhibition catalog, S.C.O.P.E. Biennale for Photography and Media Art, Hannover 2021.",
-    "id": "scope-catalog-2021",
-    "link": null,
-    "image": "assets/images/Festivals/Biennials/images.jpg",
-    "images": [
-      "assets/images/Festivals/Biennials/images.jpg"
-    ],
-    "related_links": [],
-    "text_status": "entwurf",
-    "sort_date": "2021-07"
   },
   {
     "title": "Catalog: 37th Kassel Documentary Film Festival",
