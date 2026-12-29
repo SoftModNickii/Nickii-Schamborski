@@ -922,7 +922,7 @@
             </div>
             <div class="card-caption">
                 <h2 class="card-title"><button type="button" class="card-open" aria-haspopup="dialog">${esc(item.title)}${openLabel}</button></h2>
-                <p class="card-meta">${esc([year, item.type].filter(Boolean).join(' · '))}</p>
+                <p class="card-meta">${esc(year)}</p>
                 ${cite}
             </div>`;
         return card;
