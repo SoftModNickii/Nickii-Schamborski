@@ -272,6 +272,13 @@
         "label": "Heltec: article about the workshop",
         "url": "https://wiki.heltec.org/news/every-node-counts-meshtastic-for-beginners-a-community-mesh-networking-workshop/every-node-counts-meshtastic-for-beginners-a-community-mesh-networking-workshop"
       }
+    ],
+    "collaborators": [
+      {
+        "name": "Helen Sungmin Lee (Janjaa)",
+        "role": "Workshop",
+        "url": "https://callmejanjaa.org/"
+      }
     ]
   },
   {
@@ -292,7 +299,8 @@
     "collaborators": [
       {
         "name": "Janjaa (Helen S. Lee)",
-        "role": "Co-author"
+        "role": "Co-author",
+        "url": "https://callmejanjaa.org/"
       }
     ],
     "csl": {
@@ -472,19 +480,19 @@
     "title": "Voltaje Festival",
     "year": "2025",
     "sort_year": 2025,
-    "sort_date": "2025-10",
+    "sort_date": "2025-11",
     "categories": [
       "shows"
     ],
     "type": "Festival",
-    "specs": "11th Edition, Art and Technology Salon",
+    "specs": "12th Edition, Art and Technology Salon",
     "institution": "Bogotá, Colombia",
-    "description": "Voltaje, 11th edition, Art and Technology Salon, Bogotá, Colombia, October 2025. CyberCindy was shown.",
+    "description": "Voltaje, 12th edition, Art and Technology Salon, part of the art fair Feria del Millón, Bogotá, Colombia, 20 to 23 November 2025. CyberCindy was shown in a video program of the department Art and Technology / Sound Practices (SAIC), curated by Kristin McWharter.",
     "exhibited_works": [
       "cybercindy-2025"
     ],
     "credits": {
-      "curator": null,
+      "curator": "Kristin McWharter (video program)",
       "venue": "Bogotá, Colombia"
     },
     "id": "voltaje-festival-2025",
@@ -500,7 +508,7 @@
         "order": 20,
         "date": "2025",
         "lines": [
-          "Voltaje Festival, 11th Edition, Art and Technology Salon, Bogotá, COL"
+          "Voltaje Festival, 12th Edition, Art and Technology Salon, Bogotá, COL"
         ]
       }
     ],
@@ -1386,7 +1394,7 @@
     "image_credit": "Image: EMAF. Works by the class Breitz/Cortiñas",
     "description": "Campus exhibition 'Speak—so that I may see you' at hase29 venue, European Media Art Festival, Osnabrück, April 20–24, 2022. Curated by Nickii Schamborski, presenting works by fellow Meisterschüler:innen from the class of Prof. Candice Breitz, HBK Braunschweig.",
     "id": "emaf-2022",
-    "link": "https://www.emaf.de",
+    "link": "https://2022.emaf.de/en/index/",
     "image": "assets/images/emaf-2022/emaf-2022-05.jpg",
     "images": [
       "assets/images/emaf-2022/emaf-2022-05.jpg",
@@ -1412,7 +1420,17 @@
     "date_end": "2022-04-24",
     "city": "Osnabrück",
     "country": "DE",
-    "text_status": "entwurf"
+    "text_status": "entwurf",
+    "more_links": [
+      {
+        "label": "Program page",
+        "url": "https://2022.emaf.de/program/?id=28279"
+      },
+      {
+        "label": "ART SPACE hase29",
+        "url": "https://hase29.de/en/emaf-2022-festivalsektion-campus/"
+      }
+    ]
   },
   {
     "title": "25th Federal Prize for Art Students: Exhibition",
@@ -1561,7 +1579,13 @@
       "assets/images/among-us-2021/among-us-2021-10-schamborski-workingtitle-toxicvirus-web.jpg": "Video still: outlined figures in a gym, a muscular man seen from behind in the centre.",
       "assets/images/among-us-2021/among-us-2021-11-schamborski-workingtitle-toxicvirus-web.jpg": "Video still: outline drawing of two people wrestling on the floor."
     },
-    "image_alt": "View from above into the installation: a room wrapped in red-and-white barrier tape with a projection of a grimacing face drawn in outlines, and weight benches with headphones in front."
+    "image_alt": "View from above into the installation: a room wrapped in red-and-white barrier tape with a projection of a grimacing face drawn in outlines, and weight benches with headphones in front.",
+    "more_links": [
+      {
+        "label": "Museumsfernsehen",
+        "url": "https://www.museumsfernsehen.de/wagehe-raufi-bundespreis-fuer-kunststudierende/"
+      }
+    ]
   },
   {
     "title": "familycare",
@@ -2213,7 +2237,13 @@
       "assets/images/systemchange-2020/systemchange-2020-systemchangestill2-web.jpg": "A person with hair tied back, in a dark sweatshirt, looks down to the side in a dark film studio with light panels in the background.",
       "assets/images/systemchange-2020/systemchange-2020-systemchangestill3-web.jpg": "A person in a dark T-shirt stands in a dim rocky cave lit by a shaft of light; a yellow raincoat lies on the ground."
     },
-    "image_alt": "A person in a yellow hooded raincoat smiles at the camera, surrounded by large green leaves and a misty waterfall backdrop."
+    "image_alt": "A person in a yellow hooded raincoat smiles at the camera, surrounded by large green leaves and a misty waterfall backdrop.",
+    "more_links": [
+      {
+        "label": "European Media Art Festival 2022",
+        "url": "https://2022.emaf.de/program/?id=28279"
+      }
+    ]
   },
   {
     "title": "Soft Power",
@@ -2426,7 +2456,13 @@
     "small_images": [
       "assets/images/biff-braunschweig-2019/biff-braunschweig-2019-01.jpg"
     ],
-    "sort_date": "2019-11"
+    "sort_date": "2019-11",
+    "more_links": [
+      {
+        "label": "Festival catalog 2019 (PDF)",
+        "url": "https://www.filmfest-braunschweig.de/fileadmin/content/33Filmfest2019/Downloads/BIFF_Katalog_2019.pdf"
+      }
+    ]
   },
   {
     "title": "Busan International Film Festival",
@@ -2967,6 +3003,10 @@
       {
         "label": "Braunschweig International Film Festival",
         "url": "https://www.filmfest-braunschweig.de/"
+      },
+      {
+        "label": "Festival program 2017 (PDF)",
+        "url": "https://www.filmfest-braunschweig.de/fileadmin/content/31FF2017/Journal_2017_web.pdf"
       }
     ]
   },
@@ -3657,7 +3697,8 @@
     "collaborators": [
       {
         "name": "Helen Sungmin Lee",
-        "role": "Design Direction"
+        "role": "Design Direction",
+        "url": "https://callmejanjaa.org/"
       }
     ],
     "tags": [
@@ -4019,7 +4060,13 @@
     "small_images": [
       "assets/images/emaf-smalltalk-2021/emaf-smalltalk-2021-01.jpg"
     ],
-    "image_credit": "Video still: European Media Art Festival"
+    "image_credit": "Video still: European Media Art Festival",
+    "more_links": [
+      {
+        "label": "On Vimeo",
+        "url": "https://vimeo.com/547861673"
+      }
+    ]
   },
   {
     "id": "fnews-we-need-to-talk-2026",
