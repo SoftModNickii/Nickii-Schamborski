@@ -1069,15 +1069,12 @@
     "description": "Artist page of Kunstverein Wolfsburg. Nickii Schamborski took part in the group exhibition Coming Home: The End of Colonial Phantasms there in 2023 and gave the workshop How to Deal with Colonial Memorials.",
     "id": "kunstverein-artist-profile-2023",
     "link": "https://kunstverein-wolfsburg.de/artist/nick-schamborski/",
-    "image": "assets/images/hbk-meisterschueler-2021-2022/hbk-meisterschueler-2021-2022-01.jpg",
+    "image": "assets/images/testing-trixi-2020/testing-trixi-2020-05.jpg",
     "images": [
-      "assets/images/hbk-meisterschueler-2021-2022/hbk-meisterschueler-2021-2022-01.jpg"
+      "assets/images/testing-trixi-2020/testing-trixi-2020-05.jpg"
     ],
     "related_links": [],
-    "text_status": "entwurf",
-    "small_images": [
-      "assets/images/hbk-meisterschueler-2021-2022/hbk-meisterschueler-2021-2022-01.jpg"
-    ]
+    "text_status": "entwurf"
   },
   {
     "title": "Workshop: How to Deal with Colonial Memorials",
@@ -1158,9 +1155,9 @@
     "institution": "HBK Braunschweig",
     "id": "hbk-workshop-discrimination-2023",
     "link": null,
-    "image": "assets/images/hbk-meisterschueler-2021-2022/hbk-meisterschueler-2021-2022-02.jpg",
+    "image": "assets/images/TutorCandiceBreitz/73039226_894809994246546_6574415024666533579_n.jpg",
     "images": [
-      "assets/images/hbk-meisterschueler-2021-2022/hbk-meisterschueler-2021-2022-02.jpg"
+      "assets/images/TutorCandiceBreitz/73039226_894809994246546_6574415024666533579_n.jpg"
     ],
     "related_links": [],
     "description": "Workshop at Braunschweig University of Art, February 2023: 'How to revolutionize art school? ...or at least reduce discrimination!'",
@@ -2191,9 +2188,9 @@
     "description": "DAAD Promos short-term scholarship for a study-related stay abroad, 2020.",
     "id": "daad-promos-2020",
     "link": null,
-    "image": "assets/images/daad-promos-2020/daad-promos-2020-02.jpg",
+    "image": "assets/images/candice-breitz-tutor-2018-2020/candice-breitz-tutor-2018-2020-05.jpg",
     "images": [
-      "assets/images/daad-promos-2020/daad-promos-2020-02.jpg"
+      "assets/images/candice-breitz-tutor-2018-2020/candice-breitz-tutor-2018-2020-05.jpg"
     ],
     "related_links": [],
     "cv": [
@@ -2433,9 +2430,9 @@
     "description": "Lecture at HBK Braunschweig, February 2019, seminar 'Leni Riefenstahl und faschistische Ästhetik' — aesthetic strategies of new (alt)-right movements.",
     "id": "hbk-lecture-fascism-2019",
     "link": null,
-    "image": "assets/images/candice-breitz-tutor-2018-2020/candice-breitz-tutor-2018-2020-05.jpg",
+    "image": "assets/images/candice-breitz-tutor-2018-2020/candice-breitz-tutor-2018-2020-07.jpg",
     "images": [
-      "assets/images/candice-breitz-tutor-2018-2020/candice-breitz-tutor-2018-2020-05.jpg"
+      "assets/images/candice-breitz-tutor-2018-2020/candice-breitz-tutor-2018-2020-07.jpg"
     ],
     "related_links": [],
     "cv": [
