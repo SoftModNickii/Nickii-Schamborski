@@ -635,7 +635,7 @@ def render_work(item, by_id, site, prev_next):
     <!-- Generiert von tools/website.py build aus data/content.json. Nicht von Hand aendern. -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{esc(title)} ({esc(item['year'])}) - Nickii Schamborski</title>
+    <title>{esc(title)} ({esc(item['year'])}){esc(', ' + item['type'] if item.get('type') else '')} by Nickii Schamborski</title>
     <meta name="description" content="{esc(meta)}">
     <link rel="canonical" href="{base}/works/{esc(iid)}.html">
     <meta property="og:title" content="{esc(title)} - Nickii Schamborski">
