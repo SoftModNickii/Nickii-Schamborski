@@ -74,8 +74,6 @@
             <a href="?filter=fellowships" data-filter="fellowships" class="filter-btn">Fellowships & Awards</a>
             <a href="?filter=press" data-filter="press" class="filter-btn">Press</a>
         </nav>
-        <!-- Nur unter "Works": nach Medium, abgeleitet aus dem Feld "type" -->
-        <div class="medium-nav" id="medium-nav" role="group" aria-label="Filter works by medium" hidden></div>
     </header>
 
     <main class="grid-page">
@@ -681,18 +679,9 @@
 
     const REDUCED_MOTION = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     const FILTERS = ['all', 'works', 'shows', 'practice', 'education', 'fellowships', 'press'];
-    // Medium wird aus dem Feld "type" abgeleitet, nicht zugeschrieben.
-    const MEDIA = [
-        ['video', 'Video', t => /video|film/i.test(t)],
-        ['installation', 'Installation & Objects', t => /installation|object|sculpture/i.test(t)],
-        ['performance', 'Performance', t => /performance/i.test(t)],
-        ['photography', 'Photography', t => /photo/i.test(t)],
-    ];
-
     let allContent = [];
     let thumbs = {};
     let currentFilter = 'all';
-    let currentMedium = '';
     let currentQuery = '';
     let lastFocus = null;
     let renderToken = 0;
@@ -755,10 +744,6 @@
         return kb.date.localeCompare(ka.date);
     }
 
-    function mediumOf(item) {
-        return MEDIA.filter(([, , test]) => test(item.type || '')).map(([key]) => key);
-    }
-
     // ---------------------------------------------------------- Laden
 
     Promise.all([
@@ -788,15 +773,12 @@
         const params = new URLSearchParams(location.search);
         const f = params.get('filter');
         currentFilter = FILTERS.includes(f) ? f : 'all';
-        const m = params.get('medium');
-        currentMedium = currentFilter === 'works' && MEDIA.some(([k]) => k === m) ? m : '';
         updateNav();
     }
 
     function writeUrl(push) {
         const params = new URLSearchParams();
         params.set('filter', currentFilter);
-        if (currentMedium) params.set('medium', currentMedium);
         const url = location.pathname + '?' + params.toString();
         if (push) history.pushState({}, '', url);
         else history.replaceState({}, '', url);
@@ -819,39 +801,16 @@
             else btn.removeAttribute('aria-current');
             btn.classList.toggle('active', btn.dataset.filter === currentFilter);
         });
-        const mediumNav = document.getElementById('medium-nav');
-        if (currentFilter !== 'works') {
-            mediumNav.hidden = true;
-            return;
-        }
-        mediumNav.hidden = false;
-        const works = allContent.filter(i => cats(i).includes('works'));
-        const buttons = [['', 'All media']].concat(
-            MEDIA.filter(([key]) => works.some(w => mediumOf(w).includes(key)))
-                 .map(([key, label]) => [key, label]));
-        mediumNav.innerHTML = buttons.map(([key, label]) =>
-            `<button type="button" class="medium-btn" data-medium="${key}" aria-pressed="${key === currentMedium}">${esc(label)}</button>`
-        ).join('');
     }
 
     document.querySelectorAll('.filter-btn').forEach(btn => {
         btn.addEventListener('click', e => {
             e.preventDefault();
             currentFilter = btn.dataset.filter;
-            currentMedium = '';
             updateNav();
             writeUrl(true);
             render(true);
         });
-    });
-
-    document.getElementById('medium-nav').addEventListener('click', e => {
-        const btn = e.target.closest('.medium-btn');
-        if (!btn) return;
-        currentMedium = btn.dataset.medium;
-        updateNav();
-        writeUrl(true);
-        render(true);
     });
 
     // ---------------------------------------------------------- Raster
@@ -860,7 +819,6 @@
         let items = currentFilter === 'all'
             ? allContent.slice()
             : allContent.filter(i => cats(i).includes(currentFilter));
-        if (currentMedium) items = items.filter(i => mediumOf(i).includes(currentMedium));
         if (currentQuery) {
             items = items.filter(item => [
                 item.title, item.type, item.year, item.specs, item.institution,

@@ -211,43 +211,10 @@
 }
 
 /* Unterfilter nach Medium, nur unter "Works" */
-.medium-nav {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 0.6rem;
-    margin-top: 1.6rem;
-}
 
-.medium-nav[hidden] {
-    display: none;
-}
 
-.medium-btn {
-    font-family: var(--font-data);
-    font-size: 0.68rem;
-    font-weight: 400;
-    text-transform: uppercase;
-    letter-spacing: var(--track-data);
-    color: #555;
-    background: transparent;
-    border: 1px solid #D8D8D4;
-    border-radius: 0;
-    padding: 0.45rem 0.9rem;
-    cursor: pointer;
-    transition: border-color 0.3s ease, color 0.3s ease;
-}
 
-.medium-btn:hover {
-    color: #000;
-    border-color: #000;
-}
 
-.medium-btn[aria-pressed="true"] {
-    color: #fff;
-    background: #000;
-    border-color: #000;
-}
 
 .grid-empty {
     grid-column: 1 / -1;
@@ -1465,14 +1432,7 @@
         width: 180px;
     }
 
-    .medium-nav {
-        gap: 0.4rem;
-    }
 
-    .medium-btn {
-        font-size: 0.62rem;
-        padding: 0.5rem 0.75rem;
-    }
 
     .card-front-year {
         margin-top: 0.25rem;
