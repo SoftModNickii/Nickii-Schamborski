@@ -398,27 +398,6 @@
     "text_status": "entwurf"
   },
   {
-    "title": "ArtFacts: Exhibition Index",
-    "year": "2026",
-    "sort_year": 2026,
-    "sort_date": "2026-05",
-    "categories": [
-      "press"
-    ],
-    "press_group": "institutional_profile",
-    "verification": "verified",
-    "type": "Artist Profile",
-    "specs": "Artist index, ongoing",
-    "institution": "ArtFacts",
-    "description": "Artist page in the international database ArtFacts, with an index of exhibitions by Nickii Schamborski.",
-    "id": "artfacts-profile-2026",
-    "link": "https://artfacts.net/artist/nick-schamborski",
-    "image": null,
-    "images": [],
-    "related_links": [],
-    "text_status": "entwurf"
-  },
-  {
     "title": "Lecture: The Politics of AI Aesthetics",
     "year": "2025",
     "sort_year": 2025,
