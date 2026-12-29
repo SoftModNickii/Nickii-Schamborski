@@ -1180,6 +1180,10 @@
       {
         "label": "Kunstverein Wolfsburg: World Café",
         "url": "https://kunstverein-wolfsburg.de/event/worldcafe-kolonialismus-als-katalysator-von-rassismus/"
+      },
+      {
+        "label": "HBK Braunschweig: event page",
+        "url": "https://www.hbk-bs.de/aktuelles/veranstaltungen/veranstaltungen-detailseite/default-a285ec8c91/"
       }
     ]
   },
@@ -1424,7 +1428,7 @@
     "image_credit": "Image: Bundeskunsthalle Bonn",
     "description": "Exhibition of the winners of the 25th Bundespreis für Kunststudierende at Bundeskunsthalle Bonn, November 12, 2021 – January 30, 2022. Jury statement: 'Die Arbeiten von Nickii Schamborski sind auf eine humorvolle Art didaktisch. Sie holen uns dort ab wo wir stehen. Sie sind kritisch, indem sie historische Erzählungen und aktuelle gesellschaftliche Zustände direkt befragen.'",
     "id": "bundeskunsthalle-2022",
-    "link": "https://www.bmbf.de/SharedDocs/Pressemitteilungen/DE/2021/11/111121-Bundespreis-f-Kunststudierende.html",
+    "link": "https://www.bmftr.bund.de/SharedDocs/Pressemitteilungen/DE/2021/11/111121-Bundespreis-f-Kunststudierende.html",
     "image": "assets/images/bundeskunsthalle-2022/bundeskunsthalle-2022-1778951089869-01.jpg",
     "images": [
       "assets/images/bundeskunsthalle-2022/bundeskunsthalle-2022-1778951089869-01.jpg",
@@ -1462,6 +1466,12 @@
     "text_status": "entwurf",
     "small_images": [
       "assets/images/bundeskunsthalle-2022/bundeskunsthalle-2022-18.jpg"
+    ],
+    "more_links": [
+      {
+        "label": "Monopol: exhibition page",
+        "url": "https://www.monopol-magazin.de/shows/bundespreis-fuer-kunststudierende-25-bundeswettbewerb-des-bundesministeriums-fuer-bildung-und"
+      }
     ]
   },
   {
@@ -1659,14 +1669,20 @@
     "institution": "HBK Braunschweig",
     "description": "HBK Braunschweig news post about receiving the Bundespreis für Kunststudierende 2021.",
     "id": "hbk-bundespreis-news-2021",
-    "link": "http://imperia.hbk-bs.de/hbk/aktuell/details/26148/",
+    "link": null,
     "image": "assets/images/bundeskunsthalle-2022/bundeskunsthalle-2022-14.jpg",
     "images": [
       "assets/images/bundeskunsthalle-2022/bundeskunsthalle-2022-14.jpg",
       "assets/images/kunspreisVerleihung-26.jpg"
     ],
     "related_links": [],
-    "text_status": "entwurf"
+    "text_status": "entwurf",
+    "more_links": [
+      {
+        "label": "HBK Braunschweig: later news naming the prize",
+        "url": "https://www.hbk-bs.de/aktuelles/news-pressemitteilungen/news-detailseite/ausstellung-coming-home-das-ende-kolonialer-phantasmen/"
+      }
+    ]
   },
   {
     "title": "Wie Nickii Schamborski aus Osdorf der Sprung in die Welt der Kunst gelingt",
@@ -1864,7 +1880,7 @@
     "institution": "Bundeskunsthalle Bonn",
     "description": "Awarded the 25th Federal Art Prize for Students (Bundespreis für Kunststudierende), 2021. The prize winners' exhibition was shown at the Bundeskunsthalle Bonn.",
     "id": "bundeskunstpreis-2021",
-    "link": "https://imperia.hbk-bs.de/hbk/aktuell/details/26148/",
+    "link": "https://www.bmftr.bund.de/SharedDocs/Pressemitteilungen/DE/2021/11/111121-Bundespreis-f-Kunststudierende.html",
     "image": "assets/images/kunspreisVerleihung-26.jpg",
     "images": [
       "assets/images/kunspreisVerleihung-26.jpg",
@@ -1885,7 +1901,13 @@
     ],
     "city": "Bonn",
     "country": "DE",
-    "text_status": "entwurf"
+    "text_status": "entwurf",
+    "more_links": [
+      {
+        "label": "Deutsches Studierendenwerk: prize winners",
+        "url": "https://www.studierendenwerke.de/themen/wettbewerbe/bundespreis-fuer-kunststudierende/archiv/24-bundeswettbewerb-bundespreis-fuer-kunststudierende-1"
+      }
+    ]
   },
   {
     "title": "Nomination, 24th Federal Art Prize for Students",
@@ -3101,8 +3123,8 @@
     "sort_date": "2022-01",
     "more_links": [
       {
-        "label": "Bundeskunsthalle",
-        "url": "https://www.bundeskunsthalle.de/"
+        "label": "Deutsches Studierendenwerk: catalog",
+        "url": "https://www.studierendenwerke.de/beitrag/katalog-bundespreis-fuer-kunststudierende-2021"
       }
     ]
   },
