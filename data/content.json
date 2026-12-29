@@ -1489,6 +1489,10 @@
       {
         "label": "Monopol: exhibition page",
         "url": "https://www.monopol-magazin.de/shows/bundespreis-fuer-kunststudierende-25-bundeswettbewerb-des-bundesministeriums-fuer-bildung-und"
+      },
+      {
+        "label": "art-in.de: exhibition page",
+        "url": "https://www.art-in.de/ausstellung.php?id=7613"
       }
     ]
   },
@@ -1533,7 +1537,13 @@
     "sort_date": "2022-06",
     "city": "Kassel",
     "country": "DE",
-    "text_status": "entwurf"
+    "text_status": "entwurf",
+    "more_links": [
+      {
+        "label": "documenta fifteen: team page",
+        "url": "https://documenta-fifteen.de/en/team/"
+      }
+    ]
   },
   {
     "title": "Among Us / Unter Uns",
@@ -1930,6 +1940,14 @@
       {
         "label": "Deutsches Studierendenwerk: prize winners",
         "url": "https://www.studierendenwerke.de/themen/wettbewerbe/bundespreis-fuer-kunststudierende/archiv/24-bundeswettbewerb-bundespreis-fuer-kunststudierende-1"
+      },
+      {
+        "label": "presse-blog.com: article about the prize",
+        "url": "https://www.presse-blog.com/2021/06/02/25-bundespreis-fuer-kunststudierende-acht-studierende-ausgezeichnet/"
+      },
+      {
+        "label": "HfG Offenbach: the eight prize winners",
+        "url": "https://www.hfg-offenbach.de/de/news/bundespreis-fuer-kunststudierende"
       }
     ]
   },
@@ -2010,7 +2028,17 @@
     "city": "Karlsruhe",
     "country": "DE",
     "text_status": "entwurf",
-    "sort_date": "2021-03"
+    "sort_date": "2021-03",
+    "more_links": [
+      {
+        "label": "ZKM: Feminism and Memes",
+        "url": "https://zkm.de/en/guidedtour-workshop/2021/05/feminism-and-memes-digilogbw"
+      },
+      {
+        "label": "digilog@bw: Faking News Fabrik",
+        "url": "https://digilog-bw.de/events/faking-news-fabrik-digilogbw"
+      }
+    ]
   },
   {
     "title": "Verlernen lernen",
@@ -2965,7 +2993,13 @@
     "sort_date": "2017-11",
     "city": "Berlin",
     "country": "DE",
-    "text_status": "entwurf"
+    "text_status": "entwurf",
+    "more_links": [
+      {
+        "label": "Kombi exhibitions: artist list",
+        "url": "https://kombi-ausstellungen-bethanien.blogspot.com/2017/01/kombi-5-nov_25.html"
+      }
+    ]
   },
   {
     "title": "Braunschweig International Film Festival",
