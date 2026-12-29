@@ -49,6 +49,14 @@
     font-weight: 400;
 }
 
+#cv-studied-with a,
+#cv-courses a {
+    color: inherit;
+    text-decoration: underline;
+    text-decoration-color: #C026D3;
+    text-underline-offset: 3px;
+}
+
 .cv-courses details {
     border-bottom: 1px solid #ddd;
 }

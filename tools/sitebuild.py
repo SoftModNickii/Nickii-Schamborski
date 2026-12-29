@@ -350,6 +350,13 @@ def cv_rows(items, section):
     return rows
 
 
+def people(names, site):
+    """Namen, durch Komma getrennt, mit Link auf ihre Seite, wenn bekannt."""
+    links = site.get("people_links") or {}
+    return ", ".join(f'<a href="{esc(links[n])}" rel="noopener">{esc(n)}</a>' if n in links else esc(n)
+                     for n in names.split(", "))
+
+
 def render_studied_with(site):
     """Kuenstlerische Professor:innen und Mentor:innen, getrennt von den Kursen."""
     data = site.get("studied_with")
@@ -360,7 +367,7 @@ def render_studied_with(site):
     for date, name, text in data["rows"]:
         out += ['                <div class="cv-item">',
                 f'                    <div class="cv-year">{esc(date)}</div>',
-                f'                    <div class="cv-details">\n                        <strong>{esc(name)}</strong><br>\n                        {esc(text)}\n                    </div>',
+                f'                    <div class="cv-details">\n                        <strong>{people(name, site)}</strong><br>\n                        {esc(text)}\n                    </div>',
                 '                </div>']
     return out + ["            </section>", ""]
 
@@ -377,7 +384,7 @@ def render_courses(site):
         for date, title, teacher in rows:
             out += ['                    <div class="cv-item">',
                     f'                        <div class="cv-year">{esc(date)}</div>',
-                    f'                        <div class="cv-details">{esc(title)}<br>with {esc(teacher)}</div>',
+                    f'                        <div class="cv-details">{esc(title)}<br>with {people(teacher, site)}</div>',
                     '                    </div>']
         out.append("                </details>")
     return out + ["            </section>", ""]

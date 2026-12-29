@@ -203,6 +203,31 @@
         "Long-term professor and mentor, Spatial Concepts, Braunschweig University of Art. Diploma 2021, Meisterschüler 2022"
       ],
       [
+        "2026",
+        "Aliza Shvarts",
+        "Advisor, Graduate Projects, School of the Art Institute of Chicago"
+      ],
+      [
+        "2026",
+        "Vanessa Damilola Macaulay",
+        "Advisor, Graduate Projects, Performance"
+      ],
+      [
+        "2026",
+        "Anahita Ghazvinizadeh",
+        "Advisor, Graduate Projects, Film, Video, New Media"
+      ],
+      [
+        "2025",
+        "Doug Rosman",
+        "Advisor, Graduate Projects, Art and Technology / Sound Practices"
+      ],
+      [
+        "2025",
+        "Kirin Wachter-Grene",
+        "Advisor, Graduate Projects, Research"
+      ],
+      [
         "2021–2022",
         "Federica Bueti",
         "Mentor during the Meisterschüler year"
@@ -242,6 +267,56 @@
   "courses": {
     "title": "Courses",
     "groups": [
+      [
+        "School of the Art Institute of Chicago",
+        [
+          [
+            "2026",
+            "Benjamin and History: Future of the Subject",
+            "Chris Cutrone"
+          ],
+          [
+            "2026",
+            "History and Theory of Visual Studies",
+            "Kristi McGuire"
+          ],
+          [
+            "2026",
+            "Interdisciplinary Research",
+            "Nicole Hall"
+          ],
+          [
+            "2026",
+            "Teaching Art at the College Level",
+            "Rebecca Keller"
+          ],
+          [
+            "2026",
+            "Graduate Performance Seminar",
+            "Roberto Sifuentes"
+          ],
+          [
+            "2026",
+            "Contemporary Art and Criticism, study trip to New York",
+            "Aliza Shvarts, John Neff, Michelle Grabner"
+          ],
+          [
+            "2025",
+            "Interdisciplinary Seminar, Art and Technology / Sound Practices",
+            "Kristin McWharter, Lou Mallozzi"
+          ],
+          [
+            "2025",
+            "Robotics",
+            "Daniel Miller"
+          ],
+          [
+            "2025",
+            "Topics in Modern and Contemporary Art: Identities",
+            "Deanna Ledezma"
+          ]
+        ]
+      ],
       [
         "Media theory and visual culture",
         [
@@ -458,5 +533,28 @@
         ]
       ]
     ]
+  },
+  "people_links": {
+    "Candice Breitz": "https://www.candicebreitz.net/",
+    "Michael Brynntrup": "http://www.brynntrup.de",
+    "Aliza Shvarts": "https://www.alizashvarts.com/",
+    "Doug Rosman": "https://dougrosman.com/",
+    "Kota Ezawa": "https://www.kotaezawa.com/",
+    "Aurelia Mihai": "https://www.aurelia-mihai.de/",
+    "Julieta Aranda": "https://en.wikipedia.org/wiki/Julieta_Aranda",
+    "Agnieszka Polska": "https://www.kabk.nl/docenten/agnieszka-polska",
+    "Eli Cortiñas": "https://www.summeracademy.at/en/?p=11231",
+    "Federica Bueti": "https://monoskop.org/Federica_Bueti",
+    "Vanessa Damilola Macaulay": "https://www.saic.edu/profiles/faculty/vanessa-damilola-macaulay",
+    "Anahita Ghazvinizadeh": "https://www.saic.edu/profiles/faculty/anahita-ghazvinizadeh",
+    "Kirin Wachter-Grene": "https://www.saic.edu/profiles/faculty/kirin-wachter-grene",
+    "Nicole Hall": "https://www.saic.edu/profiles/faculty/nicole-hall",
+    "Michelle Grabner": "https://www.saic.edu/profiles/faculty/michelle-grabner",
+    "Daniel Miller": "https://www.saic.edu/profiles/faculty/dan-miller",
+    "Chris Cutrone": "https://chriscutrone.platypus1917.org/",
+    "Roberto Sifuentes": "https://www.robertosifuentes.com/",
+    "Kristin McWharter": "https://www.kristinmcwharter.com/",
+    "Lou Mallozzi": "https://loumallozzi.com/",
+    "Deanna Ledezma": "https://www.deannaledezma.com/"
   }
 }
