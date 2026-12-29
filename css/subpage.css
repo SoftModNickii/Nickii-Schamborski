@@ -919,6 +919,12 @@
     object-fit: cover;
 }
 
+/* Kleine Originale (z. B. Instagram): kleiner zeigen, damit sie scharf bleiben */
+.gallery-image.is-small {
+    max-width: min(100%, 640px);
+    max-height: 60vh;
+}
+
 .gallery-image[hidden] {
     display: none;
 }

@@ -23,7 +23,7 @@
 
     <!-- CSS -->
     <link rel="stylesheet" href="../css/style.css?v=20261008">
-    <link rel="stylesheet" href="../css/subpage.css?v=20261008">
+    <link rel="stylesheet" href="../css/subpage.css?v=20261228">
 </head>
 <body class="subpage">
     <a class="skip-link" href="#grid-container">Skip to the archive</a>
@@ -453,7 +453,7 @@
             html += `<div class="gallery-main">`;
             imageList.forEach((img, idx) => {
                 const alt = (item.image_alts || {})[img] || `${item.title} (${firstYear(item)})${item.type ? ', ' + item.type : ''}, image ${idx + 1} of ${n}`;
-                html += `<img src="${esc(assetUrl(img))}" alt="${esc(alt)}" class="gallery-image${idx === 0 ? ' active' : ''}" data-index="${idx}"${idx === 0 ? '' : ' hidden loading="lazy"'}>`;
+                html += `<img src="${esc(assetUrl(img))}" alt="${esc(alt)}" class="gallery-image${idx === 0 ? ' active' : ''}${(item.small_images || []).includes(img) ? ' is-small' : ''}" data-index="${idx}"${idx === 0 ? '' : ' hidden loading="lazy"'}>`;
             });
             html += `</div>`;
             html += `<p class="gallery-caption" aria-live="polite"><span class="gallery-counter">Image 1 of ${n}</span>${item.image_credit ? ` · <span class="image-credit">${esc(item.image_credit)}</span>` : ''}</p>`;

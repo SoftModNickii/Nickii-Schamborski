@@ -9,6 +9,11 @@
   "w": 1000,
   "h": 563
  },
+ "appropriate-journal-2021": {
+  "src": "assets/images/appropriate-journal-2021/appropriate-journal-2021-01.jpg",
+  "w": 1000,
+  "h": 656
+ },
  "at-sp-ars-electronica-campus-exhibition-2026": {
   "src": "assets/images/at-sp-ars-electronica-campus-exhibition-2026/at-sp-ars-electronica-campus-exhibition-2026-03.jpg",
   "w": 562,
@@ -28,6 +33,16 @@
   "src": "assets/images/kunspreisVerleihung-24.jpg",
   "w": 1000,
   "h": 667
+ },
+ "bundeskunsthalle-video-facebook-2021": {
+  "src": "assets/images/bundeskunsthalle-video-facebook-2021/bundeskunsthalle-video-facebook-2021-02.jpg",
+  "w": 1000,
+  "h": 563
+ },
+ "bundeskunsthalle-video-youtube-2021": {
+  "src": "assets/images/bundeskunsthalle-video-youtube-2021/bundeskunsthalle-video-youtube-2021-03.jpg",
+  "w": 1000,
+  "h": 563
  },
  "bundeskunstpreis-2021": {
   "src": "assets/images/kunspreisVerleihung-26.jpg",
@@ -64,6 +79,11 @@
   "w": 708,
   "h": 1000
  },
+ "coming-home-hbk-press-2023": {
+  "src": "assets/images/KVWOB_CH_Plakat.jpeg",
+  "w": 708,
+  "h": 1000
+ },
  "continous-2019": {
   "src": "assets/images/IMG_5071gerade.jpg",
   "w": 667,
@@ -94,6 +114,11 @@
   "w": 1000,
   "h": 667
  },
+ "digitale-gefuehle-2020": {
+  "src": "assets/images/digitale-gefuehle-2020/digitale-gefuehle-2020-01.jpg",
+  "w": 1000,
+  "h": 1000
+ },
  "documenta-fifteen-2022": {
   "src": "assets/images/documenta-fifteen-2022/documenta-fifteen-2022-documneta1-web.jpg",
   "w": 667,
@@ -105,14 +130,24 @@
   "h": 461
  },
  "emaf-2022": {
-  "src": "assets/images/emaf-2022/emaf-2022-img-2616-web.jpg",
+  "src": "assets/images/emaf-2022/emaf-2022-05.jpg",
   "w": 1000,
   "h": 667
+ },
+ "emaf-catalog-2022": {
+  "src": "assets/images/emaf-catalog-2022/emaf-catalog-2022-01.jpg",
+  "w": 699,
+  "h": 1000
  },
  "emaf-experience-2018": {
   "src": "assets/images/Festivals/Biennials/emaf.jpg",
   "w": 331,
   "h": 152
+ },
+ "emaf-smalltalk-2021": {
+  "src": "assets/images/emaf-smalltalk-2021/emaf-smalltalk-2021-01.jpg",
+  "w": 1000,
+  "h": 563
  },
  "entangled-responsibility-2016": {
   "src": "assets/images/entangled-responsibility-2016/entangled-responsibility-2016-img-7970-web.jpg",
@@ -139,6 +174,11 @@
   "w": 1000,
   "h": 686
  },
+ "freelance-artistic-producer-2015-2020": {
+  "src": "assets/images/zkm-artist-profile-2021/zkm-artist-profile-2021-02.jpg",
+  "w": 667,
+  "h": 1000
+ },
  "freitag-article-2020": {
   "src": "assets/images/Festivals/Biennials/image-1000-a943f6a41a1a3b8865aafe59598c8303.jpeg",
   "w": 1000,
@@ -159,10 +199,20 @@
   "w": 750,
   "h": 1000
  },
+ "german-eurofighter-2017": {
+  "src": "assets/images/german-eurofighter-2017/german-eurofighter-2017-01.jpg",
+  "w": 1000,
+  "h": 563
+ },
  "germany-scholarship-2019": {
   "src": "assets/images/germany-scholarship-2019/germany-scholarship-2019-1783105488377.jpg",
   "w": 1000,
   "h": 663
+ },
+ "hbk-bundespreis-news-2021": {
+  "src": "assets/images/kunspreisVerleihung-26.jpg",
+  "w": 667,
+  "h": 1000
  },
  "hbk-diploma-2014-2021": {
   "src": "assets/images/hbk-diploma-2014-2021/hbk-diploma-2014-2021-hbk-bs-2021-schamborski-002-web.jpg",
@@ -180,7 +230,7 @@
   "h": 675
  },
  "hbk-meisterschueler-2021-2022": {
-  "src": "assets/images/TutorCandiceBreitz/73039226_894809994246546_6574415024666533579_n.jpg",
+  "src": "assets/images/hbk-meisterschueler-2021-2022/hbk-meisterschueler-2021-2022-01.jpg",
   "w": 1000,
   "h": 1000
  },
@@ -188,6 +238,11 @@
   "src": "assets/images/Hbk_braunschweig_bibliothek.jpg",
   "w": 1000,
   "h": 686
+ },
+ "heltec-every-node-counts-2026": {
+  "src": "assets/images/every-node-counts-workshop-2026/every-node-counts-workshop-2026-1780351602962-01.jpg",
+  "w": 1000,
+  "h": 667
  },
  "instrument-public-critique-2018": {
   "src": "assets/images/instrument-public-critique-2018/instrument-public-critique-2018-04.jpg",
@@ -214,9 +269,24 @@
   "w": 823,
   "h": 530
  },
+ "kunstforum-bundespreis-news-2021": {
+  "src": "assets/images/bundeskunsthalle-2022/bundeskunsthalle-2022-memarchen-bundeskunsthalle-web.jpg",
+  "w": 1000,
+  "h": 667
+ },
+ "kunstforum-profile-2021": {
+  "src": "assets/images/bundeskunsthalle-2022/bundeskunsthalle-2022-memarchen-bundeskunsthalle2-web.jpg",
+  "w": 1000,
+  "h": 666
+ },
  "kunstkoffer-2016-2018": {
   "src": "assets/images/kunstkoffer-2016-2018/kunstkoffer-2016-2018-mg-8624-web.jpg",
   "w": 667,
+  "h": 1000
+ },
+ "kunstverein-artist-profile-2023": {
+  "src": "assets/images/hbk-meisterschueler-2021-2022/hbk-meisterschueler-2021-2022-01.jpg",
+  "w": 1000,
   "h": 1000
  },
  "mascmaxxing-2026": {
@@ -269,6 +339,16 @@
   "w": 563,
   "h": 1000
  },
+ "playable-texts-talk-2026": {
+  "src": "assets/images/playable-texts-talk-2026/playable-texts-talk-2026-02.jpg",
+  "w": 1000,
+  "h": 625
+ },
+ "politics-of-ai-aesthetics-talk-2026": {
+  "src": "assets/images/politics-of-ai-aesthetics-talk-2026/politics-of-ai-aesthetics-talk-2026-01.jpg",
+  "w": 1000,
+  "h": 625
+ },
  "project-pathways-2026": {
   "src": "assets/images/grain-management-2026/grain-management-2026-02.jpg",
   "w": 1000,
@@ -284,20 +364,25 @@
   "w": 1000,
   "h": 750
  },
+ "saic-lowres-mfa-ta-2026": {
+  "src": "assets/images/saic-lowres-mfa-ta-2026/saic-lowres-mfa-ta-2026-01.jpg",
+  "w": 1000,
+  "h": 667
+ },
  "saic-magazine-fall25": {
   "src": "assets/images/Meettheclass.jpg",
   "w": 462,
   "h": 1000
  },
  "saic-mfa-2025-2028": {
-  "src": "assets/images/saic-mfa-2025-2028/saic-mfa-2025-2028-saic-studio-web.jpg",
+  "src": "assets/images/saic-mfa-2025-2028/saic-mfa-2025-2028-01.jpg",
   "w": 1000,
   "h": 750
  },
  "saic-student-government-2026-2027": {
-  "src": "assets/images/saic-student-government-2026-2027/saic-student-government-2026-2027-02.jpg",
-  "w": 750,
-  "h": 1000
+  "src": "assets/images/saic-student-government-2026-2027/saic-student-government-2026-2027-03.jpg",
+  "w": 1000,
+  "h": 563
  },
  "saic-ta-2025": {
   "src": "assets/images/saic-ta-2025/saic-ta-2025-ta-saic-web.jpg",
@@ -310,8 +395,8 @@
   "h": 750
  },
  "scope-biennale-2021": {
-  "src": "assets/images/Festivals/Biennials/Screen+Shot+2021-07-13+at+1.54.18+PM.webp",
-  "w": 885,
+  "src": "assets/images/scope-biennale-2021/scope-biennale-2021-01.jpg",
+  "w": 750,
   "h": 1000
  },
  "scope-catalog-2021": {
@@ -323,6 +408,11 @@
   "src": "assets/images/seeraeuber-jenny-2026/seeraeuber-jenny-2026-01.jpg",
   "w": 1000,
   "h": 563
+ },
+ "shz-interview-2021": {
+  "src": "assets/images/bundeskunsthalle-2022/bundeskunsthalle-2022-19.jpg",
+  "w": 1000,
+  "h": 750
  },
  "soft-power-2020": {
   "src": "assets/images/testing-trixi-2020-still-1.jpeg",
@@ -338,6 +428,16 @@
   "src": "assets/images/Testing%20Trixi/DealwithitStill.png",
   "w": 1000,
   "h": 563
+ },
+ "the-things-i-tell-you-artist-page-2021": {
+  "src": "assets/images/familycare-solo-metavier-2021/familycare-solo-metavier-2021-i3b1218.jpg",
+  "w": 1000,
+  "h": 667
+ },
+ "the-things-i-tell-you-text-2021": {
+  "src": "assets/images/familycare-solo-metavier-2021/familycare-solo-metavier-2021-i3b1306-1.jpg",
+  "w": 1000,
+  "h": 667
  },
  "transmediale-2025": {
   "src": "assets/images/transmediale-2025/transmediale-2025-transmediale-web.jpg",
@@ -382,6 +482,11 @@
  "wolfsburg-workshop-2023": {
   "src": "assets/images/wolfsburg-workshop-2023/wolfsburg-workshop-2023-wolfsburg-web.jpg",
   "w": 667,
+  "h": 1000
+ },
+ "zkm-artist-profile-2021": {
+  "src": "assets/images/zkm-artist-profile-2021/zkm-artist-profile-2021-01.jpg",
+  "w": 1000,
   "h": 1000
  },
  "zkm-workshops-2021": {
