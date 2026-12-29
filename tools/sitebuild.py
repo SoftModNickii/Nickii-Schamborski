@@ -7,6 +7,9 @@ Eine einzige Quelle: data/content.json (Eintraege, samt CV-Zeilen im Feld
     index.html            Statement, ausgewaehlte Arbeiten, Person-JSON-LD
     pages/cv.html         alle CV-Abschnitte, Person-JSON-LD
     works/<id>.html       eine Seite je Arbeit (Kategorie "works")
+    pages/about.html      Kurzbiografie aus data/site.json ("about")
+    pages/all.html        Textfassung des Archivs fuer Suchmaschinen und Leser ohne JavaScript
+    assets/web/           verkleinerte Bilder (WebP) fuer die Werkseiten
     assets/thumbs/        Vorschaubilder fuer Raster und Startseite
     assets/og/preview.jpg Vorschaubild fuer soziale Netzwerke, 1200 x 630
     sitemap.xml, robots.txt, Favicons, site.webmanifest
@@ -18,6 +21,7 @@ von Hand pflegbar. works/ ist vollstaendig generiert.
 Aufgerufen wird das ueber:  python3 tools/website.py build
 """
 
+import hashlib
 import html
 import json
 import os
@@ -32,6 +36,9 @@ THUMB_MANIFEST = os.path.join(THUMB_DIR, "manifest.json")
 OG_IMAGE = "assets/og/preview.jpg"
 WORKS_DIR = os.path.join(ROOT, "works")
 THUMB_EDGE = 1000
+WEB_DIR = os.path.join(ROOT, "assets", "web")
+WEB_MANIFEST = os.path.join(WEB_DIR, "manifest.json")
+WEB_SIZES = (700, 1400)
 
 # Die Schriften liegen in assets/fonts, damit kein Besuch Daten an Google schickt.
 FONTS = '<link rel="stylesheet" href="../css/fonts.css?v=20261008">'
@@ -206,6 +213,62 @@ def build_thumbs(items, written):
     return manifest
 
 
+def load_web():
+    try:
+        with open(WEB_MANIFEST, encoding="utf-8") as fh:
+            return json.load(fh)
+    except (OSError, ValueError):
+        return {}
+
+
+def build_web(items, written):
+    """Verkleinerte WebP-Fassungen aller Bilder auf den Werkseiten. Originale bleiben."""
+    from PIL import Image, ImageOps
+    old = load_web()
+    new = {}
+    os.makedirs(WEB_DIR, exist_ok=True)
+    for item in items:
+        if not is_work(item):
+            continue
+        for p in local_images(item):
+            src = fs_path(p)
+            if p in new or not src or src.lower().endswith((".gif", ".svg")):
+                continue
+            size = os.path.getsize(src)
+            entry = old.get(p)
+            if entry and entry["bytes"] == size and all(
+                    os.path.exists(os.path.join(ROOT, f)) for f, _ in entry["files"]):
+                new[p] = entry
+                continue
+            im = ImageOps.exif_transpose(Image.open(src))
+            im = im.convert("RGBA" if im.mode in ("RGBA", "LA", "P") else "RGB")
+            stem = f"{item['id']}-{hashlib.md5(p.encode()).hexdigest()[:8]}"
+            files = []
+            for w in sorted({min(w, im.width) for w in WEB_SIZES}):
+                rel = f"assets/web/{stem}-{w}.webp"
+                small = im if w == im.width else im.resize((w, round(im.height * w / im.width)), Image.LANCZOS)
+                small.save(os.path.join(ROOT, rel), "WEBP", quality=82, method=5)
+                files.append([rel, w])
+                written.append(rel)
+            new[p] = {"bytes": size, "w": im.width, "h": im.height, "files": files}
+    keep = {os.path.basename(f) for e in new.values() for f, _ in e["files"]} | {"manifest.json"}
+    for f in os.listdir(WEB_DIR):
+        if f not in keep:
+            os.remove(os.path.join(WEB_DIR, f))
+            written.append(f"entfernt: assets/web/{f}")
+    write_if_changed(WEB_MANIFEST, json.dumps(dict(sorted(new.items())), indent=1, ensure_ascii=False) + "\n", written)
+
+
+def img_attrs(path, sizes, web):
+    """src, srcset und Masse fuer ein Bild auf einer Seite eine Ebene unter der Wurzel."""
+    e = web.get(path)
+    if not e:
+        return f'src="../{url_path(path)}"'
+    srcset = ", ".join(f"../{f} {w}w" for f, w in e["files"])
+    return (f'src="../{e["files"][-1][0]}" srcset="{srcset}" sizes="{sizes}" '
+            f'width="{e["w"]}" height="{e["h"]}"')
+
+
 def build_og_image(site, written):
     from PIL import Image, ImageOps
     dest = os.path.join(ROOT, OG_IMAGE)
@@ -325,13 +388,17 @@ def person_jsonld(items, site):
     data = {
         "@context": "https://schema.org",
         "@type": "Person",
+        "@id": base + "/#person",
         "name": site["name"],
+        "alternateName": site.get("alternate_name"),
         "url": base + "/",
-        "image": f"{base}/{OG_IMAGE}",
+        "mainEntityOfPage": base + "/pages/about.html",
+        "image": f"{base}/{url_path(site['about']['image'])}",
         "email": site["email"],
         "jobTitle": site["job_title"],
         "description": site["meta_description"],
-        "sameAs": [site["instagram"]],
+        "knowsAbout": site.get("knows_about"),
+        "sameAs": [site["instagram"]] + [u for _, u in site.get("profiles") or []],
         "affiliation": {"@type": "CollegeOrUniversity", "name": site["affiliation"]},
         "alumniOf": [{"@type": "CollegeOrUniversity", "name": n,
                       "address": {"@type": "PostalAddress", "addressCountry": c}}
@@ -380,6 +447,19 @@ def summary(item, by_id):
     return text
 
 
+def meta_text(item, by_id):
+    """Beschreibung fuer Suchergebnisse: was es ist, dann worum es geht."""
+    first = f"{item['title']} is {article(lower_first(item.get('type') or 'work'))} {lower_first(item.get('type') or 'work')} by Nickii Schamborski, {item['year'].replace('/', '–')}."
+    about = re.sub(r"\s+", " ", item.get("description") or "").strip()
+    if not about:
+        return summary(item, by_id)
+    if len(about) > 200:
+        cut = about[:200]
+        end = max(cut.rfind(". "), cut.rfind("? "), cut.rfind("! "))
+        about = cut[:end + 1] if end > 60 else cut[:cut.rfind(" ")].rstrip(",;:") + " …"
+    return about if about.startswith(item["title"] + " is ") else f"{first} {about}"
+
+
 def work_jsonld(item, by_id, site):
     base = site["base_url"]
     imgs = [f"{base}/{url_path(p)}" for p in local_images(item)]
@@ -388,7 +468,7 @@ def work_jsonld(item, by_id, site):
         "@type": "VisualArtwork",
         "name": item["title"],
         "url": f"{base}/works/{item['id']}.html",
-        "creator": {"@type": "Person", "name": site["name"], "url": base + "/"},
+        "creator": {"@type": "Person", "@id": base + "/#person", "name": site["name"], "url": base + "/"},
         "dateCreated": str(year_range(item)[0]),
         "artform": item.get("type") or None,
         "description": item.get("description") or summary(item, by_id),
@@ -432,6 +512,8 @@ def render_work(item, by_id, site, prev_next):
     iid = item["id"]
     title = item["title"]
     summ = summary(item, by_id)
+    meta = meta_text(item, by_id)
+    web = load_web()
     imgs = local_images(item)
     n = len(imgs)
     credit = item.get("image_credit")
@@ -447,9 +529,10 @@ def render_work(item, by_id, site, prev_next):
         cap = (item.get("image_captions") or {}).get(p) or f"Image {i} of {n}"
         cap += f" · {credit}" if credit else ""
         loading = 'fetchpriority="high"' if i == 1 else 'loading="lazy"'
+        sizes = "(max-width: 1100px) 88vw, 930px" if i == 1 else "(max-width: 768px) 88vw, 460px"
         figures.append(
             f'            <figure class="work-figure{" is-lead" if i == 1 else ""}">\n'
-            f'                <img src="../{url_path(p)}" alt="{esc(alt)}" {loading} decoding="async">\n'
+            f'                <img {img_attrs(p, sizes, web)} alt="{esc(alt)}" {loading} decoding="async">\n'
             f'                <figcaption>{esc(cap)}</figcaption>\n'
             f'            </figure>')
     facts = [("Year", item["year"].replace("/", "–")), ("Type", item.get("type")),
@@ -480,9 +563,10 @@ def render_work(item, by_id, site, prev_next):
         desc += f'        <section class="work-text" lang="en">\n            <h2>About the work</h2>\n{paragraphs(item["description"])}\n        </section>\n'
     if item.get("description_de"):
         desc += f'        <section class="work-text" lang="de">\n            <h2>Zur Arbeit</h2>\n{paragraphs(item["description_de"])}\n        </section>\n'
-    # Reihenfolge: normal erst alle Bilder, dann der Text. Mit Loops: Hauptbild, Text, Loops, Bilder, Raster.
-    gallery = '        <div class="work-gallery">\n' + "\n".join(figures) + "\n        </div>\n"
-    body = gallery + desc
+    # Reihenfolge: Hauptbild, Text, dann die weiteren Bilder. Mit Loops: Hauptbild, Text, Loops, Bilder, Raster.
+    def gallery(figs):
+        return ('        <div class="work-gallery">\n' + "\n".join(figs) + "\n        </div>\n") if figs else ""
+    body = gallery(figures[:1]) + desc + gallery(figures[1:]) if desc else gallery(figures)
     if item.get("loops"):
         body = ('        <div class="work-gallery">\n' + figures[0] + "\n        </div>\n" + desc + render_loops(item)
                 + '        <div class="work-gallery is-dense">\n' + "\n".join(figures[1:]) + "\n        </div>\n"
@@ -503,10 +587,10 @@ def render_work(item, by_id, site, prev_next):
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{esc(title)} ({esc(item['year'])}) - Nickii Schamborski</title>
-    <meta name="description" content="{esc(summ)}">
+    <meta name="description" content="{esc(meta)}">
     <link rel="canonical" href="{base}/works/{esc(iid)}.html">
     <meta property="og:title" content="{esc(title)} - Nickii Schamborski">
-    <meta property="og:description" content="{esc(summ)}">
+    <meta property="og:description" content="{esc(meta)}">
     <meta property="og:type" content="article">
     <meta property="og:url" content="{base}/works/{esc(iid)}.html">
     <meta property="og:image" content="{esc(og)}">
@@ -514,7 +598,7 @@ def render_work(item, by_id, site, prev_next):
     {FONTS}
     {icons('../')}
     <link rel="stylesheet" href="../css/style.css?v=20261008">
-    <link rel="stylesheet" href="../css/work.css?v=20261228b">
+    <link rel="stylesheet" href="../css/work.css?v=20261229">
     <script type="application/ld+json">
 {work_jsonld(item, by_id, site)}
     </script>
@@ -526,6 +610,7 @@ def render_work(item, by_id, site, prev_next):
         <nav class="work-nav" aria-label="Main">
             <a href="../pages/all.html?filter=works">Works</a>
             <a href="../pages/all.html?filter=all">Archive</a>
+            <a href="../pages/about.html">About</a>
             <a href="../pages/cv.html">CV</a>
         </nav>
     </header>
@@ -552,6 +637,110 @@ def render_work(item, by_id, site, prev_next):
 """
 
 
+def render_about(items, site):
+    a = site["about"]
+    base = site["base_url"]
+    by_id = {i["id"]: i for i in items}
+    web = load_web()
+    person = json.loads(re.search(r"\{.*\}", person_jsonld(items, site), re.S).group(0))
+    del person["@context"]
+    ld = json.dumps({"@context": "https://schema.org", "@type": "ProfilePage",
+                     "url": f"{base}/pages/about.html", "mainEntity": person}, indent=2, ensure_ascii=False)
+    paras = "\n".join(f"            <p>{esc(p)}</p>" for p in a["paragraphs"])
+    works = "\n".join(
+        f'                <li><a href="../works/{w}.html">{esc(by_id[w]["title"])}</a>, '
+        f'{esc(lower_first(by_id[w].get("type") or "work"))} ({esc(by_id[w]["year"].replace("/", "–"))})</li>'
+        for w in a["works"] if w in by_id)
+    links = "\n".join(f'                <li><a href="{esc(u)}" rel="me noopener">{esc(n)}</a></li>'
+                      for n, u in [["Instagram", site["instagram"]]] + site["profiles"])
+    img = f'{base}/{url_path(a["image"])}'
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Generiert von tools/website.py build aus data/site.json ("about"). Nicht von Hand aendern. -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Nickii Schamborski – Media Artist</title>
+    <meta name="description" content="{esc(a['meta'])}">
+    <link rel="canonical" href="{base}/pages/about.html">
+    <meta property="og:title" content="About Nickii Schamborski – Media Artist">
+    <meta property="og:description" content="{esc(a['meta'])}">
+    <meta property="og:type" content="profile">
+    <meta property="og:url" content="{base}/pages/about.html">
+    <meta property="og:image" content="{esc(img)}">
+    <meta name="twitter:card" content="summary_large_image">
+    {FONTS}
+    {icons('../')}
+    <link rel="stylesheet" href="../css/style.css?v=20261008">
+    <link rel="stylesheet" href="../css/work.css?v=20261229">
+    <script type="application/ld+json">
+{ld}
+    </script>
+</head>
+<body class="work-page">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="work-header">
+        <p class="site-name"><a href="../index.html">Nickii Schamborski</a></p>
+        <nav class="work-nav" aria-label="Main">
+            <a href="all.html?filter=works">Works</a>
+            <a href="all.html?filter=all">Archive</a>
+            <a href="about.html" aria-current="page">About</a>
+            <a href="cv.html">CV</a>
+        </nav>
+    </header>
+    <main id="main" class="work-main">
+        <h1>About</h1>
+        <div class="about-top">
+            <figure class="work-figure">
+                <img {img_attrs(a["image"], "(max-width: 768px) 88vw, 360px", web)} alt="{esc(a['image_alt'])}" fetchpriority="high" decoding="async">
+            </figure>
+            <div class="work-text">
+{paras}
+            </div>
+        </div>
+        <section class="work-shows">
+            <h2>Selected works</h2>
+            <ul>
+{works}
+            </ul>
+        </section>
+        <section class="work-shows">
+            <h2>Elsewhere</h2>
+            <ul>
+{links}
+            </ul>
+        </section>
+        <p class="work-links"><a href="../statement.html">Statement</a> · <a href="cv.html">CV</a> · <a href="mailto:{esc(site['email'])}">{esc(site['email'])}</a></p>
+    </main>
+    <footer>
+        <a href="../assets/pdfs/Nickii-Schamborski-Portfolio-02-2025-hq.pdf">Portfolio PDF (19 MB)</a> |
+        <a href="../newsletter/">Newsletter</a> |
+        <a href="../impressum.html">Impressum</a> |
+        <a href="../datenschutz.html">Datenschutz</a> |
+        <a href="mailto:{esc(site['email'])}">Contact</a>
+    </footer>
+</body>
+</html>
+"""
+
+
+def render_archive(items):
+    """Das ganze Archiv als Text. Mit JavaScript ersetzt das Raster diese Liste."""
+    out = []
+    for i in sorted(items, key=sort_key, reverse=True):
+        href = f"../works/{i['id']}.html" if is_work(i) else f"?item={i['id']}"
+        facts = " · ".join(esc(x) for x in (i["year"].replace("/", "–"), i.get("type"), i.get("specs"), i.get("institution")) if x)
+        row = [f'            <article class="archive-text" id="{esc(i["id"])}">',
+               f'                <h2><a href="{esc(href)}">{esc(i["title"])}</a></h2>',
+               f'                <p>{facts}</p>']
+        if i.get("description"):
+            row.append(f'                <p>{esc(re.sub(chr(92) + "s+", " ", i["description"]).strip())}</p>')
+        if (i.get("link") or "").startswith("http"):
+            row.append(f'                <p><a href="{esc(i["link"])}" rel="noopener">{esc(i.get("institution") or "Link")} ↗</a></p>')
+        out.append("\n".join(row + ["            </article>"]))
+    return "\n".join(out)
+
+
 def sort_key(item):
     y = year_range(item)[1] or 0
     date = item.get("sort_date") or f"{y}-00"
@@ -564,7 +753,7 @@ def works_in_order(items):
 
 def render_sitemap(items, site):
     base = site["base_url"]
-    urls = ["/", "/pages/all.html", "/pages/cv.html", "/newsletter/",
+    urls = ["/", "/pages/about.html", "/pages/all.html", "/pages/cv.html", "/newsletter/",
             "/statement.html", "/impressum.html", "/datenschutz.html"]
     urls += [f"/works/{w['id']}.html" for w in works_in_order(items)]
     body = "\n".join(f"  <url><loc>{base}{u}</loc></url>" for u in urls)
@@ -609,6 +798,11 @@ def outputs(items, site, manifest):
     cv = replace_block(cv, "cv", render_cv(items, site), cv_path)
     out[cv_path] = cv
 
+    all_path = os.path.join(ROOT, "pages", "all.html")
+    with open(all_path, encoding="utf-8") as fh:
+        out[all_path] = replace_block(fh.read(), "archive", render_archive(items), all_path)
+    out[os.path.join(ROOT, "pages", "about.html")] = render_about(items, site)
+
     works = works_in_order(items)
     for n, w in enumerate(works):
         prev = works[n - 1] if n > 0 else None
@@ -623,6 +817,7 @@ def build(items):
     site = load_site()
     written = []
     manifest = build_thumbs(items, written)
+    build_web(items + [{"id": "about", "categories": ["works"], "image": site["about"]["image"]}], written)
     build_og_image(site, written)
     build_icons(site, written)
     outs = outputs(items, site, manifest)

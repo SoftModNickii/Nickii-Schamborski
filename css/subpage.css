@@ -1478,3 +1478,11 @@
         margin-top: 0.25rem;
     }
 }
+
+/* Textfassung des Archivs: sichtbar nur ohne JavaScript, sonst ersetzt sie das Raster */
+.js .archive-text { display: none; }
+.archive-text { font-family: var(--font-text); line-height: 1.6; }
+.archive-text h2 { font-size: 1rem; font-weight: 400; }
+
+/* Auf dem Handy steht About im Menue */
+@media (max-width: 768px) { .about-btn { display: none; } }

@@ -23,12 +23,30 @@
   ],
   "og_image_source": "assets/images/CyberCindy/cybercindy-2025.jpg",
   "cv_sections": [
-    ["education", "Education"],
-    ["recognition", "Recognition"],
-    ["exhibitions", "Selected Exhibitions"],
-    ["workshops", "Workshops and Lectures"],
-    ["publishing", "Publishing, Lectures & Workshops"],
-    ["experience", "Working Experience"]
+    [
+      "education",
+      "Education"
+    ],
+    [
+      "recognition",
+      "Recognition"
+    ],
+    [
+      "exhibitions",
+      "Selected Exhibitions"
+    ],
+    [
+      "workshops",
+      "Workshops and Lectures"
+    ],
+    [
+      "publishing",
+      "Publishing, Lectures & Workshops"
+    ],
+    [
+      "experience",
+      "Working Experience"
+    ]
   ],
   "contact": [
     "School of the Art Institute of Chicago",
@@ -36,7 +54,63 @@
   ],
   "affiliation": "School of the Art Institute of Chicago",
   "alumni_of": [
-    ["Braunschweig University of Art", "DE"],
-    ["Institut Teknologi Bandung", "ID"]
+    [
+      "Braunschweig University of Art",
+      "DE"
+    ],
+    [
+      "Institut Teknologi Bandung",
+      "ID"
+    ]
+  ],
+  "about": {
+    "title": "About",
+    "meta": "Nickii Schamborski is a media artist in performance, code, AI and circuit boards, from Schleswig-Holstein, Germany, based in Chicago.",
+    "image": "assets/images/Colombosocope.jpeg",
+    "image_alt": "Portrait of Nickii Schamborski sitting in front of a dark blue wall with plants, wearing a dark red shirt.",
+    "paragraphs": [
+      "Nickii Schamborski is a media artist in performance, code, AI and circuit boards, from Schleswig-Holstein, Germany, based in Chicago.",
+      "The work deals with systems of interaction and political power: films that happen within screens, like phones and other devices, performances, and LoRa communication devices that allow self-sustaining communication networks, independent from outside control. The current research, Politics of AI Aesthetics, looks at the images AI produces and the power relations behind them.",
+      "Nickii Schamborski received the 25th Federal Prize for Art Students (Bundespreis für Kunststudierende) in 2021 and is an MFA candidate in Art and Technology / Sound Practices at the School of the Art Institute of Chicago, funded by a DAAD Graduate Scholarship and the New Artist Society Scholarship. Before that came a Fine Arts Diploma with honors and the Meisterschüler with Prof. Candice Breitz at Braunschweig University of Art (HBK Braunschweig).",
+      "Works were shown at the Bundeskunsthalle in Bonn, the European Media Art Festival in Osnabrück, the Busan International Film Festival, the Kassel Documentary Film and Video Festival, Kunstverein Wolfsburg, the Voltaje Festival in Bogotá and the Ars Electronica Campus Exhibition in Linz.",
+      "Teaching and mediation are part of the practice: as a teaching assistant for artificial intelligence and performance in Chicago, as a mediator at documenta fifteen, and with workshops at ZKM Karlsruhe.",
+      "Works, exhibitions and texts from before the move to Chicago were often published under the name Nick Schamborski."
+    ],
+    "works": [
+      "nickii-ai-2026",
+      "funke-2026",
+      "cybercindy-2025",
+      "untitled-resilience-2024",
+      "among-us-2021",
+      "familycare-2019"
+    ]
+  },
+  "alternate_name": "Nick Schamborski",
+  "knows_about": [
+    "Media art",
+    "Performance art",
+    "Politics of AI",
+    "AI aesthetics",
+    "Video art",
+    "LoRa mesh networks",
+    "Queer digital art education"
+  ],
+  "profiles": [
+    [
+      "ZKM Karlsruhe",
+      "https://zkm.de/de/personen/nick-schamborski"
+    ],
+    [
+      "Kunstverein Wolfsburg",
+      "https://kunstverein-wolfsburg.de/artist/nick-schamborski/"
+    ],
+    [
+      "Kunstforum International",
+      "https://www.kunstforum.de/person/nick-schamborski/"
+    ],
+    [
+      "The Things I Tell You Will Not Be Wrong",
+      "https://www.thethingsitellyou.com/artists/nick-schamborski"
+    ]
   ]
 }
