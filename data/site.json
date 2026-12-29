@@ -192,5 +192,271 @@
       "saic-ta-2025": "Teaching assistant for the course Artificial Intelligence with Prof. Doug Rosman.",
       "every-node-counts-workshop-2026": "Hands-on workshop with Helen Janjaa Lee in the electronics lab of the School of the Art Institute of Chicago. Participants built Meshtastic nodes and connected them with each other over LoRa: a way to form a local community and to spend time outside the big data networks."
     }
+  },
+  "studied_with": {
+    "title": "Studied with",
+    "after": "education",
+    "rows": [
+      [
+        "2015–2022",
+        "Candice Breitz",
+        "Long-term professor and mentor, Spatial Concepts, Braunschweig University of Art. Diploma 2021, Meisterschüler 2022"
+      ],
+      [
+        "2021–2022",
+        "Federica Bueti",
+        "Mentor during the Meisterschüler year"
+      ],
+      [
+        "2019–2022",
+        "Eli Cortiñas",
+        "Spatial Concepts"
+      ],
+      [
+        "2019–2020",
+        "Michael Brynntrup",
+        "Film class, with a trip to Bandung, Surakarta and Jakarta"
+      ],
+      [
+        "2018–2019",
+        "Agnieszka Polska",
+        "Spatial Concepts, with a trip to the Kochi-Muziris Biennale"
+      ],
+      [
+        "2017–2018",
+        "Julieta Aranda",
+        "Spatial Concepts"
+      ],
+      [
+        "2016–2017",
+        "Kota Ezawa",
+        "Project class: The Temporary Monument"
+      ],
+      [
+        "2014–2015",
+        "Aurelia Mihai",
+        "Film, video and photography"
+      ]
+    ]
+  },
+  "courses": {
+    "title": "Courses",
+    "groups": [
+      [
+        "Media theory and visual culture",
+        [
+          [
+            "2020",
+            "Digital Fascism",
+            "Maja Figge"
+          ],
+          [
+            "2020",
+            "New Visual Economies: Aesthetics, Affects, Ecologies",
+            "Övül Durmuşoğlu"
+          ],
+          [
+            "2020",
+            "Visual Culture, Image Politics and Economy of the Digital / Hito Steyerl",
+            "Susanne Holschbach"
+          ],
+          [
+            "2018",
+            "The Art of Appropriation",
+            "Ulrike Bergermann"
+          ],
+          [
+            "2017–2018",
+            "Media Staging of the New Right",
+            "Tobias Sachsenweger"
+          ],
+          [
+            "2015–2016",
+            "Cryptoparty (Digital Courage)",
+            "Rolf Nohr"
+          ],
+          [
+            "2015",
+            "Visual Culture Studies",
+            "Nanna Heidenreich"
+          ]
+        ]
+      ],
+      [
+        "Postcolonial, queer and gender studies",
+        [
+          [
+            "2020",
+            "Shame, Pain and the Promise of Happiness: Affects and Gender in Media Studies",
+            "Franziska Wagner"
+          ],
+          [
+            "2018–2019",
+            "Critical Whiteness",
+            "Rena Onat"
+          ],
+          [
+            "2018",
+            "Postcoloniality and Media Art",
+            "Rena Onat"
+          ],
+          [
+            "2018",
+            "Queer Media Studies",
+            "Yener Bayramoğlu"
+          ],
+          [
+            "2017",
+            "(Anti-)Feminism Today?!",
+            "Katsiaryna Barrenscheen"
+          ],
+          [
+            "2016–2017",
+            "Learning to Be White: Anti-Racism Training",
+            "Austen Peter Brandt"
+          ],
+          [
+            "2016",
+            "Postcolonial Displays",
+            "Ulrike Bergermann"
+          ],
+          [
+            "2015–2016",
+            "Indigenous Art: Projections and Transformations",
+            "Ulrike Bergermann, Nanna Heidenreich"
+          ],
+          [
+            "2015–2016",
+            "Gender Studies from an Interdisciplinary Perspective",
+            "Katsiaryna Barrenscheen"
+          ]
+        ]
+      ],
+      [
+        "Art history",
+        [
+          [
+            "2018",
+            "Construction of Femininity in the Early Modern Period",
+            "Victoria von Flemming"
+          ],
+          [
+            "2015–2016",
+            "Introduction to Art Science",
+            "Matthias Schulz"
+          ],
+          [
+            "2014–2015",
+            "Masters and Masterworks of the 20th Century",
+            "Andreas Bee"
+          ]
+        ]
+      ],
+      [
+        "Art education and mediation",
+        [
+          [
+            "2020–2021",
+            "Colloquium for the final thesis",
+            "Martin Krenn"
+          ],
+          [
+            "2017",
+            "Situation / Twelve Noon, with Sprengel Museum Hannover",
+            "Bärbel Schlüter, Gabriele Sand"
+          ],
+          [
+            "2017",
+            "Skulptur Projekte Münster",
+            "Bärbel Schlüter, Thomas Becker"
+          ],
+          [
+            "2016",
+            "The Open Studio",
+            "Bärbel Schlüter"
+          ],
+          [
+            "2015–2016",
+            "Participate: Interface of Art and Art Education",
+            "Bärbel Schlüter"
+          ],
+          [
+            "2015",
+            "Introduction to Art Mediation",
+            "Bärbel Schlüter"
+          ]
+        ]
+      ],
+      [
+        "Film, digital media and workshops",
+        [
+          [
+            "2020",
+            "Virtual Reality",
+            "Eku Wand"
+          ],
+          [
+            "2020",
+            "Digital Animation",
+            "Rolf Pilarsky"
+          ],
+          [
+            "2019–2020",
+            "Physical Basic Theatre",
+            "Sylvia Heyden"
+          ],
+          [
+            "2019",
+            "DaVinci Resolve Advanced",
+            "Christoph Janetzko"
+          ],
+          [
+            "2016",
+            "Digital Cinematography",
+            "Ulrich Plank, Christoph Janetzko"
+          ],
+          [
+            "2016",
+            "Digital Postproduction",
+            "Christoph Janetzko"
+          ],
+          [
+            "2015",
+            "Metalwork and Welding",
+            "Peter Keyser"
+          ],
+          [
+            "2014–2015",
+            "Synthetic Material Casting",
+            "Oliver Blomeier"
+          ]
+        ]
+      ],
+      [
+        "Institut Teknologi Bandung",
+        [
+          [
+            "2021–2022",
+            "Intermedia Art Studio III",
+            "Deden Hendan Durahman"
+          ],
+          [
+            "2021–2022",
+            "Exhibition Project",
+            "Willy Himawan"
+          ],
+          [
+            "2021–2022",
+            "Contemporary Fine Art",
+            "Kiki Rizky Soetisna Putri"
+          ],
+          [
+            "2021–2022",
+            "Visual Language",
+            "Nuning Yanti Damayanti"
+          ]
+        ]
+      ]
+    ]
   }
 }

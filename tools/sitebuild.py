@@ -350,6 +350,39 @@ def cv_rows(items, section):
     return rows
 
 
+def render_studied_with(site):
+    """Kuenstlerische Professor:innen und Mentor:innen, getrennt von den Kursen."""
+    data = site.get("studied_with")
+    if not data:
+        return []
+    out = ['            <section class="cv-section" id="cv-studied-with">',
+           f'                <h2>{esc(data["title"])}</h2>']
+    for date, name, text in data["rows"]:
+        out += ['                <div class="cv-item">',
+                f'                    <div class="cv-year">{esc(date)}</div>',
+                f'                    <div class="cv-details">\n                        <strong>{esc(name)}</strong><br>\n                        {esc(text)}\n                    </div>',
+                '                </div>']
+    return out + ["            </section>", ""]
+
+
+def render_courses(site):
+    """Kurse nach Themen, zum Aufklappen."""
+    data = site.get("courses")
+    if not data:
+        return []
+    out = ['            <section class="cv-section cv-courses" id="cv-courses">',
+           f'                <h2>{esc(data["title"])}</h2>']
+    for group, rows in data["groups"]:
+        out += ["                <details>", f"                    <summary>{esc(group)}</summary>"]
+        for date, title, teacher in rows:
+            out += ['                    <div class="cv-item">',
+                    f'                        <div class="cv-year">{esc(date)}</div>',
+                    f'                        <div class="cv-details">{esc(title)}<br>with {esc(teacher)}</div>',
+                    '                    </div>']
+        out.append("                </details>")
+    return out + ["            </section>", ""]
+
+
 def render_cv(items, site):
     out = []
     for key, title in site["cv_sections"]:
@@ -366,6 +399,9 @@ def render_cv(items, site):
             out.append("                </div>")
         out.append("            </section>")
         out.append("")
+        if key == (site.get("studied_with") or {}).get("after"):
+            out += render_studied_with(site)
+    out += render_courses(site)
     return "\n".join(out).rstrip()
 
 

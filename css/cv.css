@@ -49,6 +49,23 @@
     font-weight: 400;
 }
 
+.cv-courses details {
+    border-bottom: 1px solid #ddd;
+}
+
+.cv-courses summary {
+    padding: 0.7rem 0;
+    cursor: pointer;
+}
+
+.cv-courses summary:hover {
+    color: #C026D3;
+}
+
+.cv-courses details .cv-item {
+    margin: 0.5rem 0 1.2rem;
+}
+
 .cv-contact {
     margin-top: 4rem;
     padding-top: 2rem;
@@ -96,7 +113,7 @@
 @media print {
     @page { margin: 18mm 16mm; }
     .construction-notice, .menu-toggle, .menu-dropdown, header, footer,
-    .skip-link, .cv-download { display: none !important; }
+    .skip-link, .cv-download, .cv-courses { display: none !important; }
     body { background: #fff; color: #000; }
     .cv-container { max-width: none; padding: 0; }
     .cv-print-name {
