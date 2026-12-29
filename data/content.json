@@ -10,7 +10,7 @@
     "type": "Exhibition",
     "specs": "",
     "institution": "R12",
-    "description": "Exhibition 'We Stay Home' at R12, July 2017.",
+    "description": "Exhibition 'We Stay Home' at R12 (Rudolfplatz 12), Braunschweig, July 2017, in the private rooms of the shared flat during the open studios of Braunschweig University of Art. With familycare, 140_german_eurofighter and Create Your Surrounding, all from 2017, next to works by hitus and others.",
     "id": "we-stay-home-2017",
     "link": null,
     "image": "assets/images/we-stay-home-2017/we-stay-home-2017-1778952983620-01.jpg",
@@ -19,7 +19,15 @@
       "assets/images/we-stay-home-2017/we-stay-home-2017-02.jpg"
     ],
     "related_links": [],
-    "text_status": "entwurf"
+    "text_status": "entwurf",
+    "city": "Braunschweig",
+    "country": "DE",
+    "more_links": [
+      {
+        "label": "Der Stadtblog: text by Nickii Schamborski about the exhibition",
+        "url": "https://www.derstadtblog.de/kunst-ganz-selbstorganisiert-aktuelle-ausstellung-am-rudolfplatz-12/"
+      }
+    ]
   },
   {
     "title": "Monuments for a Patch of Grass in Wolfsburg",
@@ -3383,7 +3391,7 @@
     "type": "Diploma",
     "specs": "Spatial Concept with Prof. Candice Breitz and interim Professors Julieta Aranda, Eli Cortinas and Agnieszka Polska. Additional diploma in art education. Thesis: 'Queer Digital Art Education' rewarded with honors",
     "institution": "Braunschweig University of Art (HBK)",
-    "description": "Fine Arts Diploma with honors at Braunschweig University of Art, 2014–2021, in Spatial Concept with Prof. Candice Breitz and the interim professors Julieta Aranda, Eli Cortiñas and Agnieszka Polska. Additional diploma in art education. Thesis: 'Queer Digital Art Education', awarded with honors.",
+    "description": "Fine Arts Diploma with honors at Braunschweig University of Art, 2014–2021, in Spatial Concept with Prof. Candice Breitz and the interim professors Julieta Aranda, Eli Cortiñas and Agnieszka Polska. Film class with Prof. Michael Brynntrup. Additional diploma in art education. Thesis: 'Queer Digital Art Education', awarded with honors.",
     "collaborators": [
       {
         "name": "Prof. Candice Breitz",
@@ -3401,6 +3409,11 @@
       {
         "name": "Prof. Agnieszka Polska",
         "role": "Interim Professor"
+      },
+      {
+        "name": "Prof. Michael Brynntrup",
+        "role": "Professor, Film Class",
+        "url": "http://www.brynntrup.de"
       }
     ],
     "credits": {
@@ -4295,6 +4308,131 @@
     "specs": null,
     "institution": "HBK Braunschweig",
     "description": null,
+    "text_status": "entwurf"
+  },
+  {
+    "title": "Production. Making Inappropriate Goods",
+    "year": "2017",
+    "sort_year": 2017,
+    "sort_date": "2017-09",
+    "categories": [
+      "shows"
+    ],
+    "type": "Exhibition",
+    "specs": "September 10-17, 2017",
+    "institution": "Drogerie, Braunschweig, DE",
+    "city": "Braunschweig",
+    "country": "DE",
+    "date_start": "2017-09-10",
+    "date_end": "2017-09-17",
+    "id": "production-making-inappropriate-goods-2017",
+    "description": "Exhibition and talks about the production of weapons and war, at Drogerie, Berliner Straße 99, Braunschweig, 10 to 17 September 2017. Organised by Paulina Estrada, hitus t. manleitner and Nickii Schamborski.",
+    "collaborators": [
+      {
+        "name": "Paulina Estrada",
+        "role": "Organisation"
+      },
+      {
+        "name": "hitus t. manleitner",
+        "role": "Organisation"
+      }
+    ],
+    "more_links": [
+      {
+        "label": "Friedenszentrum Braunschweig: announcement",
+        "url": "https://friedenszentrum.info/index.php/archivierte-artikel/2017"
+      },
+      {
+        "label": "Anja Kreysing: opening evening",
+        "url": "https://anjakreysing.de/wp/category/film/page/2/"
+      }
+    ],
+    "link": null,
+    "image": null,
+    "images": [],
+    "related_links": [],
+    "text_status": "entwurf"
+  },
+  {
+    "title": "INSIDE | OUT",
+    "year": "2019",
+    "sort_year": 2019,
+    "sort_date": "2019-12",
+    "categories": [
+      "works"
+    ],
+    "type": "Short film",
+    "specs": "HD, colour, stereo sound, 9:25 min",
+    "institution": null,
+    "id": "inside-out-2019",
+    "description": "Group film made in a workshop during the trip of the film class of Braunschweig University of Art to Indonesia, December 2019. By Vira Hutami Sukowati, Ferry Adita Purnama, Maleen Harlan, Nickii Schamborski and Lilith Queisser.",
+    "collaborators": [
+      {
+        "name": "Vira Hutami Sukowati",
+        "role": "Film"
+      },
+      {
+        "name": "Ferry Adita Purnama",
+        "role": "Film"
+      },
+      {
+        "name": "Maleen Harlan",
+        "role": "Film"
+      },
+      {
+        "name": "Lilith Queisser",
+        "role": "Film"
+      }
+    ],
+    "more_links": [
+      {
+        "label": "Film class Braunschweig: DVD with the workshop films",
+        "url": "https://filmklasse-hbkbs.de/veranstaltungen/exkursionen/210712_iddvd_release.html"
+      },
+      {
+        "label": "ffk33: film programme of the film class",
+        "url": "https://ffk33.hbk-bs.de/filmklasse.html"
+      }
+    ],
+    "link": null,
+    "image": null,
+    "images": [],
+    "related_links": [],
+    "text_status": "entwurf"
+  },
+  {
+    "title": "Memories",
+    "year": "2021",
+    "sort_year": 2021,
+    "sort_date": "2021-07",
+    "categories": [
+      "shows"
+    ],
+    "type": "Film Screening",
+    "specs": "July 16, 2021",
+    "institution": "Kunstverein DIE H_LLE, Braunschweig, DE",
+    "city": "Braunschweig",
+    "country": "DE",
+    "date_start": "2021-07-16",
+    "date_end": "2021-07-16",
+    "id": "memories-die-hlle-2021",
+    "description": "Open-air screening of ten films from the film class of Prof. Michael Brynntrup, Braunschweig University of Art, at Kunstverein DIE H_LLE, Braunschweig, 16 July 2021. With a film by Nickii Schamborski and hitus.",
+    "collaborators": [
+      {
+        "name": "hitus t. manleitner",
+        "role": "Film"
+      }
+    ],
+    "more_links": [
+      {
+        "label": "Kunstverein DIE H_LLE: Memories",
+        "url": "https://kunstvereindiehalle.de/memories-filme-der-filmklasse-michael-brynntrup-der-hbk-braunschweigscreening-16-07-2021-ab-21-30-uhr/"
+      }
+    ],
+    "link": null,
+    "image": null,
+    "images": [],
+    "related_links": [],
     "text_status": "entwurf"
   }
 ]
