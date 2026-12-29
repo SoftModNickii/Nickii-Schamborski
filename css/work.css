@@ -381,3 +381,12 @@
         gap: 2rem;
     }
 }
+
+/* Lectures & Workshops */
+.teach-intro { margin-top: 2.5rem; }
+.teach-intro a { color: #000; text-decoration: none; border-bottom: 1px solid #C026D3; }
+.teach-photos .work-figure img { aspect-ratio: 3 / 2; object-fit: cover; }
+.teach-list li { margin-bottom: 1.6rem; }
+.teach-list h3 { font-size: 1.05rem; font-weight: 400; font-family: var(--font-text); line-height: 1.5; }
+.teach-list .teach-meta { font-size: 0.85rem; color: #555; }
+.teach-list p { line-height: 1.6; }

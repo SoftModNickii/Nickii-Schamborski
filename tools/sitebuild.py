@@ -7,6 +7,7 @@ Eine einzige Quelle: data/content.json (Eintraege, samt CV-Zeilen im Feld
     index.html            Statement, ausgewaehlte Arbeiten, Person-JSON-LD
     pages/cv.html         alle CV-Abschnitte, Person-JSON-LD
     works/<id>.html       eine Seite je Arbeit (Kategorie "works")
+    pages/teaching.html   Vortraege und Workshops aus data/site.json ("teaching")
     pages/about.html      Kurzbiografie aus data/site.json ("about")
     pages/all.html        Textfassung des Archivs fuer Suchmaschinen und Leser ohne JavaScript
     assets/web/           verkleinerte Bilder (WebP) fuer die Werkseiten
@@ -478,6 +479,8 @@ def work_jsonld(item, by_id, site):
         data["contributor"] = [{"@type": "Person", "name": c["name"]} for c in item["collaborators"]]
     if item.get("video_link"):
         data["sameAs"] = [item["video_link"]]
+    if item.get("more_links"):
+        data["subjectOf"] = [{"@type": "WebPage", "name": l["label"], "url": l["url"]} for l in item["more_links"]]
     data = {k: v for k, v in data.items() if v}
     return json.dumps(data, indent=2, ensure_ascii=False)
 
@@ -557,6 +560,8 @@ def render_work(item, by_id, site, prev_next):
         links.append(f'<a href="{esc(item["video_link"])}" rel="noopener">Watch video ↗</a>')
     if item.get("link") and item.get("link") != item.get("video_link") and item["link"].startswith("http"):
         links.append(f'<a href="{esc(item["link"])}" rel="noopener">Link ↗</a>')
+    for l in item.get("more_links") or []:
+        links.append(f'<a href="{esc(l["url"])}" rel="noopener">{esc(l["label"])} ↗</a>')
     links_html = ("        <p class=\"work-links\">" + " · ".join(links) + "</p>\n") if links else ""
     desc = ""
     if item.get("description"):
@@ -598,7 +603,7 @@ def render_work(item, by_id, site, prev_next):
     {FONTS}
     {icons('../')}
     <link rel="stylesheet" href="../css/style.css?v=20261008">
-    <link rel="stylesheet" href="../css/work.css?v=20261229">
+    <link rel="stylesheet" href="../css/work.css?v=20261229b">
     <script type="application/ld+json">
 {work_jsonld(item, by_id, site)}
     </script>
@@ -610,6 +615,7 @@ def render_work(item, by_id, site, prev_next):
         <nav class="work-nav" aria-label="Main">
             <a href="../pages/all.html?filter=works">Works</a>
             <a href="../pages/all.html?filter=all">Archive</a>
+            <a href="../pages/teaching.html">Lectures</a>
             <a href="../pages/about.html">About</a>
             <a href="../pages/cv.html">CV</a>
         </nav>
@@ -652,7 +658,7 @@ def render_about(items, site):
         f'{esc(lower_first(by_id[w].get("type") or "work"))} ({esc(by_id[w]["year"].replace("/", "–"))})</li>'
         for w in a["works"] if w in by_id)
     links = "\n".join(f'                <li><a href="{esc(u)}" rel="me noopener">{esc(n)}</a></li>'
-                      for n, u in [["Instagram", site["instagram"]]] + site["profiles"])
+                      for n, u in [["Instagram", site["instagram"]]] + (site.get("mentions") or []) + site["profiles"])
     img = f'{base}/{url_path(a["image"])}'
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -672,7 +678,7 @@ def render_about(items, site):
     {FONTS}
     {icons('../')}
     <link rel="stylesheet" href="../css/style.css?v=20261008">
-    <link rel="stylesheet" href="../css/work.css?v=20261229">
+    <link rel="stylesheet" href="../css/work.css?v=20261229b">
     <script type="application/ld+json">
 {ld}
     </script>
@@ -684,6 +690,7 @@ def render_about(items, site):
         <nav class="work-nav" aria-label="Main">
             <a href="all.html?filter=works">Works</a>
             <a href="all.html?filter=all">Archive</a>
+            <a href="teaching.html">Lectures</a>
             <a href="about.html" aria-current="page">About</a>
             <a href="cv.html">CV</a>
         </nav>
@@ -710,7 +717,94 @@ def render_about(items, site):
 {links}
             </ul>
         </section>
-        <p class="work-links"><a href="../statement.html">Statement</a> · <a href="cv.html">CV</a> · <a href="mailto:{esc(site['email'])}">{esc(site['email'])}</a></p>
+        <p class="work-links"><a href="teaching.html">Lectures &amp; Workshops</a> · <a href="../statement.html">Statement</a> · <a href="cv.html">CV</a> · <a href="mailto:{esc(site['email'])}">{esc(site['email'])}</a></p>
+    </main>
+    <footer>
+        <a href="../assets/pdfs/Nickii-Schamborski-Portfolio-02-2025-hq.pdf">Portfolio PDF (19 MB)</a> |
+        <a href="../newsletter/">Newsletter</a> |
+        <a href="../impressum.html">Impressum</a> |
+        <a href="../datenschutz.html">Datenschutz</a> |
+        <a href="mailto:{esc(site['email'])}">Contact</a>
+    </footer>
+</body>
+</html>
+"""
+
+
+def render_teaching(items, site):
+    a = site["teaching"]
+    base = site["base_url"]
+    by_id = {i["id"]: i for i in items}
+    web = load_web()
+    ld = json.dumps({"@context": "https://schema.org", "@type": "WebPage", "name": a["title"],
+                     "url": f"{base}/pages/teaching.html", "description": a["meta"],
+                     "about": {"@type": "Person", "@id": base + "/#person", "name": site["name"], "url": base + "/"}},
+                    indent=2, ensure_ascii=False)
+    mail = esc(site["email"])
+    intro = "\n".join("            <p>" + esc(p).replace(mail, f'<a href="mailto:{mail}">{mail}</a>') + "</p>" for p in a["intro"])
+    figs = "\n".join(
+        f'            <figure class="work-figure">\n'
+        f'                <img {img_attrs(p, "(max-width: 768px) 88vw, 460px", web)} alt="{esc(alt)}" decoding="async">\n'
+        f'                <figcaption>{esc(cap)}</figcaption>\n            </figure>' for p, alt, cap in a["images"])
+    blocks = []
+    for head, ids in a["sections"]:
+        rows = []
+        for iid in ids:
+            e = by_id.get(iid)
+            if not e:
+                continue
+            text = a["short"].get(iid) or e.get("description") or e.get("specs") or ""
+            title = re.sub(r"^(Lecture|Workshop|Artist Talk and Workshop): ", "", e["title"])
+            rows.append(f'                <li>\n                    <h3><a href="all.html?item={esc(iid)}">{esc(title)}</a></h3>\n'
+                        f'                    <p class="teach-meta">{esc(e["year"].replace("/", "–").replace("-", "–"))} · {esc(e.get("institution") or "")}</p>\n'
+                        f'                    <p>{esc(text)}</p>\n                </li>')
+        blocks.append(f'        <section class="work-shows teach-list">\n            <h2>{esc(head)}</h2>\n            <ul>\n' + "\n".join(rows) + "\n            </ul>\n        </section>")
+    sections = "\n".join(blocks)
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Generiert von tools/website.py build aus data/site.json ("teaching"). Nicht von Hand aendern. -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{esc(a['title'])} - Nickii Schamborski</title>
+    <meta name="description" content="{esc(a['meta'])}">
+    <link rel="canonical" href="{base}/pages/teaching.html">
+    <meta property="og:title" content="{esc(a['title'])} - Nickii Schamborski">
+    <meta property="og:description" content="{esc(a['meta'])}">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="{base}/pages/teaching.html">
+    <meta property="og:image" content="{base}/{url_path(a["images"][0][0])}">
+    <meta name="twitter:card" content="summary_large_image">
+    {FONTS}
+    {icons('../')}
+    <link rel="stylesheet" href="../css/style.css?v=20261008">
+    <link rel="stylesheet" href="../css/work.css?v=20261229b">
+    <script type="application/ld+json">
+{ld}
+    </script>
+</head>
+<body class="work-page">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="work-header">
+        <p class="site-name"><a href="../index.html">Nickii Schamborski</a></p>
+        <nav class="work-nav" aria-label="Main">
+            <a href="all.html?filter=works">Works</a>
+            <a href="all.html?filter=all">Archive</a>
+            <a href="teaching.html" aria-current="page">Lectures</a>
+            <a href="about.html">About</a>
+            <a href="cv.html">CV</a>
+        </nav>
+    </header>
+    <main id="main" class="work-main">
+        <h1>{esc(a['title'])}</h1>
+        <div class="work-text teach-intro">
+{intro}
+        </div>
+        <div class="work-gallery teach-photos">
+{figs}
+        </div>
+{sections}
+        <p class="work-links"><a href="mailto:{mail}">Invite Nickii</a> · <a href="cv.html">CV</a> · <a href="about.html">About</a></p>
     </main>
     <footer>
         <a href="../assets/pdfs/Nickii-Schamborski-Portfolio-02-2025-hq.pdf">Portfolio PDF (19 MB)</a> |
@@ -753,7 +847,7 @@ def works_in_order(items):
 
 def render_sitemap(items, site):
     base = site["base_url"]
-    urls = ["/", "/pages/about.html", "/pages/all.html", "/pages/cv.html", "/newsletter/",
+    urls = ["/", "/pages/about.html", "/pages/teaching.html", "/pages/all.html", "/pages/cv.html", "/newsletter/",
             "/statement.html", "/impressum.html", "/datenschutz.html"]
     urls += [f"/works/{w['id']}.html" for w in works_in_order(items)]
     body = "\n".join(f"  <url><loc>{base}{u}</loc></url>" for u in urls)
@@ -802,6 +896,7 @@ def outputs(items, site, manifest):
     with open(all_path, encoding="utf-8") as fh:
         out[all_path] = replace_block(fh.read(), "archive", render_archive(items), all_path)
     out[os.path.join(ROOT, "pages", "about.html")] = render_about(items, site)
+    out[os.path.join(ROOT, "pages", "teaching.html")] = render_teaching(items, site)
 
     works = works_in_order(items)
     for n, w in enumerate(works):
@@ -817,7 +912,8 @@ def build(items):
     site = load_site()
     written = []
     manifest = build_thumbs(items, written)
-    build_web(items + [{"id": "about", "categories": ["works"], "image": site["about"]["image"]}], written)
+    build_web(items + [{"id": "about", "categories": ["works"], "image": site["about"]["image"]},
+                       {"id": "teaching", "categories": ["works"], "images": [i[0] for i in site["teaching"]["images"]]}], written)
     build_og_image(site, written)
     build_icons(site, written)
     outs = outputs(items, site, manifest)

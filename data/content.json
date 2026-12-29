@@ -110,6 +110,12 @@
     "country": "US",
     "exhibited_at": [
       "at-sp-ars-electronica-campus-exhibition-2026"
+    ],
+    "more_links": [
+      {
+        "label": "Ars Electronica 2026",
+        "url": "https://ars.electronica.art/negotiatinghumanity/en/view/cybercindy-nickii-ai-2-0-37a38ddb450c8114baafd887c320fba7/"
+      }
     ]
   },
   {
@@ -164,7 +170,7 @@
     "institution": "Ars Electronica, Linz, Austria",
     "description": "Campus exhibition of Art and Technology / Sound Practices (SAIC) at Ars Electronica 2026 in Linz, Austria. CyberCindy and Nickii AI were shown.",
     "id": "at-sp-ars-electronica-campus-exhibition-2026",
-    "link": null,
+    "link": "https://ars.electronica.art/negotiatinghumanity/en/view/cybercindy-nickii-ai-2-0-37a38ddb450c8114baafd887c320fba7/",
     "image": "assets/images/at-sp-ars-electronica-campus-exhibition-2026/at-sp-ars-electronica-campus-exhibition-2026-03.jpg",
     "images": [
       "assets/images/at-sp-ars-electronica-campus-exhibition-2026/at-sp-ars-electronica-campus-exhibition-2026-03.jpg",
@@ -828,6 +834,12 @@
     "small_images": [
       "assets/images/cybercindy-2025/cybercindy-2025-16.jpg",
       "assets/images/cybercindy-2025/cybercindy-2025-18.jpg"
+    ],
+    "more_links": [
+      {
+        "label": "Ars Electronica 2026",
+        "url": "https://ars.electronica.art/negotiatinghumanity/en/view/cybercindy-nickii-ai-2-0-37a38ddb450c8114baafd887c320fba7/"
+      }
     ]
   },
   {

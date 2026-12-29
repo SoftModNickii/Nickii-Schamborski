@@ -23,7 +23,7 @@
 
     <!-- CSS -->
     <link rel="stylesheet" href="../css/style.css?v=20261008">
-    <link rel="stylesheet" href="../css/subpage.css?v=20261229">
+    <link rel="stylesheet" href="../css/subpage.css?v=20261229b">
     <script>document.documentElement.classList.add('js');</script>
 </head>
 <body class="subpage">
@@ -59,6 +59,7 @@
             <a href="all.html?filter=practice">Practice & Teachings</a>
             <a href="all.html?filter=fellowships">Fellowships & Awards</a>
             <a href="all.html?filter=press">Press</a>
+            <a href="teaching.html">Lectures &amp; Workshops</a>
             <a href="about.html">About</a>
             <a href="cv.html">CV</a>
         </nav>
@@ -116,6 +117,7 @@
                 <h2><a href="?item=at-sp-ars-electronica-campus-exhibition-2026">AT/SP x Ars Electronica Campus Exhibition</a></h2>
                 <p>2026 · Campus Exhibition · Ars Electronica, Linz, Austria</p>
                 <p>Campus exhibition of Art and Technology / Sound Practices (SAIC) at Ars Electronica 2026 in Linz, Austria. CyberCindy and Nickii AI were shown.</p>
+                <p><a href="https://ars.electronica.art/negotiatinghumanity/en/view/cybercindy-nickii-ai-2-0-37a38ddb450c8114baafd887c320fba7/" rel="noopener">Ars Electronica, Linz, Austria ↗</a></p>
             </article>
             <article class="archive-text" id="saic-student-government-2026-2027">
                 <h2><a href="?item=saic-student-government-2026-2027">Student Government Representative</a></h2>
@@ -956,20 +958,14 @@
         }
 
         card.innerHTML = `
-            <img class="card-img" src="${esc(cover)}" alt="" loading="lazy" decoding="async">
-            ${isWrittenBy ? '<span class="press-sticker">Written by Nickii Schamborski</span>' : ''}
-            <div class="card-inner">
-                <div class="card-front">
-                    <h2 class="card-title"><button type="button" class="card-open" aria-haspopup="dialog">${esc(item.title)}<span class="card-front-year">${esc(year)}</span>${openLabel}</button></h2>
-                </div>
-                <div class="card-back" aria-hidden="true">
-                    <p class="card-year">${esc(year)}</p>
-                    ${item.type ? `<p class="card-type">${esc(item.type)}</p>` : ''}
-                    ${item.specs ? `<p class="card-specs">${esc(item.specs)}</p>` : ''}
-                    ${item.institution ? `<p class="card-institution">${esc(item.institution)}</p>` : ''}
-                    <span class="detail-hint">Full details →</span>
-                </div>
-                ${cite ? `<div class="card-cite">${cite}</div>` : ''}
+            <div class="card-frame">
+                <img class="card-img" src="${esc(cover)}" alt="" loading="lazy" decoding="async">
+                ${isWrittenBy ? '<span class="press-sticker">Written by Nickii Schamborski</span>' : ''}
+            </div>
+            <div class="card-caption">
+                <h2 class="card-title"><button type="button" class="card-open" aria-haspopup="dialog">${esc(item.title)}${openLabel}</button></h2>
+                <p class="card-meta">${esc([year, item.type].filter(Boolean).join(' · '))}</p>
+                ${cite}
             </div>`;
         return card;
     }

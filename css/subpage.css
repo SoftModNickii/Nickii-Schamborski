@@ -1486,3 +1486,35 @@
 
 /* Auf dem Handy steht About im Menue */
 @media (max-width: 768px) { .about-btn { display: none; } }
+
+/* Titel unter dem Bild statt darueber */
+.grid-container { align-items: start; }
+.grid-card:not(.link-preview-card) { aspect-ratio: auto; overflow: visible; background: none; }
+.card-frame { position: relative; aspect-ratio: 1 / 1; overflow: hidden; background: #F0F0EE; }
+.card-caption { padding-top: 0.9rem; }
+.card-caption .card-title {
+    margin: 0;
+    font-family: var(--font-data);
+    font-size: 0.85rem;
+    font-weight: 400;
+    line-height: 1.45;
+    letter-spacing: var(--track-title);
+    text-transform: uppercase;
+    color: #000;
+    overflow-wrap: anywhere;
+}
+.card-caption .card-meta {
+    margin: 0.3rem 0 0;
+    font-family: var(--font-text);
+    font-size: 0.8rem;
+    line-height: 1.45;
+    color: #555;
+}
+.card-caption .cite-btn { margin-top: 0.6rem; padding: 0.3rem 0; }
+@media (hover: hover) { .grid-card:hover .card-caption .card-title { color: #C026D3; } }
+@media (max-width: 768px) {
+    .grid-container { gap: 1.5rem 1rem; }
+    .card-caption { padding-top: 0.6rem; }
+    .card-caption .card-title { font-size: 0.75rem; }
+    .card-caption .card-meta { font-size: 0.75rem; }
+}

@@ -112,5 +112,76 @@
       "The Things I Tell You Will Not Be Wrong",
       "https://www.thethingsitellyou.com/artists/nick-schamborski"
     ]
-  ]
+  ],
+  "mentions": [
+    [
+      "Ars Electronica 2026: CyberCindy & Nickii AI 2.0",
+      "https://ars.electronica.art/negotiatinghumanity/en/view/cybercindy-nickii-ai-2-0-37a38ddb450c8114baafd887c320fba7/"
+    ]
+  ],
+  "teaching": {
+    "title": "Lectures & Workshops",
+    "meta": "Lectures, artist talks and workshops by media artist Nickii Schamborski on the politics of AI images, performance, mesh networks and art education.",
+    "intro": [
+      "Nickii Schamborski gives lectures, artist talks and workshops at art schools, museums and art associations: on the politics of AI images, performance, circuit boards and mesh networks, colonial memorials, and discrimination in art schools.",
+      "For invitations, write to studio@schamborski.com."
+    ],
+    "images": [
+      [
+        "assets/images/every-node-counts-workshop-2026/every-node-counts-workshop-2026-1780351602962-01.jpg",
+        "Four people work on laptops at a table in an electronics lab.",
+        "Every Node Counts, workshop at the School of the Art Institute of Chicago, 2026"
+      ],
+      [
+        "assets/images/saic-ai-aesthetics-2025.png",
+        "Nickii Schamborski speaks in front of a projection in a dark lecture room with an audience.",
+        "The Politics of AI Aesthetics, lecture at the School of the Art Institute of Chicago, 2025"
+      ]
+    ],
+    "sections": [
+      [
+        "Lectures and artist talks",
+        [
+          "playable-texts-talk-2026",
+          "politics-of-ai-aesthetics-talk-2026",
+          "saic-lecture-2025",
+          "hbk-lecture-exhibition-2023",
+          "hbk-lecture-fascism-2019"
+        ]
+      ],
+      [
+        "Workshops",
+        [
+          "every-node-counts-workshop-2026",
+          "wolfsburg-workshop-2023",
+          "hbk-workshop-discrimination-2023",
+          "zkm-workshops-2021"
+        ]
+      ],
+      [
+        "Courses",
+        [
+          "saic-ta-ai-2026",
+          "saic-lowres-mfa-ta-2026",
+          "saic-ta-performance-studies-2026",
+          "saic-ta-2025",
+          "candice-breitz-tutor-2018-2020",
+          "media-studio-tutor-2015-2020"
+        ]
+      ],
+      [
+        "Mediation and consulting",
+        [
+          "udk-berlin-2023",
+          "documenta-fifteen-2022",
+          "kunstkoffer-2016-2018"
+        ]
+      ]
+    ],
+    "short": {
+      "saic-lecture-2025": "How AI-generated images are used to influence audiences in political communication, with images in the style of Studio Ghibli as the example.",
+      "saic-ta-2025": "Teaching assistant for the course Artificial Intelligence with Prof. Doug Rosman.",
+      "every-node-counts-workshop-2026": "Hands-on workshop with Helen Janjaa Lee in the electronics lab of the School of the Art Institute of Chicago. Participants built Meshtastic nodes and connected them with each other over LoRa: a way to form a local community and to spend time outside the big data networks."
+    }
+  }
 }

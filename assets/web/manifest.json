@@ -940,6 +940,21 @@
    ]
   ]
  },
+ "assets/images/every-node-counts-workshop-2026/every-node-counts-workshop-2026-1780351602962-01.jpg": {
+  "bytes": 349237,
+  "w": 1920,
+  "h": 1280,
+  "files": [
+   [
+    "assets/web/teaching-f742a467-700.webp",
+    700
+   ],
+   [
+    "assets/web/teaching-f742a467-1400.webp",
+    1400
+   ]
+  ]
+ },
  "assets/images/familycare-2019/familycare-2019-06.jpg": {
   "bytes": 372422,
   "w": 2400,
@@ -2092,6 +2107,21 @@
    [
     "assets/web/represent-2022-816a6f0f-1400.webp",
     1400
+   ]
+  ]
+ },
+ "assets/images/saic-ai-aesthetics-2025.png": {
+  "bytes": 1223980,
+  "w": 1080,
+  "h": 810,
+  "files": [
+   [
+    "assets/web/teaching-9866e2df-700.webp",
+    700
+   ],
+   [
+    "assets/web/teaching-9866e2df-1080.webp",
+    1080
    ]
   ]
  },
