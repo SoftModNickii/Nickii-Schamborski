@@ -554,6 +554,31 @@ def render_overview(item):
             f'        </figure>\n')
 
 
+def render_process(item):
+    """Entstehung: Storyboard, Versuche, verworfene Bilder. Daten in item["process"]."""
+    proc = item.get("process")
+    if not proc:
+        return ""
+    out = f'        <section class="work-process" id="process">\n            <h2>Process</h2>\n            <p class="work-process-text">{esc(proc["intro"])}</p>\n'
+    for part in proc["parts"]:
+        layout = part["layout"]
+        out += (f'            <div class="process-part">\n                <h3>{esc(part["title"])}</h3>\n'
+                f'                <p class="work-process-text">{esc(part["text"])}</p>\n'
+                f'                <div class="process-{layout}">\n')
+        for im in part["images"]:
+            tag = (f'<img src="../{url_path(im["src"])}" width="{im["w"]}" height="{im["h"]}" '
+                   f'alt="{esc(im["alt"])}" loading="lazy" decoding="async">')
+            if part.get("phone"):
+                tag = f'<picture><source media="(max-width: 700px)" srcset="../{url_path(part["phone"])}">{tag}</picture>'
+            big = part.get("large") or (im["src"] if layout in ("wide", "single") else None)
+            if big:
+                tag = f'<a href="../{url_path(big)}">{tag}</a>'
+            cap = f'<figcaption>{esc(im["caption"])}</figcaption>' if im.get("caption") else ""
+            out += f'                    <figure>{tag}{cap}</figure>\n'
+        out += "                </div>\n            </div>\n"
+    return out + "        </section>\n"
+
+
 def render_work(item, by_id, site, prev_next):
     base = site["base_url"]
     iid = item["id"]
@@ -620,6 +645,7 @@ def render_work(item, by_id, site, prev_next):
         body = ('        <div class="work-gallery">\n' + figures[0] + "\n        </div>\n" + desc + render_loops(item)
                 + '        <div class="work-gallery is-dense">\n' + "\n".join(figures[1:]) + "\n        </div>\n"
                 + render_overview(item))
+    body += render_process(item)
     prev, nxt = prev_next
     pager = '        <nav class="work-pager" aria-label="More works">\n'
     if prev:
@@ -647,7 +673,7 @@ def render_work(item, by_id, site, prev_next):
     {FONTS}
     {icons('../')}
     <link rel="stylesheet" href="../css/style.css?v=20261008">
-    <link rel="stylesheet" href="../css/work.css?v=20261229b">
+    <link rel="stylesheet" href="../css/work.css?v=20261229c">
     <script type="application/ld+json">
 {work_jsonld(item, by_id, site)}
     </script>
@@ -722,7 +748,7 @@ def render_about(items, site):
     {FONTS}
     {icons('../')}
     <link rel="stylesheet" href="../css/style.css?v=20261008">
-    <link rel="stylesheet" href="../css/work.css?v=20261229b">
+    <link rel="stylesheet" href="../css/work.css?v=20261229c">
     <script type="application/ld+json">
 {ld}
     </script>
@@ -823,7 +849,7 @@ def render_teaching(items, site):
     {FONTS}
     {icons('../')}
     <link rel="stylesheet" href="../css/style.css?v=20261008">
-    <link rel="stylesheet" href="../css/work.css?v=20261229b">
+    <link rel="stylesheet" href="../css/work.css?v=20261229c">
     <script type="application/ld+json">
 {ld}
     </script>

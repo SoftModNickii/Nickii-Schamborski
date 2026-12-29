@@ -3489,7 +3489,289 @@
       "assets/images/seeraeuber-jenny-2026/seeraeuber-jenny-2026-02.jpg": "Black and white cartoon still: close-up of a cartoon mouse with a cigarette.",
       "assets/images/seeraeuber-jenny-2026/seeraeuber-jenny-2026-03.jpg": "Black and white cartoon still: a cartoon mouse seen from behind in a salon with a grand piano."
     },
-    "image_alt": "Black and white cartoon still: a small figure in a spotlight in a dark salon with a chandelier."
+    "image_alt": "Black and white cartoon still: a small figure in a spotlight in a dark salon with a chandelier.",
+    "process": {
+      "intro": "The film was made in December 2026 on one computer, with free models that run locally. The models made far more pictures than the film uses. This is a part of them.",
+      "parts": [
+        {
+          "title": "Storyboard",
+          "text": "39 panels for the whole song. The figure is still cut out of the 1928 film.",
+          "images": [
+            {
+              "src": "assets/process/pirate-jenny/storyboard.webp",
+              "w": 3120,
+              "h": 1245,
+              "alt": "Storyboard with 39 black and white panels: a cartoon mouse in a bar, men with top hats, warships with pirate flags, a chandelier."
+            }
+          ],
+          "layout": "wide"
+        },
+        {
+          "title": "Rooms",
+          "text": "First 30 pictures of a bar in 1928. Then 30 pictures of the same bar in 2026, empty and run down, with warships and drones outside.",
+          "images": [
+            {
+              "src": "assets/process/pirate-jenny/rooms-1928.webp",
+              "w": 2000,
+              "h": 1041,
+              "alt": "30 numbered drawings of an old bar, a hotel corridor, a harbour and sailing ships."
+            },
+            {
+              "src": "assets/process/pirate-jenny/rooms-2026.webp",
+              "w": 2000,
+              "h": 1041,
+              "alt": "30 numbered drawings of the same bar, run down, with modern warships and drones."
+            }
+          ],
+          "layout": "wide"
+        },
+        {
+          "title": "The figure",
+          "text": "First tests of a small model trained on 87 details from the 1928 film. It keeps the figure close to the old drawing.",
+          "images": [
+            {
+              "src": "assets/process/pirate-jenny/figure-tests.webp",
+              "w": 2160,
+              "h": 1920,
+              "alt": "Eight test drawings of the cartoon mouse from 1928 with a flower on the hat, standing, running and singing."
+            }
+          ],
+          "layout": "single"
+        },
+        {
+          "title": "One scene, 13 times",
+          "text": "The scene stays the same. Only the start number changes.",
+          "layout": "tiles",
+          "images": [
+            {
+              "src": "assets/process/pirate-jenny/seed-13.webp",
+              "w": 640,
+              "h": 360,
+              "alt": "A cartoon mouse sits in a spotlight on a chequered floor with its hands at its face, version 13.",
+              "caption": "13"
+            },
+            {
+              "src": "assets/process/pirate-jenny/seed-14.webp",
+              "w": 640,
+              "h": 360,
+              "alt": "A cartoon mouse sits in a spotlight on a chequered floor with its hands at its face, version 14.",
+              "caption": "14"
+            },
+            {
+              "src": "assets/process/pirate-jenny/seed-15.webp",
+              "w": 640,
+              "h": 360,
+              "alt": "A cartoon mouse sits in a spotlight on a chequered floor with its hands at its face, version 15.",
+              "caption": "15"
+            },
+            {
+              "src": "assets/process/pirate-jenny/seed-16.webp",
+              "w": 640,
+              "h": 360,
+              "alt": "A cartoon mouse sits in a spotlight on a chequered floor with its hands at its face, version 16.",
+              "caption": "16"
+            },
+            {
+              "src": "assets/process/pirate-jenny/seed-17.webp",
+              "w": 640,
+              "h": 360,
+              "alt": "A cartoon mouse sits in a spotlight on a chequered floor with its hands at its face, version 17.",
+              "caption": "17"
+            },
+            {
+              "src": "assets/process/pirate-jenny/seed-18.webp",
+              "w": 640,
+              "h": 360,
+              "alt": "A cartoon mouse sits in a spotlight on a chequered floor with its hands at its face, version 18.",
+              "caption": "18"
+            },
+            {
+              "src": "assets/process/pirate-jenny/seed-19.webp",
+              "w": 640,
+              "h": 360,
+              "alt": "A cartoon mouse sits in a spotlight on a chequered floor with its hands at its face, version 19.",
+              "caption": "19"
+            },
+            {
+              "src": "assets/process/pirate-jenny/seed-20.webp",
+              "w": 640,
+              "h": 360,
+              "alt": "A cartoon mouse sits in a spotlight on a chequered floor with its hands at its face, version 20.",
+              "caption": "20"
+            },
+            {
+              "src": "assets/process/pirate-jenny/seed-21.webp",
+              "w": 640,
+              "h": 360,
+              "alt": "A cartoon mouse sits in a spotlight on a chequered floor with its hands at its face, version 21.",
+              "caption": "21"
+            },
+            {
+              "src": "assets/process/pirate-jenny/seed-22.webp",
+              "w": 640,
+              "h": 360,
+              "alt": "A cartoon mouse sits in a spotlight on a chequered floor with its hands at its face, version 22.",
+              "caption": "22"
+            },
+            {
+              "src": "assets/process/pirate-jenny/seed-23.webp",
+              "w": 640,
+              "h": 360,
+              "alt": "A cartoon mouse sits in a spotlight on a chequered floor with its hands at its face, version 23.",
+              "caption": "23"
+            },
+            {
+              "src": "assets/process/pirate-jenny/seed-24.webp",
+              "w": 640,
+              "h": 360,
+              "alt": "A cartoon mouse sits in a spotlight on a chequered floor with its hands at its face, version 24.",
+              "caption": "24"
+            },
+            {
+              "src": "assets/process/pirate-jenny/seed-25.webp",
+              "w": 640,
+              "h": 360,
+              "alt": "A cartoon mouse sits in a spotlight on a chequered floor with its hands at its face, version 25.",
+              "caption": "25"
+            }
+          ]
+        },
+        {
+          "title": "Not used",
+          "text": "Takes that were sorted out, and why.",
+          "layout": "tiles-even",
+          "images": [
+            {
+              "src": "assets/process/pirate-jenny/rejected-01.webp",
+              "w": 320,
+              "h": 180,
+              "alt": "Unused take of the cartoon mouse in the hotel salon: laughs.",
+              "caption": "laughs"
+            },
+            {
+              "src": "assets/process/pirate-jenny/rejected-02.webp",
+              "w": 320,
+              "h": 180,
+              "alt": "Unused take of the cartoon mouse in the hotel salon: wrong tall hat.",
+              "caption": "wrong tall hat"
+            },
+            {
+              "src": "assets/process/pirate-jenny/rejected-03.webp",
+              "w": 320,
+              "h": 180,
+              "alt": "Unused take of the cartoon mouse in the hotel salon: trousers instead of a skirt.",
+              "caption": "trousers instead of a skirt"
+            },
+            {
+              "src": "assets/process/pirate-jenny/rejected-04.webp",
+              "w": 320,
+              "h": 180,
+              "alt": "Unused take of the cartoon mouse in the hotel salon: merges with the black piano.",
+              "caption": "merges with the black piano"
+            },
+            {
+              "src": "assets/process/pirate-jenny/rejected-05.webp",
+              "w": 320,
+              "h": 180,
+              "alt": "Unused take of the cartoon mouse in the hotel salon: looks like a 3D doll.",
+              "caption": "looks like a 3D doll"
+            },
+            {
+              "src": "assets/process/pirate-jenny/rejected-06.webp",
+              "w": 320,
+              "h": 180,
+              "alt": "Unused take of the cartoon mouse in the hotel salon: smiles.",
+              "caption": "smiles"
+            },
+            {
+              "src": "assets/process/pirate-jenny/rejected-07.webp",
+              "w": 320,
+              "h": 180,
+              "alt": "Unused take of the cartoon mouse in the hotel salon: smeared face.",
+              "caption": "smeared face"
+            },
+            {
+              "src": "assets/process/pirate-jenny/rejected-08.webp",
+              "w": 320,
+              "h": 180,
+              "alt": "Unused take of the cartoon mouse in the hotel salon: too small in a dark room.",
+              "caption": "too small in a dark room"
+            },
+            {
+              "src": "assets/process/pirate-jenny/rejected-09.webp",
+              "w": 320,
+              "h": 180,
+              "alt": "Unused take of the cartoon mouse in the hotel salon: barely moves.",
+              "caption": "barely moves"
+            },
+            {
+              "src": "assets/process/pirate-jenny/rejected-10.webp",
+              "w": 320,
+              "h": 180,
+              "alt": "Unused take of the cartoon mouse in the hotel salon: wrong striped hat.",
+              "caption": "wrong striped hat"
+            },
+            {
+              "src": "assets/process/pirate-jenny/rejected-11.webp",
+              "w": 320,
+              "h": 180,
+              "alt": "Unused take of the cartoon mouse in the hotel salon: small and smeared.",
+              "caption": "small and smeared"
+            },
+            {
+              "src": "assets/process/pirate-jenny/rejected-12.webp",
+              "w": 320,
+              "h": 180,
+              "alt": "Unused take of the cartoon mouse in the hotel salon: smiles.",
+              "caption": "smiles"
+            },
+            {
+              "src": "assets/process/pirate-jenny/rejected-13.webp",
+              "w": 320,
+              "h": 180,
+              "alt": "Unused take of the cartoon mouse in the hotel salon: red carpet.",
+              "caption": "red carpet"
+            },
+            {
+              "src": "assets/process/pirate-jenny/rejected-14.webp",
+              "w": 320,
+              "h": 180,
+              "alt": "Unused take of the cartoon mouse in the hotel salon: smiles during the bow.",
+              "caption": "smiles during the bow"
+            },
+            {
+              "src": "assets/process/pirate-jenny/rejected-15.webp",
+              "w": 320,
+              "h": 180,
+              "alt": "Unused take of the cartoon mouse in the hotel salon: merges with the black piano.",
+              "caption": "merges with the black piano"
+            },
+            {
+              "src": "assets/process/pirate-jenny/rejected-16.webp",
+              "w": 320,
+              "h": 180,
+              "alt": "Unused take of the cartoon mouse in the hotel salon: smiles.",
+              "caption": "smiles"
+            }
+          ]
+        },
+        {
+          "title": "480 pictures",
+          "text": "60 takes, eight pictures from each.",
+          "layout": "wall",
+          "large": "assets/process/pirate-jenny/wall-large.webp",
+          "phone": "assets/process/pirate-jenny/wall-phone.webp",
+          "images": [
+            {
+              "src": "assets/process/pirate-jenny/wall.webp",
+              "w": 2048,
+              "h": 2160,
+              "alt": "A wall of 480 small stills of the cartoon mouse dancing, singing and sitting in the hotel salon."
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "title": "Mascmaxxing",
